@@ -54,6 +54,9 @@ jobs:
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
+      - name: Set Subscription
+        run: az account set --subscription ${{ env.AZURE_SUBSCRIPTION }}
+
       - name: ACR Login
         run: az acr login --name $(echo $ACR_REGISTRY | cut -d'.' -f1)
 
