@@ -10,10 +10,11 @@ on:
         required: true
 
 env:
-  ACR_REGISTRY: ntsallcommoncr.azurecr.io
+  ACR_REGISTRY: ${{ vars.ACR_REGISTRY }}
   IMAGE_NAME: nimtech-design
   APP_NAME: ${{ vars.APP_NAME }}
   RESOURCE_GROUP: ${{ vars.RESOURCE_GROUP }}
+  AZURE_SUBSCRIPTION: ${{ vars.AZURE_SUBSCRIPTION }}
 
 jobs:
   build:
@@ -59,6 +60,7 @@ jobs:
       - name: Build and Push Image
         run: |
           docker build \
+            --platform linux/amd64 \
             -t ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.version.outputs.tag }} .
           docker tag ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.version.outputs.tag }} ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:latest
           docker push ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.version.outputs.tag }}
@@ -87,15 +89,13 @@ jobs:
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
+      - name: Set Subscription
+        run: az account set --subscription ${{ env.AZURE_SUBSCRIPTION }}
+
       - name: Update Container App
-        continue-on-error: true
         run: |
-          if az containerapp show --name ${{ env.APP_NAME }} --resource-group ${{ env.RESOURCE_GROUP }} &>/dev/null; then
-            az containerapp update \
-              --name ${{ env.APP_NAME }} \
-              --resource-group ${{ env.RESOURCE_GROUP }} \
-              --image ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.version.outputs.tag }} \
-              --revision-suffix $(date +%s)
-          else
-            echo "Container app does not exist, skipping deployment"
-          fi
+          az containerapp update \
+            --name ${{ env.APP_NAME }} \
+            --resource-group ${{ env.RESOURCE_GROUP }} \
+            --image ${{ env.ACR_REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.version.outputs.tag }} \
+            --revision-suffix $(date +%s)
