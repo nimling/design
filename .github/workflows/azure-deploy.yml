@@ -52,7 +52,7 @@ jobs:
       - name: Azure Login
         uses: azure/login@v1
         with:
-          creds: ${{ secrets.AZURE_CREDENTIALS }}
+          creds: ${{ secrets.AZURE_CREDENTIALS_INTERNAL }}
 
       - name: Set Subscription
         run: az account set --subscription ${{ env.AZURE_SUBSCRIPTION }}
@@ -90,7 +90,7 @@ jobs:
       - name: Azure Login
         uses: azure/login@v1
         with:
-          creds: ${{ secrets.AZURE_CREDENTIALS }}
+          creds: ${{ secrets.AZURE_CREDENTIALS_INTERNAL }}
 
       - name: Set Subscription
         run: az account set --subscription ${{ env.AZURE_SUBSCRIPTION }}
