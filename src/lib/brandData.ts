@@ -56,6 +56,163 @@ export const contrastGuidelines = [
   { foreground: '#131322', background: '#FFFFFF', ratio: '16.8:1', level: 'AAA' },
 ]
 
+export interface LogoFormat {
+  label: string
+  href: string
+}
+
+export interface LogoDownload {
+  label: string
+  description: string
+  variant: 'dark' | 'light'
+  preview: string
+  formats: LogoFormat[]
+}
+
+export const digitalLogos: LogoDownload[] = [
+  {
+    label: 'Icon + Text — Dark',
+    description: 'Full logo with wordmark for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/digital/icon-text-dark.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/icon-text-dark.svg' },
+      { label: 'PNG', href: '/logos/digital/icon-text-dark.png' },
+      { label: 'PDF', href: '/logos/digital/icon-text-dark.pdf' },
+    ],
+  },
+  {
+    label: 'Icon + Text — Light',
+    description: 'Full logo with wordmark for light backgrounds',
+    variant: 'light',
+    preview: '/logos/digital/icon-text-light.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/icon-text-light.svg' },
+      { label: 'PNG', href: '/logos/digital/icon-text-light.png' },
+      { label: 'PDF', href: '/logos/digital/icon-text-light.pdf' },
+    ],
+  },
+  {
+    label: 'Icon — Dark',
+    description: 'Icon mark for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/digital/icon-dark.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/icon-dark.svg' },
+      { label: 'PNG', href: '/logos/digital/icon-dark.png' },
+      { label: 'PDF', href: '/logos/digital/icon-dark.pdf' },
+    ],
+  },
+  {
+    label: 'Icon — Light',
+    description: 'Icon mark for light backgrounds',
+    variant: 'light',
+    preview: '/logos/digital/icon-light.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/icon-light.svg' },
+      { label: 'PNG', href: '/logos/digital/icon-light.png' },
+      { label: 'PDF', href: '/logos/digital/icon-light.pdf' },
+    ],
+  },
+  {
+    label: 'Text — Dark',
+    description: 'Wordmark only for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/digital/text-dark.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/text-dark.svg' },
+      { label: 'PNG', href: '/logos/digital/text-dark.png' },
+      { label: 'PDF', href: '/logos/digital/text-dark.pdf' },
+    ],
+  },
+  {
+    label: 'Text — Light',
+    description: 'Wordmark only for light backgrounds',
+    variant: 'light',
+    preview: '/logos/digital/text-light.svg',
+    formats: [
+      { label: 'SVG', href: '/logos/digital/text-light.svg' },
+      { label: 'PNG', href: '/logos/digital/text-light.png' },
+      { label: 'PDF', href: '/logos/digital/text-light.pdf' },
+    ],
+  },
+]
+
+export const printLogos: LogoDownload[] = [
+  {
+    label: 'Icon + Text — Dark',
+    description: 'Full logo with wordmark for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/print/icon-text-dark-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/icon-text-dark-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/icon-text-dark-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/icon-text-dark-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/icon-text-dark-nobleed.pdf' },
+    ],
+  },
+  {
+    label: 'Icon + Text — Light',
+    description: 'Full logo with wordmark for light backgrounds',
+    variant: 'light',
+    preview: '/logos/print/icon-text-light-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/icon-text-light-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/icon-text-light-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/icon-text-light-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/icon-text-light-nobleed.pdf' },
+    ],
+  },
+  {
+    label: 'Icon — Dark',
+    description: 'Icon mark for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/print/icon-dark-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/icon-dark-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/icon-dark-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/icon-dark-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/icon-dark-nobleed.pdf' },
+    ],
+  },
+  {
+    label: 'Icon — Light',
+    description: 'Icon mark for light backgrounds',
+    variant: 'light',
+    preview: '/logos/print/icon-light-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/icon-light-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/icon-light-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/icon-light-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/icon-light-nobleed.pdf' },
+    ],
+  },
+  {
+    label: 'Text — Dark',
+    description: 'Wordmark only for dark backgrounds',
+    variant: 'dark',
+    preview: '/logos/print/text-dark-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/text-dark-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/text-dark-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/text-dark-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/text-dark-nobleed.pdf' },
+    ],
+  },
+  {
+    label: 'Text — Light',
+    description: 'Wordmark only for light backgrounds',
+    variant: 'light',
+    preview: '/logos/print/text-light-nobleed.svg',
+    formats: [
+      { label: 'SVG Bleed', href: '/logos/print/text-light-bleed.svg' },
+      { label: 'SVG No Bleed', href: '/logos/print/text-light-nobleed.svg' },
+      { label: 'PDF Bleed', href: '/logos/print/text-light-bleed.pdf' },
+      { label: 'PDF No Bleed', href: '/logos/print/text-light-nobleed.pdf' },
+    ],
+  },
+]
+
 export const logoGuidelines = [
   'Maintain minimum clear space equal to the height of the icon dot',
   'Never distort, rotate, or apply effects to the logo',

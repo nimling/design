@@ -1,7 +1,8 @@
 <script lang="ts">
   import PageHero from '@components/PageHero.svelte'
   import LogoShowcase from '@components/LogoShowcase.svelte'
-  import { logoGuidelines } from '@lib/brandData'
+  import LogoDownloadCard from '@components/LogoDownloadCard.svelte'
+  import { logoGuidelines, digitalLogos, printLogos } from '@lib/brandData'
 
   let iconDarkSvg: SVGSVGElement
   let iconLightSvg: SVGSVGElement
@@ -200,6 +201,43 @@
             </button>
           </div>
         </div>
+      </div>
+    </div>
+
+    <h2 class="font-title font-semibold text-title-lg text-navy mb-8">Text Only</h2>
+    <div class="grid md:grid-cols-2 gap-8 mb-20">
+      {#each digitalLogos.filter(l => l.label.startsWith('Text')) as logo}
+        <LogoDownloadCard {...logo} />
+      {/each}
+    </div>
+
+    <div class="mb-20">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="w-12 h-1 rounded-full bg-indigo"></div>
+        <h2 class="font-title font-semibold text-title-lg text-navy">Digital Downloads</h2>
+      </div>
+      <p class="font-body text-body-base text-navy/70 mb-8">
+        Optimized for screens — SVG, PNG, and PDF formats for web, app, and presentation use.
+      </p>
+      <div class="grid md:grid-cols-2 gap-8">
+        {#each digitalLogos as logo}
+          <LogoDownloadCard {...logo} />
+        {/each}
+      </div>
+    </div>
+
+    <div class="mb-20">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="w-12 h-1 rounded-full bg-coral"></div>
+        <h2 class="font-title font-semibold text-title-lg text-navy">Print Downloads</h2>
+      </div>
+      <p class="font-body text-body-base text-navy/70 mb-8">
+        Print-ready files with 3 mm bleed and no-bleed variants in SVG and PDF formats.
+      </p>
+      <div class="grid md:grid-cols-2 gap-8">
+        {#each printLogos as logo}
+          <LogoDownloadCard {...logo} />
+        {/each}
       </div>
     </div>
 
