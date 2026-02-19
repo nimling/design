@@ -14,6 +14,11 @@ html, body, #app {
   -moz-osx-font-smoothing: grayscale;
 }
 
+html.dark, html.dark body, html.dark #app {
+  color: #FFFFFF;
+  background: #141422;
+}
+
 ::selection {
   background: #6966DA;
   color: #FFFFFF;

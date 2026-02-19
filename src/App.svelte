@@ -21,6 +21,10 @@
       name: 'typography',
       component: () => import('@pages/TypographyPage.svelte'),
     },
+    '/graphics': {
+      name: 'graphics',
+      component: () => import('@pages/GraphicsPage.svelte'),
+    },
   }
 </script>
 

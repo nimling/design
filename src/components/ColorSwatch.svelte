@@ -25,11 +25,11 @@
 </script>
 
 <button
-  class="rounded-xl overflow-hidden transition-transform hover:scale-[1.02] cursor-pointer text-left w-full"
+  class="rounded-xl overflow-hidden transition-transform hover:scale-[1.02] cursor-pointer text-left w-full border border-soft-purple dark:border-bluegray-700"
   onclick={copyHex}
 >
   <div
-    class="flex items-end p-4"
+    class="flex items-end p-4 rounded-t-xl"
     class:h-32={size === 'lg'}
     class:h-20={size === 'sm'}
     style:background={color.hex}
@@ -42,8 +42,8 @@
       {copied ? 'Copied!' : color.hex}
     </span>
   </div>
-  <div class="bg-white border border-soft-purple border-t-0 rounded-b-xl px-4 py-3">
-    <p class="font-body font-medium text-sm text-navy">{color.name}</p>
-    <p class="font-body text-xs text-navy/50 mt-1">{color.usage}</p>
+  <div class="bg-white dark:bg-bluegray-800 border-t border-soft-purple dark:border-bluegray-700 px-4 py-3">
+    <p class="font-body font-medium text-sm text-navy dark:text-white">{color.name}</p>
+    <p class="font-body text-xs text-navy/50 dark:text-white/60 mt-1">{color.usage}</p>
   </div>
 </button>

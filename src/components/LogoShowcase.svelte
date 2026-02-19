@@ -82,11 +82,13 @@
   }
 </script>
 
-<div class="rounded-xl overflow-hidden">
+<div class="rounded-xl overflow-hidden border border-soft-purple dark:border-bluegray-700">
   <div
     class="flex items-center justify-center p-12"
     class:bg-navy={variant === 'dark'}
-    class:bg-light-bg={variant === 'light'}
+    class:dark:bg-bluegray-900={variant === 'dark'}
+    class:bg-soft-purple={variant === 'light'}
+    class:dark:bg-bluegray-700={variant === 'light'}
   >
     <div class="flex items-center gap-4">
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 4226 3336" class="h-10 w-auto">
@@ -111,22 +113,22 @@
       </span>
     </div>
   </div>
-  <div class="bg-white border border-soft-purple border-t-0 rounded-b-xl px-4 py-3 flex items-center justify-between">
+  <div class="bg-white dark:bg-bluegray-800 border-t border-soft-purple dark:border-bluegray-700 px-4 py-3 flex items-center justify-between">
     <div>
-      <p class="font-body font-medium text-sm text-navy">{label}</p>
-      <p class="font-body text-xs text-navy/50 mt-1">
+      <p class="font-body font-medium text-sm text-navy dark:text-white">{label}</p>
+      <p class="font-body text-xs text-navy/50 dark:text-white/60 mt-1">
         {variant === 'dark' ? 'White logo on dark backgrounds' : 'Navy logo on light backgrounds'}
       </p>
     </div>
     <div class="flex gap-2">
       <button
-        class="px-2.5 py-1 text-xs font-medium font-body rounded-md bg-soft-purple text-navy/70 hover:bg-indigo hover:text-white transition-colors cursor-pointer"
+        class="px-2.5 py-1 text-xs font-medium font-body rounded-md bg-soft-purple dark:bg-bluegray-700 text-navy/70 dark:text-white/85 hover:bg-indigo hover:text-white transition-colors cursor-pointer"
         onclick={downloadSvg}
       >
         SVG
       </button>
       <button
-        class="px-2.5 py-1 text-xs font-medium font-body rounded-md bg-soft-purple text-navy/70 hover:bg-indigo hover:text-white transition-colors cursor-pointer"
+        class="px-2.5 py-1 text-xs font-medium font-body rounded-md bg-soft-purple dark:bg-bluegray-700 text-navy/70 dark:text-white/85 hover:bg-indigo hover:text-white transition-colors cursor-pointer"
         onclick={downloadPng}
       >
         PNG

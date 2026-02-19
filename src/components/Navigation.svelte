@@ -6,9 +6,18 @@
     { path: '/logo', label: 'Logo' },
     { path: '/colors', label: 'Colors' },
     { path: '/typography', label: 'Typography' },
+    { path: '/graphics', label: 'Graphics' },
   ]
 
   let mobileOpen = $state(false)
+  let dark = $state(
+    typeof window !== 'undefined' && localStorage.getItem('theme') === 'dark'
+  )
+
+  $effect(() => {
+    document.documentElement.classList.toggle('dark', dark)
+    localStorage.setItem('theme', dark ? 'dark' : 'light')
+  })
 
   const isActive = (path: string) => {
     const current = $currentRoute.path
@@ -39,7 +48,7 @@
     <div class="hidden md:flex items-center gap-8">
       {#each navLinks as link}
         <button
-          class="font-body text-sm tracking-wide transition-colors cursor-pointer"
+          class="font-body font-semibold text-sm tracking-wide transition-colors cursor-pointer"
           class:text-coral={isActive(link.path)}
           class:text-white={!isActive(link.path)}
           class:opacity-70={!isActive(link.path)}
@@ -49,28 +58,62 @@
           {link.label}
         </button>
       {/each}
+
+      <button
+        class="text-white/70 hover:text-white transition-colors cursor-pointer p-1"
+        onclick={() => dark = !dark}
+        aria-label="Toggle theme"
+      >
+        {#if dark}
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+        {:else}
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        {/if}
+      </button>
     </div>
 
-    <button
-      class="md:hidden text-white cursor-pointer"
-      onclick={() => mobileOpen = !mobileOpen}
-      aria-label="Toggle menu"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-        {#if mobileOpen}
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+    <div class="md:hidden flex items-center gap-4">
+      <button
+        class="text-white/70 hover:text-white transition-colors cursor-pointer p-1"
+        onclick={() => dark = !dark}
+        aria-label="Toggle theme"
+      >
+        {#if dark}
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
         {:else}
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
         {/if}
-      </svg>
-    </button>
+      </button>
+
+      <button
+        class="text-white cursor-pointer"
+        onclick={() => mobileOpen = !mobileOpen}
+        aria-label="Toggle menu"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          {#if mobileOpen}
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          {:else}
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          {/if}
+        </svg>
+      </button>
+    </div>
   </div>
 
   {#if mobileOpen}
     <div class="md:hidden bg-navy border-t border-white/10 px-6 pb-4">
       {#each navLinks as link}
         <button
-          class="block w-full text-left py-3 font-body text-sm tracking-wide transition-colors cursor-pointer"
+          class="block w-full text-left py-3 font-body font-semibold text-sm tracking-wide transition-colors cursor-pointer"
           class:text-coral={isActive(link.path)}
           class:text-white={!isActive(link.path)}
           class:opacity-70={!isActive(link.path)}

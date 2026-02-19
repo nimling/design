@@ -33,6 +33,20 @@ export const neutralColors: ColorToken[] = [
   { name: 'Navy', hex: '#131322', usage: 'Dark mode background' },
 ]
 
+export const blueGrayColors: ColorToken[] = [
+  { name: 'Blue Gray 50', hex: '#F8F8FC', usage: 'Lightest tinted background' },
+  { name: 'Blue Gray 100', hex: '#F0F0F8', usage: 'Light section backgrounds' },
+  { name: 'Blue Gray 200', hex: '#E2E2EE', usage: 'Borders, dividers' },
+  { name: 'Blue Gray 300', hex: '#CDCDD9', usage: 'Input borders, separators' },
+  { name: 'Blue Gray 400', hex: '#A5A5B8', usage: 'Placeholder text, disabled' },
+  { name: 'Blue Gray 500', hex: '#7E7E94', usage: 'Muted text, captions' },
+  { name: 'Blue Gray 600', hex: '#5E5E72', usage: 'Secondary text' },
+  { name: 'Blue Gray 700', hex: '#454558', usage: 'Dark mode body text' },
+  { name: 'Blue Gray 800', hex: '#303042', usage: 'Dark mode card backgrounds' },
+  { name: 'Blue Gray 900', hex: '#1F1F30', usage: 'Dark mode elevated surfaces' },
+  { name: 'Blue Gray 950', hex: '#141422', usage: 'Dark mode deepest background' },
+]
+
 export const titleSpecs: TypeSpec[] = [
   { name: 'Title XL', family: 'Titillium Web', weight: 'Semi-Bold', weightValue: 600, size: '32px', lineHeight: '40px', usage: 'Page titles, hero headings' },
   { name: 'Title L', family: 'Titillium Web', weight: 'Semi-Bold', weightValue: 600, size: '24px', lineHeight: '24px', usage: 'Section headings' },
@@ -209,6 +223,24 @@ export const printLogos: LogoDownload[] = [
       { label: 'SVG No Bleed', href: '/logos/print/text-light-nobleed.svg' },
       { label: 'PDF Bleed', href: '/logos/print/text-light-bleed.pdf' },
       { label: 'PDF No Bleed', href: '/logos/print/text-light-nobleed.pdf' },
+    ],
+  },
+]
+
+export interface GraphicAsset {
+  label: string
+  description: string
+  preview: string
+  formats: LogoFormat[]
+}
+
+export const graphics: GraphicAsset[] = [
+  {
+    label: 'Teams Background',
+    description: 'Neon logo on dark ribbed background for Microsoft Teams',
+    preview: '/graphics/teams_bck.png',
+    formats: [
+      { label: 'PNG', href: '/graphics/teams_bck.png' },
     ],
   },
 ]
