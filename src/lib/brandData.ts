@@ -251,6 +251,14 @@ export const graphics: GraphicAsset[] = [
       { label: 'MP4', href: '/graphics/nimtech_logo_vignette.mp4' },
     ],
   },
+  {
+    label: 'Loading Spinner',
+    description: 'Animated N logo spinner with accent trace, standalone SMIL SVG',
+    preview: '/graphics/loading-spinner.svg',
+    formats: [
+      { label: 'SVG', href: '/graphics/loading-spinner.svg' },
+    ],
+  },
 ]
 
 export const logoGuidelines = [

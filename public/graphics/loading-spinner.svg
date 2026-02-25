@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 4226 3336">
+    <style>
+        svg { --l: #ffffff; --a: #FE947C; }
+        @media (prefers-color-scheme: light) {
+            svg { --l: #131322; --a: #E8624A; }
+        }
+    </style>
+    <defs>
+        <mask id="nm" maskUnits="userSpaceOnUse" x="0" y="0" width="4226" height="3336">
+            <rect width="4226" height="3336" fill="black"/>
+            <path d="M 4226 451 L 2840 451 L 2844 2868 L 466 455"
+                  pathLength="100"
+                  stroke="white" stroke-width="1200" stroke-linecap="round" stroke-linejoin="round" fill="none"
+                  stroke-dasharray="100" stroke-dashoffset="100">
+                <animate attributeName="stroke-dashoffset"
+                    values="100;0;0"
+                    keyTimes="0;0.5;1"
+                    keySplines="0.42 0 0.58 1;0 0 1 1"
+                    calcMode="spline"
+                    dur="3s"
+                    repeatCount="indefinite"/>
+            </path>
+            <circle r="479.5" fill="white">
+                <animateMotion
+                    path="M 4226 451 L 2840 451 L 2844 2868 L 466 455 L 479.5 3100 L 479.5 2650 L 479.5 2856.5"
+                    keyPoints="0;0.685;0.685;0.937;0.98;1;1;1;1"
+                    keyTimes="0;0.5;0.55;0.72;0.78;0.82;0.9;0.96;1"
+                    keySplines="0.42 0 0.58 1;0 0 1 1;0.55 0 1 0.45;0 0.55 0.45 1;0.42 0 0.58 1;0 0 1 1;0 0 1 1;0 0 1 1"
+                    calcMode="spline"
+                    rotate="0"
+                    dur="3s"
+                    repeatCount="indefinite"/>
+            </circle>
+        </mask>
+    </defs>
+
+    <g>
+        <path stroke="var(--l)" stroke-linecap="round" stroke-width="901" d="M466.086 455.621 2844.62 2868.91"/>
+        <path fill="var(--l)" d="M2390.94 2845.69c.15 248.8 201.96 450.38 450.77 450.23 248.8-.14 450.38-201.96 450.23-450.76l-901 .53Zm899.59-2394.956L3290.26.233943l-901 .531368.27 450.499689 901-.531Zm1.41 2394.426-1.41-2394.426-901 .531 1.41 2394.425 901-.53Z"/>
+        <path stroke="var(--l)" stroke-linecap="square" stroke-width="901" d="M3775 451h-935"/>
+    </g>
+
+    <g mask="url(#nm)">
+        <path stroke="var(--a)" stroke-linecap="round" stroke-width="901" d="M466.086 455.621 2844.62 2868.91"/>
+        <path fill="var(--a)" d="M2390.94 2845.69c.15 248.8 201.96 450.38 450.77 450.23 248.8-.14 450.38-201.96 450.23-450.76l-901 .53Zm899.59-2394.956L3290.26.233943l-901 .531368.27 450.499689 901-.531Zm1.41 2394.426-1.41-2394.426-901 .531 1.41 2394.425 901-.53Z"/>
+        <path stroke="var(--a)" stroke-linecap="square" stroke-width="901" d="M3775 451h-935"/>
+        <animate attributeName="opacity"
+            values="1;1;0;0"
+            keyTimes="0;0.9;0.96;1"
+            calcMode="linear"
+            dur="3s"
+            repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="479.5" cy="2856.5" r="479.5" fill="var(--a)" opacity="0">
+        <animate attributeName="opacity"
+            values="0;0;1;1;0;0"
+            keyTimes="0;0.81;0.82;0.9;0.96;1"
+            calcMode="linear"
+            dur="3s"
+            repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="479.5" fill="var(--a)">
+        <animateMotion
+            path="M 4226 451 L 2840 451 L 2844 2868 L 466 455 L 479.5 3100 L 479.5 2650 L 479.5 2856.5"
+            keyPoints="0;0.685;0.685;0.937;0.98;1;1;1;1"
+            keyTimes="0;0.5;0.55;0.72;0.78;0.82;0.9;0.96;1"
+            keySplines="0.42 0 0.58 1;0 0 1 1;0.55 0 1 0.45;0 0.55 0.45 1;0.42 0 0.58 1;0 0 1 1;0 0 1 1;0 0 1 1"
+            calcMode="spline"
+            rotate="0"
+            dur="3s"
+            repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+            values="1;1;1;1;1;1;1;0;0"
+            keyTimes="0;0.5;0.55;0.72;0.78;0.82;0.9;0.96;1"
+            calcMode="linear"
+            dur="3s"
+            repeatCount="indefinite"/>
+    </circle>
+</svg>
