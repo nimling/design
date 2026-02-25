@@ -243,6 +243,14 @@ export const graphics: GraphicAsset[] = [
       { label: 'PNG', href: '/graphics/teams_bck.png' },
     ],
   },
+  {
+    label: 'Logo Vignette',
+    description: 'Animated logo vignette for video intros and presentations',
+    preview: '/graphics/nimtech_logo_vignette.mp4',
+    formats: [
+      { label: 'MP4', href: '/graphics/nimtech_logo_vignette.mp4' },
+    ],
+  },
 ]
 
 export const logoGuidelines = [

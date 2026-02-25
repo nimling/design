@@ -16,7 +16,11 @@
         {#each graphics as graphic}
           <div class="rounded-xl overflow-hidden border border-soft-purple dark:border-bluegray-700">
             <div class="bg-soft-purple dark:bg-bluegray-700 flex items-center justify-center p-8">
-              <img src={graphic.preview} alt={graphic.label} class="max-h-40 w-auto" />
+              {#if graphic.preview.endsWith('.mp4')}
+                <video src={graphic.preview} class="max-h-40 w-auto" autoplay loop muted playsinline></video>
+              {:else}
+                <img src={graphic.preview} alt={graphic.label} class="max-h-40 w-auto" />
+              {/if}
             </div>
             <div class="bg-white dark:bg-bluegray-800 border-t border-soft-purple dark:border-bluegray-700 px-4 py-3">
               <p class="font-body font-medium text-sm text-navy dark:text-white">{graphic.label}</p>
