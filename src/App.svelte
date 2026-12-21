@@ -70,10 +70,9 @@
       component: () => import('@pages/LanguagePage.svelte'),
       translations: { nob: '/sprak' },
     },
-    '/for-ai': {
-      name: 'for-ai',
+    '/ai': {
+      name: 'ai',
       component: () => import('@pages/ForAiPage.svelte'),
-      translations: { nob: '/for-ki' },
     },
   }
 

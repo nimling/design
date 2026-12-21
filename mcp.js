@@ -162,7 +162,7 @@ function send(r, status, body) {
 
 function handle(r) {
     if (r.method === 'GET' && (r.headersIn['Accept'] || '').indexOf('text/html') >= 0) {
-        r.return(302, '/for-ai');
+        r.return(302, '/ai');
         return;
     }
     if (r.method !== 'POST') {

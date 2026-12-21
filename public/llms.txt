@@ -30,7 +30,7 @@ Hard rules, if you read nothing else: build with Svelte, Vue or plain HTML, and 
 
 ## For AI
 
-- [For AI](https://design.nim.io/for-ai): the rule files, the MCP server at https://design.nim.io/mcp with its tools, and how to install the Claude Code plugin
+- [For AI](https://design.nim.io/ai): the rule files, the MCP server at https://design.nim.io/mcp with its tools, and how to install the Claude Code plugin
 
 ## Files
 

@@ -118,10 +118,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://design.nim.io/for-ai</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/for-ai"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/for-ki"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/for-ai"/>
+    <loc>https://design.nim.io/ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/ai"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/ai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/ai"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

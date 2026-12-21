@@ -23,7 +23,7 @@ Every rule has a number that stays the same, so `design 81` always points to the
 
 ## Use it in an agent
 
-The MCP server at `https://design.nim.io/mcp` serves the files above over streamable HTTP, with no sign in. [For AI](https://design.nim.io/for-ai) on the site describes it in full.
+The MCP server at `https://design.nim.io/mcp` serves the files above over streamable HTTP, with no sign in. [For AI](https://design.nim.io/ai) on the site describes it in full.
 
 **Claude Code plugin**, which adds the server and a skill that picks the rules for the task:
 

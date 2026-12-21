@@ -37,7 +37,7 @@
           {/snippet}
         </Menu>
       {/each}
-      <a href="/for-ai" class={['link', { 'active': isActive('/for-ai') }]}>{$_('nav.forAi')}</a>
+      <a href="/ai" class={['link', { 'active': isActive('/ai') }]}>{$_('nav.forAi')}</a>
     </div>
 
     <div class="tools">
@@ -64,7 +64,7 @@
           <a href={link.path} class={{ 'selected': isActive(link.path) }} onclick={() => (mobileOpen = false)}>{$_(`nav.${link.key}`)}</a>
         {/each}
       {/each}
-      <a href="/for-ai" class={['for-ai', { 'selected': isActive('/for-ai') }]} onclick={() => (mobileOpen = false)}>{$_('nav.forAi')}</a>
+      <a href="/ai" class={['for-ai', { 'selected': isActive('/ai') }]} onclick={() => (mobileOpen = false)}>{$_('nav.forAi')}</a>
     </div>
   {/if}
 </nav>
