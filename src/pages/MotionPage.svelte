@@ -19,7 +19,7 @@
         <div class="card-foot">
           <div>
             <p class="card-label">{$_('motion.spinner.svelte')}</p>
-            <p class="card-desc mono">src/components/AnimatedMark.svelte</p>
+            <p class="card-desc">{$_('motion.spinner.svelteDesc')}</p>
           </div>
         </div>
       </div>

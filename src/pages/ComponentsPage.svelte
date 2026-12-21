@@ -56,16 +56,16 @@
         <span class="tag">{$_('components.specimens.tag')}</span>
       </div>
       <div class="row">
-        <div class="track" role="tablist">
+        <div class="pill-tabs" role="tablist">
           {#each [0, 1, 2] as i}
-            <button role="tab" aria-selected={tab === i} class={['seg', { 'on': tab === i }]} onclick={() => (tab = i)}>
+            <button role="tab" aria-selected={tab === i} class={['pill-tab', { on: tab === i }]} onclick={() => (tab = i)}>
               {$_(`components.specimens.tabs.${i}`)}
             </button>
           {/each}
         </div>
-        <div class="track round">
+        <div class="pill-tabs">
           {#each [0, 1] as i}
-            <button class={['seg', { 'on': segment === i }]} aria-pressed={segment === i} onclick={() => (segment = i)}>
+            <button class={['pill-tab', { on: segment === i }]} aria-pressed={segment === i} onclick={() => (segment = i)}>
               {$_(`components.specimens.views.${i}`)}
             </button>
           {/each}
@@ -203,32 +203,6 @@
     color: var(--mar-info-color);
     font-size: 0.75rem;
     font-weight: 500;
-  }
-
-  .track {
-    display: inline-flex;
-    gap: 0.125rem;
-    padding: var(--mar-track-inset);
-    border-radius: var(--mar-radius-field);
-    background: var(--mar-wire-fill);
-  }
-
-  .seg {
-    min-block-size: var(--mar-control-xs);
-    padding: var(--mar-control-pad-y) var(--mar-control-pad-x);
-    border-radius: calc(var(--mar-radius-field) - var(--mar-track-inset));
-    font-weight: 500;
-    color: var(--mar-text-muted-color);
-  }
-
-  .seg.on {
-    background: var(--mar-content-background);
-    color: var(--mar-text-color);
-  }
-
-  .track.round,
-  .track.round .seg {
-    border-radius: var(--mar-radius-full);
   }
 
   .field-label {

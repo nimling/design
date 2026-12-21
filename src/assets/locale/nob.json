@@ -276,8 +276,9 @@
     "spinner": {
       "title": "Den animerte N-en",
       "text": "Et korallfarget spor tegner N-en, og en prikk følger streken og lander som prikken i merket. Som lasteindikator går den i løkke mens en rute lastes. I navigasjonslinjen spilles den én gang når siden åpnes og igjen ved hover, og blir så stående som det rene merket.",
-      "svelte": "Svelte-komponent, CSS offset-path",
-      "smil": "Frittstående SVG, SMIL, følger systemets fargevalg"
+      "svelte": "I siden, CSS offset-path",
+      "smil": "Frittstående SVG, SMIL, følger systemets fargevalg",
+      "svelteDesc": "Går i løkke som lasteindikator, spilles én gang i navigasjonslinjen"
     },
     "wave": {
       "title": "Nimtech-bølgen",
@@ -481,7 +482,7 @@
       "title": "Høydestige",
       "text": "Hver kontroll står på en av fem høyder.",
       "items": {
-        "xs": "Fanesegmenter og merkelapper i et spor",
+        "xs": "Faner og merkelapper",
         "sm": "Knapper, ikonknapper, veksleknapper, knapper i sidehodet",
         "md": "Felt, nedtrekk, meny- og listerader, elementer i sidefeltet",
         "lg": "Romslige listerader, og felt ved grov peker",
@@ -505,7 +506,7 @@
       "text": "Fem trinn, valgt etter hva tingen er, ikke etter smak.",
       "items": {
         "control": "Knapper, merkelapper, små blokker",
-        "field": "Felt, fanespor, vekslespor, menyer",
+        "field": "Felt, faner, veksleknapper, menyer",
         "content": "Kort, paneler, tabeller",
         "dialog": "Dialoger og glasskort",
         "full": "Ikonknapper, piller, mobilfeltet"
@@ -517,7 +518,7 @@
       "En kontroll tar høyden fra stigen og luften fra tokenene; ingen komponent bærer egne tall",
       "Ingen størrelsesprop: ingen sm og md, ingen pikseltall, ingen kompakt modus. En komponent skalerer med skriftstørrelsen",
       "En knapp med bare ikon er en sirkel med samme høyde som tekstknappen ved siden av",
-      "Faner er ett spor med segmenter; det valgte segmentet er en fylling, uten ring og uten glorie",
+      "Faner er ett glasspor med en hårlinjekant. Den valgte fanen fyller hele høyden i velgertonen, uten ring og uten glorie; de andre er dempet tekst",
       "En ledetekst står over feltet, aldri inni, og en plassholder er aldri en ledetekst",
       "Enhetene er em og rem; px bare til hårlinjer"
     ],
@@ -596,18 +597,22 @@
     },
     "cards": {
       "title": "Kort og seksjoner",
-      "text": "En seksjon er en del av én post. Et kort er en ting som står på egne bein.",
-      "section": "Seksjoner: en tittel, en skillelinje, så rader, flatt på siden",
-      "card": "Kort: selvstendige objekter, gjentatt i et rutenett",
+      "text": "Slik Bookable og Samna Auth bygger sidene sine i dag, som anbefalinger. En seksjon er en del av en side. Et kort er en ting som står på egne bein.",
+      "section": "Feltene og innstillingene til en post: seksjoner, flatt på siden",
+      "group": "En gruppe på en oversiktsside: en seksjon med et rutenett av kort",
+      "unit": "En enhet med egen handling: et kort, med varselet som et kort under",
+      "inside": "Seksjoner kan ligge inni et kort",
       "dontNest": "Et kort inni et kort",
       "dontRows": "Et kort per rad i en liste",
       "rules": [
-        "En detaljside og et skjema er seksjoner i rekkefølge, hver med tittel, beskrivelse, skillelinje og handlinger",
-        "Et kort er et selvstendig objekt: en post i et rutenett, en flis på et dashbord, et varsel",
-        "En liste er én liste med tynne skillelinjer, aldri et kort per rad",
-        "En tabell som er hele siden går kant til kant, uten seksjon, kort eller tittel rundt",
-        "Et kort har ingen skygge og ingen skillelinjer inni; innholdet har luft, eller går kant til kant for en tabell, et diagram eller et kart",
-        "En feil eller et varsel er et eget kort rett under kortet det hører til, så hovedkortet aldri flytter seg når det dukker opp"
+        "Feltene og innstillingene til én post er seksjoner: en tittel, en kort beskrivelse, hjelp- eller redigerhandlingen ved tittelen, så rader med ledetekst og verdi, uten ramme rundt",
+        "En gruppe på en oversikts- eller listeside er også en seksjon, med et antall eller én handling ved tittelen, og et rutenett av kort eller en tabell som innhold",
+        "En ting som gjentas i et rutenett er et kort, alle i samme størrelse",
+        "En selvstendig enhet med egen handling er et kort: innloggingskortet, en kassaoppsummering med bestillingsknappen i bunnen, et lite skjema som fylles ut én gang inne på en annen side",
+        "En side som er et helt skjema er seksjoner, med Lagre i sidehodet; et lite skjema inne på en annen side er et kort med Lagre i bunnen",
+        "Seksjoner kan ligge inni et kort. Et kort ligger aldri inni et kort",
+        "En lang liste er en tabell, og en kort er rader i en seksjon eller et kort; aldri et kort per rad",
+        "En feil eller et varsel er et eget kort rett under kortet det hører til, utenfor flyten, så hovedkortet aldri flytter seg"
       ]
     },
     "nesting": {
@@ -748,7 +753,7 @@
   },
   "language": {
     "title": "Språk",
-    "subtitle": "Denne siden snakker norsk og engelsk. Her er velgeren, og hvordan oversettelsene er koblet opp, på samme måte som på nim.io.",
+    "subtitle": "Denne siden snakker norsk og engelsk. Her er velgeren, og hvordan vi anbefaler å koble opp oversettelser.",
     "selector": {
       "title": "Velgeren",
       "text": "Velgeren står i navigasjonslinjen, oppe til høyre: kortkoden for gjeldende språk og en pil, som åpner et nedtrekk med hvert språk under sitt eget navn. Dette er den samme kontrollen, rett i siden.",
@@ -761,21 +766,16 @@
         "Sidens lang-attributt følger valget"
       ]
     },
-    "setup": {
-      "title": "Oppsett",
-      "text": "Én JSON-fil per språk under src/assets/locale. Reservespråket følger med i pakken; de andre lastes ved behov."
-    },
-    "usage": {
-      "title": "I en komponent og i ruter",
-      "text": "En komponent leser tekst gjennom $_. Ruter har en oversatt sti per språk, så en adresse leses på den besøkendes språk og åpner siden på det."
-    },
-    "rulesTitle": "Regler",
-    "rules": [
-      "Ingen synlig tekst skrives i en komponent; hver streng er en nøkkel i språkfilene",
-      "Nøkler grupperes per side og navngis etter hva teksten er, ikke hva den sier",
-      "Begge filene har de samme nøklene",
-      "Svelte-apper bruker svelte-i18n, Vue-apper bruker vue-i18n",
-      "Navn på produkter, skrifter og tokens oversettes ikke"
-    ]
+    "wiring": {
+      "title": "Slik anbefaler vi å koble det opp",
+      "text": "Anbefalinger, ikke en fast oppskrift: følg det appen allerede gjør, og bruk disse når du starter på nytt.",
+      "rules": [
+        "svelte-i18n i Svelte-apper og vue-i18n i Vue-apper",
+        "Én JSON-fil per språk, ved siden av appens kildekode; reservespråket følger med i pakken, de andre lastes når de velges",
+        "Hver synlige tekst som en nøkkel, gruppert per side og navngitt etter hva teksten er",
+        "Oversatte rutestier, så en adresse leses på den besøkendes språk",
+        "Navn på produkter, skrifter og tokens oversettes ikke"
+      ]
+    }
   }
 }

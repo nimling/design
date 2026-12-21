@@ -53,7 +53,7 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 
 | Token | Value | Used by |
 |---|---|---|
-| `--mar-control-xs` | 1.5rem | Tab segments and tags in a track |
+| `--mar-control-xs` | 1.5rem | Tabs and tags |
 | `--mar-control-sm` | 1.75rem | Buttons, icon buttons, toggle buttons, header buttons |
 | `--mar-control-md` | 2rem | Fields, dropdown triggers, menu and list rows, sidebar items |
 | `--mar-control-lg` | 2.25rem | Roomy list rows, fields on a coarse pointer |
@@ -65,7 +65,7 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 | `--mar-gap-items` | 0.5em | Between controls in one row |
 | `--mar-gap-groups` | 1em | Between groups of controls |
 | `--mar-radius-control` | 0.375rem | Buttons, tags |
-| `--mar-radius-field` | 0.625rem | Fields, tab and toggle tracks, menus |
+| `--mar-radius-field` | 0.625rem | Fields, tabs, toggle groups, menus |
 | `--mar-radius-content` | 0.75rem | Cards, panels, tables |
 | `--mar-radius-dialog` | 1.25rem | Dialogs, glass cards |
 | `--mar-radius-full` | 999em | Icon buttons, pills, the mobile bar |
@@ -73,7 +73,7 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 21. A control takes its height from the ladder and its padding from the tokens, so a button, a tab and a field side by side line up.
 22. No size variants: no `sm` and `md`, no pixel number, no compact mode. A component scales with its font size.
 23. An icon only button is a circle on the height of the text button beside it.
-24. Tabs are one track with segments. The selected segment is a fill, with no ring and no halo.
+24. Tabs are one glass track with a hairline border and the field radius. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text at 0.75em, weight 500.
 25. A label sits above its field. A placeholder is never a label.
 
 ## Sidebars
@@ -106,11 +106,13 @@ The header has four places and a page fills them; it never adds one.
 
 ## Cards and sections
 
-43. A section is a part of one record: a title, its description, a divider and its rows, flat on the page. A detail page and a form are sections in order.
-44. A card is a thing that stands on its own: a record in a grid, a dashboard tile, a notice.
-45. A list is one list with thin dividers, never a card per row.
-46. A card has no shadow and no dividers inside. Its body is padded, or edge to edge for a table, a chart or a map.
-47. An error or notice is its own card directly below the card it belongs to, so the main card never moves when it appears.
+A section is a part of a page. A card is a thing that stands on its own.
+
+43. The fields and settings of one record are sections: a title, a short description, its help or edit action beside the title, then label and value rows, with no frame around them.
+44. A group on an overview or list page is a section, with a count or one action beside its title and a grid of cards or a table as its body.
+45. An item repeated in a grid is a card, all of one size. A self contained unit with its own action is a card: a sign in card, a checkout summary with its order button in the footer, a small form filled once inside another page.
+46. A page that is a whole form is sections with Save in the page header; a small form inside another page is a card with Save in its footer.
+47. Sections can sit inside a card; a card never sits inside a card. A long list is a table and a short one is rows in a section or a card, never a card per row. A card has no shadow, and its body is padded, or edge to edge for a table, a chart or a map. An error or notice is its own card directly below the card it belongs to, out of the flow, so the main card never moves.
 
 ## Page types
 

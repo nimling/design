@@ -1,6 +1,7 @@
 <script lang="ts">
   import { _ } from 'svelte-i18n'
   import PageHero from '@components/PageHero.svelte'
+  import CodeBlock from '@components/CodeBlock.svelte'
   import Rules from '@components/Rules.svelte'
   import nimtechTheme from '@/themes/nimtech.css?raw'
 
@@ -64,9 +65,9 @@
   <section class="block">
     <h2 class="title-lg">{$_('theme.layers.title')}</h2>
     <p class="text">{$_('theme.layers.text')}</p>
-    <div class="split">
+    <div class="code-split">
       <div class="panel"><Rules key="theme.layers.rules" dot="var(--nim-indigo)" /></div>
-      <pre class="code">{layers}</pre>
+      <CodeBlock code={layers} lang="css" />
     </div>
   </section>
 
@@ -98,7 +99,7 @@
   <section class="block">
     <h2 class="title-lg">{$_('theme.dark.title')}</h2>
     <p class="text">{$_('theme.dark.text')}</p>
-    <pre class="code">{prePaint}</pre>
+    <CodeBlock code={prePaint} lang="html" />
   </section>
 
   <section class="block">
@@ -108,7 +109,7 @@
       <span class="mono small muted">data-mar-theme="nimtech" · @nimling/components-nimtech 0.2.502</span>
       <button class="chip" onclick={download}>{$_('theme.palette.download')}</button>
     </div>
-    <pre class="code tall">{nimtechTheme}</pre>
+    <CodeBlock code={nimtechTheme} lang="css" tall />
   </section>
 
   <section>
@@ -118,7 +119,7 @@
 </div>
 
 <style>
-  .split {
+  .code-split {
     display: grid;
     gap: 1.5rem;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
@@ -132,9 +133,5 @@
     justify-content: space-between;
     gap: 0.75rem;
     margin-block-end: 1rem;
-  }
-
-  .tall {
-    max-block-size: 36rem;
   }
 </style>

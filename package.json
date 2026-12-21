@@ -20,6 +20,7 @@
     "vite": "^8.4.4"
   },
   "dependencies": {
+    "shiki": "^4.6.1",
     "sly-svelte-location-router": "^3.4.0",
     "svelte-i18n": "^4.0.1"
   }

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { _ } from 'svelte-i18n'
   import PageHero from '@components/PageHero.svelte'
+  import CodeBlock from '@components/CodeBlock.svelte'
   import Example from '@components/Example.svelte'
   import Rules from '@components/Rules.svelte'
 
@@ -148,19 +149,56 @@
     <div class="verdicts">
       <Example verdict="do" title={$_('layout.cards.section')}>
         <div class="wf">
-          <div class="wf-title"></div>
-          <div class="wf-divider"></div>
-          <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
-          <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
-          <div class="wf-title" style="margin-block-start: 0.5rem"></div>
-          <div class="wf-divider"></div>
-          <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
+          {#each [0, 1] as i (i)}
+            <div class="wf" style="--wf-gap: 0.375rem">
+              <div class="wf-row split">
+                <div class="wf-title"></div>
+                <span class="wf-btn round">?</span>
+              </div>
+              <div class="wf-line" style="--w: 55%"></div>
+              <div class="wf-divider"></div>
+              <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
+              <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
+            </div>
+          {/each}
         </div>
       </Example>
-      <Example verdict="do" title={$_('layout.cards.card')}>
-        <div class="wf-grid">
-          {#each [0, 1, 2, 3] as i (i)}
-            <div class="wf-box"><div class="wf-title" style="inline-size: 60%"></div><div class="wf-line"></div><div class="wf-line" style="--w: 50%"></div></div>
+      <Example verdict="do" title={$_('layout.cards.group')}>
+        <div class="wf">
+          <div class="wf-row split">
+            <div class="wf-row"><div class="wf-title" style="inline-size: 6rem"></div><span class="wf-pill on">4</span></div>
+            <span class="wf-btn">{$_('layout.labels.view')}</span>
+          </div>
+          <div class="wf-grid">
+            {#each [0, 1, 2, 3] as i (i)}
+              <div class="wf-box"><div class="wf-title" style="inline-size: 60%"></div><div class="wf-line"></div><div class="wf-line" style="--w: 50%"></div></div>
+            {/each}
+          </div>
+        </div>
+      </Example>
+      <Example verdict="do" title={$_('layout.cards.unit')}>
+        <div class="wf unit">
+          <div class="wf-box">
+            <div class="wf-title"></div>
+            <div class="wf-row split"><div class="wf-line" style="--w: 40%"></div><div class="wf-line" style="--w: 15%"></div></div>
+            <div class="wf-row split"><div class="wf-line" style="--w: 50%"></div><div class="wf-line" style="--w: 15%"></div></div>
+            <div class="wf-divider"></div>
+            <div class="wf-row split"><div class="wf-title" style="inline-size: 25%"></div><span class="wf-btn primary">{$_('layout.labels.primary')}</span></div>
+          </div>
+          <div class="wf-box info" style="min-block-size: 0">
+            <div class="wf-title" style="inline-size: 45%"></div>
+            <div class="wf-line" style="--w: 70%"></div>
+          </div>
+        </div>
+      </Example>
+      <Example verdict="do" title={$_('layout.cards.inside')}>
+        <div class="wf-box">
+          {#each [0, 1] as i (i)}
+            <div class="wf" style="--wf-gap: 0.375rem">
+              <div class="wf-title" style="inline-size: 45%"></div>
+              <div class="wf-divider"></div>
+              <div class="wf-row"><div class="wf-line" style="--w: 30%"></div><div class="wf-line wf-fill"></div></div>
+            </div>
           {/each}
         </div>
       </Example>
@@ -204,10 +242,10 @@
   <section>
     <h2 class="title-lg">{$_('layout.css.title')}</h2>
     <p class="text">{$_('layout.css.text')}</p>
-    <div class="split">
-      <pre class="code">{containerQuery}</pre>
+    <div class="code-split">
+      <CodeBlock code={containerQuery} lang="css" />
       <div class="stack">
-        <pre class="code">{collapse}</pre>
+        <CodeBlock code={collapse} lang="css" />
         <div class="panel">
           <button class="chip" aria-expanded={open} onclick={() => (open = !open)}>{$_('layout.css.toggle')}</button>
           <div class={['fold', { open }]}>
@@ -225,7 +263,11 @@
     margin-block-start: 1.5rem;
   }
 
-  .split {
+  .unit {
+    max-inline-size: 22rem;
+  }
+
+  .code-split {
     display: grid;
     gap: 1.5rem;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));

@@ -24,7 +24,7 @@ How code for a Nimtech frontend is written. Load this before writing or changing
 ## Text
 
 14. Every string a person sees is a key in the locale files, read through i18n. No visible text is written in a component.
-15. One JSON file per language under `src/assets/locale`. The fallback language is bundled, the others load on demand, and every file holds the same keys.
+15. One JSON file per language beside the app source. The fallback language is bundled, the others load on demand, and every file holds the same keys.
 16. Keys are grouped by page and named for what the text is, not for what it says.
 17. Routes carry a translated path per language, so an address reads in the visitor's language and opens the page in it.
 18. Names of products, fonts and tokens are not translated.

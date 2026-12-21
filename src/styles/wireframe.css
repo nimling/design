@@ -146,21 +146,20 @@
 
 .wf-pills {
   display: inline-flex;
-  gap: 0.125rem;
-  padding: 0.125rem;
-  border-radius: var(--mar-radius-full);
-  background: var(--mar-wire-fill);
+  border-radius: var(--mar-tabs-radius);
+  border: 1px solid var(--mar-wire-strong);
+  overflow: hidden;
 }
 
 .wf-pill {
   padding: 0.125rem 0.5rem;
-  border-radius: var(--mar-radius-full);
+  border-radius: inherit;
   font-size: 0.6875rem;
 }
 
 .wf-pill.on {
-  background: var(--mar-content-background);
-  color: var(--mar-text-color);
+  background: var(--mar-selector-bg);
+  color: var(--mar-selector-color);
 }
 
 .wf-shell {

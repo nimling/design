@@ -276,8 +276,9 @@
     "spinner": {
       "title": "The animated N",
       "text": "A coral trace draws the N, and a dot rides the stroke and lands as the dot of the mark. As the loader it loops while a route loads. In the navigation bar it plays once when the page opens and again on hover, then rests as the plain mark.",
-      "svelte": "Svelte component, CSS offset-path",
-      "smil": "Standalone SVG, SMIL, follows the system color scheme"
+      "svelte": "In the page, CSS offset-path",
+      "smil": "Standalone SVG, SMIL, follows the system color scheme",
+      "svelteDesc": "Loops as the loader, plays once in the navigation bar"
     },
     "wave": {
       "title": "The Nimtech wave",
@@ -481,7 +482,7 @@
       "title": "Height ladder",
       "text": "Every control sits on one of five heights.",
       "items": {
-        "xs": "Tab segments and tags in a track",
+        "xs": "Tabs and tags",
         "sm": "Buttons, icon buttons, toggle buttons, header buttons",
         "md": "Fields, dropdown triggers, menu and list rows, sidebar items",
         "lg": "Roomy list rows and fields on a coarse pointer",
@@ -505,7 +506,7 @@
       "text": "Five steps, picked by what the thing is, not by taste.",
       "items": {
         "control": "Buttons, tags, small blocks",
-        "field": "Fields, tab tracks, toggle tracks, menus",
+        "field": "Fields, tabs, toggle groups, menus",
         "content": "Cards, panels, tables",
         "dialog": "Dialogs and glass cards",
         "full": "Icon buttons, pills, the mobile bar"
@@ -517,7 +518,7 @@
       "A control takes its height from the ladder and its padding from the tokens; no component carries its own numbers",
       "No size prop: no sm and md variants, no pixel number, no compact mode. A component scales with its font size",
       "An icon only button is a circle on the same height as a text button beside it",
-      "Tabs are one track with segments; the selected segment is a fill, with no ring and no halo",
+      "Tabs are one glass track with a hairline border. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text",
       "A label sits above its field, never inside it, and a placeholder is never a label",
       "Units are em and rem; px only for hairlines"
     ],
@@ -596,18 +597,22 @@
     },
     "cards": {
       "title": "Cards and sections",
-      "text": "A section is a part of one record. A card is a thing that stands on its own.",
-      "section": "Sections: a title, a divider, then rows, flat on the page",
-      "card": "Cards: self contained objects, repeated in a grid",
+      "text": "How Bookable and Samna Auth build their pages today, as recommendations. A section is a part of a page. A card is a thing that stands on its own.",
+      "section": "A record's fields and settings: sections, flat on the page",
+      "group": "A group on an overview page: a section whose body is a grid of cards",
+      "unit": "A unit with its own action: a card, with its notice as a card below",
+      "inside": "Sections may sit inside a card",
       "dontNest": "A card inside a card",
       "dontRows": "A card per row of a list",
       "rules": [
-        "A detail page and a form are sections in order, each a title, its description, a divider and its actions",
-        "A card is a self contained object: a record in a grid, a dashboard tile, a notice",
-        "A list is one list with thin dividers, never a card per row",
-        "A table that is the whole page sits edge to edge, with no section, card or title around it",
-        "A card has no shadow and no dividers inside; its body is padded, or edge to edge for a table, chart or map",
-        "An error or notice is its own card directly below the card it belongs to, so the main card never moves when it appears"
+        "The fields and settings of one record are sections: a title, a short description, its help or edit action beside the title, then label and value rows, with no frame around them",
+        "A group on an overview or list page is a section too, with a count or one action beside its title, and a grid of cards or a table as its body",
+        "An item repeated in a grid is a card, all of one size",
+        "A self contained unit with its own action is a card: the sign in card, a checkout summary with its order button in the footer, a small form filled once inside another page",
+        "A page that is a whole form is sections, with Save in the page header; a small form inside another page is a card with Save in its footer",
+        "Sections can sit inside a card. A card never sits inside a card",
+        "A long list is a table, and a short one is rows in a section or a card; never a card per row",
+        "An error or notice is its own card directly below the card it belongs to, out of the flow, so the main card never moves"
       ]
     },
     "nesting": {
@@ -748,7 +753,7 @@
   },
   "language": {
     "title": "Language",
-    "subtitle": "This site speaks Norwegian and English. Here is the selector and how the translations are wired, the same way as on nim.io.",
+    "subtitle": "This site speaks Norwegian and English. Here is the selector, and how we recommend wiring translations.",
     "selector": {
       "title": "The selector",
       "text": "The selector sits in the navigation bar, top right: the short code of the current language and a chevron, opening a dropdown with each language under its own name. This is the same control, inline.",
@@ -761,21 +766,16 @@
         "The lang attribute of the page follows the choice"
       ]
     },
-    "setup": {
-      "title": "Setup",
-      "text": "One JSON file per language under src/assets/locale. The fallback language is bundled; the others load on demand."
-    },
-    "usage": {
-      "title": "In a component and in routes",
-      "text": "A component reads text through the $_ store. Routes carry a translated path per language, so an address reads in the visitor's language and opens the page in it."
-    },
-    "rulesTitle": "Rules",
-    "rules": [
-      "No visible text is written in a component; every string is a key in the locale files",
-      "Keys are grouped by page and named for what the text is, not for what it says",
-      "Both files hold the same keys",
-      "Svelte apps use svelte-i18n, Vue apps use vue-i18n",
-      "Names of products, fonts and tokens are not translated"
-    ]
+    "wiring": {
+      "title": "How we recommend wiring it",
+      "text": "Recommendations, not a fixed recipe: follow what the app already does, and reach for these when starting fresh.",
+      "rules": [
+        "svelte-i18n in Svelte apps and vue-i18n in Vue apps",
+        "One JSON file per language, kept beside the app source; the fallback language bundled, the others loaded when chosen",
+        "Every visible string as a key, grouped by page and named for what the text is",
+        "Translated route paths, so an address reads in the visitor's language",
+        "Names of products, fonts and tokens left untranslated"
+      ]
+    }
   }
 }

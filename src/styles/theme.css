@@ -60,6 +60,10 @@
   --mar-code-literal: #eda595;
   --mar-code-string: color-mix(in srgb, #6966da 45%, #ffffff);
   --mar-code-comment: #7e7e94;
+  --mar-code-function: color-mix(in srgb, #6966da 70%, #ffffff);
+  --mar-code-name: color-mix(in srgb, #eda595 60%, #ffffff);
+  --mar-code-tag: color-mix(in srgb, #fe947c 70%, #6966da);
+  --mar-code-default: #cdcdd9;
 }
 
 :root,
@@ -88,6 +92,9 @@
   --mar-highlight-background: var(--nim-light-bg);
   --mar-chip-background: var(--nim-soft-purple);
   --mar-chip-color: color-mix(in srgb, var(--nim-navy) 70%, transparent);
+  --mar-selector-bg: var(--nim-bluegray-200);
+  --mar-selector-color: var(--nim-navy);
+  --mar-tab-color: var(--nim-bluegray-600);
   --mar-stage-dark: var(--nim-navy);
   --mar-stage-light: var(--nim-soft-purple);
   --mar-accent-color: var(--nim-coral);
@@ -117,12 +124,17 @@
   --mar-highlight-background: var(--nim-bluegray-800);
   --mar-chip-background: var(--nim-bluegray-700);
   --mar-chip-color: color-mix(in srgb, #ffffff 85%, transparent);
+  --mar-selector-bg: var(--nim-bluegray-700);
+  --mar-selector-color: #ffffff;
+  --mar-tab-color: var(--nim-bluegray-400);
   --mar-stage-dark: var(--nim-bluegray-900);
   --mar-stage-light: var(--nim-bluegray-700);
   --mar-info-color: color-mix(in srgb, var(--nim-indigo) 70%, #ffffff);
   --mar-info-contrast-color: var(--nim-navy);
   --mar-success-color: #4ade80;
   --mar-danger-color: #f87171;
+
+  --mar-code-bg: var(--nim-bluegray-900);
 
   --mar-wire-fill: var(--nim-bluegray-700);
   --mar-wire-strong: var(--nim-bluegray-600);
@@ -152,5 +164,6 @@
   --mar-radius-control: 0.375rem;
   --mar-radius-field: 0.625rem;
   --mar-radius-dialog: 1.25rem;
-  --mar-track-inset: 0.1875rem;
+  --mar-tabs-radius: 0.625em;
+  --glass-blur: 0.75em;
 }
