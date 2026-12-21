@@ -34,7 +34,7 @@
     },
     "statement": {
       "title": "One shell, one page structure, one grid",
-      "quote": "Consumers compose; the library designs. An app picks a page type and fills its slots, and never builds a layout of its own.",
+      "quote": "Pages compose; the design system designs. An app picks a page type and fills its slots, and never builds a layout of its own.",
       "label": "way to build a page"
     },
     "groups": {
@@ -329,7 +329,7 @@
         },
         "vue": {
           "name": "Vue 3",
-          "text": "The larger apps on the Mar component library: nimployer and Bookable."
+          "text": "The larger apps: nimployer and Bookable."
         },
         "html": {
           "name": "Plain HTML and CSS",
@@ -352,9 +352,6 @@
       "package": "Package",
       "for": "What it is for",
       "items": {
-        "mar": "Mar, our component library for Vue 3 and Svelte 5. The shell, the page, the header, buttons, inputs and tables of every app",
-        "marblocks": "The block document editor and reader",
-        "nimquery": "Typed API client generated from an OpenAPI spec",
         "router": "Routing in Svelte apps, with translated routes",
         "svelteI18n": "Translations in Svelte apps",
         "vueRouter": "Routing in Vue apps",
@@ -379,7 +376,7 @@
         },
         "uiKits": {
           "what": "Third party UI kits and component libraries",
-          "instead": "Mar, @nimling/components-nimtech"
+          "instead": "Our own components, built on the theme tokens"
         },
         "cssInJs": {
           "what": "CSS in JS and runtime style libraries",
@@ -411,9 +408,9 @@
       "text": "A brand value is named once, a semantic token gives it a job per theme, and a component reads only the semantic token.",
       "rules": [
         "Brand tokens hold the raw palette: --nim-coral, --nim-navy, --nim-bluegray-700",
-        "Semantic tokens say what a color is for and are set once per theme: --mar-text-color, --mar-content-background",
+        "Semantic tokens say what a color is for and are set once per theme: --text-color, --content-background",
         "Components read semantic tokens only, so dark mode needs no component code",
-        "The semantic names are the Mar names, so a page styled this way and a Mar component share one theme"
+        "A semantic name says what a color is for, never what it is: --text-color, never --navy-text"
       ]
     },
     "semantic": {
@@ -428,8 +425,8 @@
       "text": "The theme is data-theme on the root element. A small script in the head sets it before the first paint, from the stored choice or the system setting, so the page never flashes the wrong theme. The visitor's own choice is kept."
     },
     "palette": {
-      "title": "The whole Nimtech theme",
-      "text": "This is the Nimtech palette as the component library ships it, the one nimployer runs on. It is shown whole as the example of how a theme is written: one block for light, one for dark, every value a token or a color-mix of brand values.",
+      "title": "The whole theme",
+      "text": "The theme this site runs on, shown whole as the example of how a theme is written: brand values named once, one block for light, one for dark, and every semantic value a token or a color-mix of brand values.",
       "download": "Download CSS"
     },
     "rulesTitle": "Rules",
@@ -439,16 +436,12 @@
       "Separate surfaces with a surface step and a hairline before reaching for a shadow; a shadow means the thing floats",
       "Glass is chosen for a surface over imagery, never a default, and it falls back to a solid surface under prefers-reduced-transparency",
       "No colored stripe down one side of a card, alert or row",
-      "Mar tokens are changed in the component library, never overridden in an app"
+      "A token is changed where it is defined, never overridden in one component or one page"
     ]
   },
   "components": {
     "title": "Components",
     "subtitle": "One set of heights, padding, gaps and radii, so a button, a tab and a field look like they belong together.",
-    "source": {
-      "title": "Where these come from",
-      "text": "The component library has no shared sizing rule yet: each component carries its own numbers. These values are taken from the components Bookable runs on, where the result looks right, and brought down to one scale. The token names on this page are new and proposed here; they are not in the library yet."
-    },
     "specimens": {
       "title": "Specimens",
       "text": "Typical controls drawn with the tokens below.",
@@ -521,21 +514,7 @@
       "Tabs are one glass track with a hairline border. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text",
       "A label sits above its field, never inside it, and a placeholder is never a label",
       "Units are em and rem; px only for hairlines"
-    ],
-    "drift": {
-      "title": "Where the library disagrees with itself today",
-      "text": "The differences found while reading the components, listed so they can be closed in the library.",
-      "items": [
-        "Buttons: MarButton is about 25px tall with 6px corners, SamButton is 31.5px with 8px corners, and an icon only MarButton is 24px beside a 28px MarIconBtn",
-        "Tabs: MarPillTabs has 10px corners and no inset, MarTabs pill is fully round, MarTabs slick is 6px with a 3px inset",
-        "Chips: MarTag has 3px corners, SamTag 6px, and the font sizes differ",
-        "Fields: the field is 30px, SamInput is 31.5px, and the search input resolves the same radius token to a different value",
-        "Rows: a menu row is about 28px with no set height, a dropdown row is 32px, a toggle list row is 36px",
-        "Containers: MarCard pads 20px, while SamCard, the glass card and the dialog pad 24px",
-        "No component uses a concentric radius",
-        "Units mix px, rem and em"
-      ]
-    }
+    ]
   },
   "layout": {
     "title": "Layout",
@@ -643,7 +622,7 @@
   "pages": {
     "title": "Pages",
     "subtitle": "Every page is one of five types. Name the type before drawing anything.",
-    "intro": "A page that fits none of the five is a question for the component library, never a layout an app makes up on its own.",
+    "intro": "A page that fits none of the five is a question for the design system, never a layout an app makes up on its own.",
     "shared": [
       "Every page has the same header, with the same places",
       "The header owns the actions; no section saves on its own",
@@ -688,7 +667,7 @@
         "title": "An app",
         "rules": [
           "A tool people sign in to and work in: nimployer, Bookable",
-          "One shell from the component library, with a sidebar",
+          "One shell, with a sidebar",
           "Every page is one of the five page types",
           "Dense and compact; the content is the person's own data"
         ]
@@ -711,7 +690,7 @@
         "One shell, placed once at the root of the app",
         "The page is flat against the shell while the sidebar is closed, and rounds its corners toward a pane that is open",
         "The page header collapses as the content scrolls, keeping the title and the actions",
-        "A layout an app builds for itself is drift, to be moved into the component library"
+        "A layout an app builds for itself is drift, to be moved into the shared shell"
       ]
     },
     "mobile": {

@@ -98,7 +98,7 @@
     min-inline-size: max-content;
     display: grid;
     padding: 0.25rem;
-    border-radius: var(--mar-radius-content);
+    border-radius: var(--radius-content);
     border: 1px solid var(--nim-dark-border);
     background: var(--nim-navy);
     box-shadow: 0 0.75em 2em -0.5em color-mix(in oklab, #000000, transparent 50%);
@@ -114,7 +114,7 @@
   .panel :global(button) {
     display: block;
     padding: 0.5rem 0.875rem;
-    border-radius: var(--mar-radius-block);
+    border-radius: var(--radius-block);
     font-size: var(--nim-body-sm);
     font-weight: 500;
     color: color-mix(in srgb, #ffffff 80%, transparent);

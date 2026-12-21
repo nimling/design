@@ -204,7 +204,7 @@
   .bar {
     inline-size: 3rem;
     block-size: 0.25rem;
-    border-radius: var(--mar-radius-full);
+    border-radius: var(--radius-full);
   }
 
   .bar.indigo {

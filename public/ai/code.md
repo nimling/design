@@ -4,10 +4,10 @@ How code for a Nimtech frontend is written. Load this before writing or changing
 
 ## Stack
 
-1. Build with Svelte 5, Vue 3 or plain HTML and CSS. Svelte for sites and lighter apps, Vue for the larger apps on Mar, plain HTML for pages a service serves itself.
-2. React only when a customer's codebase or a dependency with no alternative demands it, because every other Nimtech frontend shares one component library that React cannot use.
+1. Build with Svelte 5, Vue 3 or plain HTML and CSS. Svelte for sites and lighter apps, Vue for the larger apps, plain HTML for pages a service serves itself.
+2. React only when a customer's codebase or a dependency with no alternative demands it. It is never a default and never chosen for a new Nimtech product.
 3. Never Tailwind and no other utility class framework: the look lives in tokens and scoped styles, and utility classes scatter it across the markup.
-4. Components come from Mar, `@nimling/components-nimtech`. No third party UI kit and no CSS in JS library.
+4. Components are our own, built on the tokens below. No third party UI kit and no CSS in JS library.
 5. pnpm is the only package manager. Vite builds and TypeScript types every script and component.
 6. Svelte apps route with `sly-svelte-location-router` and translate with `svelte-i18n`. Vue apps use `vue-router` and `vue-i18n`.
 
@@ -43,11 +43,11 @@ How code for a Nimtech frontend is written. Load this before writing or changing
 
 ## Tokens
 
-28. A color reaches a component through three layers: a brand token holds the raw value (`--nim-coral`), a semantic token gives it a job per theme (`--mar-text-color`), and the component reads only the semantic token. Dark mode then needs no component code.
-29. The semantic names are Mar's, so a page styled this way and a Mar component share one theme.
+28. A color reaches a component through three layers: a brand token holds the raw value (`--nim-coral`), a semantic token gives it a job per theme (`--text-color`), and the component reads only the semantic token. Dark mode then needs no component code.
+29. A semantic name says what a color is for, never what it is: `--text-color`, never `--navy-text`, so a theme changes a value without renaming anything.
 30. No color, spacing or radius literal in a component. Tints and shades are `color-mix` of brand values, never a new hex.
 31. The theme is `data-theme="light"` or `data-theme="dark"` on the root element. A script in the head sets it before the first paint from the stored choice, else the system setting, so the page never flashes the wrong theme.
-32. Mar tokens are changed in the component library, never overridden in an app.
+32. A token is changed where it is defined, never overridden in one component or one page.
 
 ## Motion in code
 

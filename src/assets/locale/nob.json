@@ -34,7 +34,7 @@
     },
     "statement": {
       "title": "Ett skall, én sidestruktur, ett rutenett",
-      "quote": "Appene setter sammen; biblioteket designer. En app velger en sidetype og fyller plassene, og bygger aldri et eget oppsett.",
+      "quote": "Sidene setter sammen; designsystemet designer. En app velger en sidetype og fyller plassene, og bygger aldri et eget oppsett.",
       "label": "måte å bygge en side på"
     },
     "groups": {
@@ -329,7 +329,7 @@
         },
         "vue": {
           "name": "Vue 3",
-          "text": "De større appene på komponentbiblioteket Mar: nimployer og Bookable."
+          "text": "De større appene: nimployer og Bookable."
         },
         "html": {
           "name": "Ren HTML og CSS",
@@ -352,9 +352,6 @@
       "package": "Pakke",
       "for": "Hva den er til",
       "items": {
-        "mar": "Mar, komponentbiblioteket vårt for Vue 3 og Svelte 5. Skallet, siden, sidehodet, knapper, felt og tabeller i alle apper",
-        "marblocks": "Blokkredigering og lesevisning for dokumenter",
-        "nimquery": "Typet API-klient generert fra en OpenAPI-spesifikasjon",
         "router": "Ruting i Svelte-apper, med oversatte ruter",
         "svelteI18n": "Oversettelser i Svelte-apper",
         "vueRouter": "Ruting i Vue-apper",
@@ -379,7 +376,7 @@
         },
         "uiKits": {
           "what": "Tredjeparts UI-sett og komponentbibliotek",
-          "instead": "Mar, @nimling/components-nimtech"
+          "instead": "Egne komponenter, bygd på tematokens"
         },
         "cssInJs": {
           "what": "CSS i JS og stilbibliotek som kjører i nettleseren",
@@ -411,9 +408,9 @@
       "text": "En merkevareverdi navngis én gang, et semantisk token gir den en oppgave per tema, og en komponent leser bare det semantiske tokenet.",
       "rules": [
         "Merkevaretokens holder råpaletten: --nim-coral, --nim-navy, --nim-bluegray-700",
-        "Semantiske tokens sier hva en farge er til, og settes én gang per tema: --mar-text-color, --mar-content-background",
+        "Semantiske tokens sier hva en farge er til, og settes én gang per tema: --text-color, --content-background",
         "Komponenter leser bare semantiske tokens, så mørk modus krever ingen komponentkode",
-        "De semantiske navnene er Mar sine, så en side stilet slik og en Mar-komponent deler ett tema"
+        "Et semantisk navn sier hva en farge er til, aldri hva den er: --text-color, aldri --navy-text"
       ]
     },
     "semantic": {
@@ -428,8 +425,8 @@
       "text": "Temaet er data-theme på rotelementet. Et lite skript i head setter det før første opptegning, fra det lagrede valget eller systeminnstillingen, så siden aldri blinker i feil tema. Den besøkendes eget valg beholdes."
     },
     "palette": {
-      "title": "Hele Nimtech-temaet",
-      "text": "Dette er Nimtech-paletten slik komponentbiblioteket leverer den, den nimployer kjører på. Den vises i sin helhet som eksempel på hvordan et tema skrives: én blokk for lyst, én for mørkt, og hver verdi et token eller en color-mix av merkevareverdier.",
+      "title": "Hele temaet",
+      "text": "Temaet denne siden kjører på, vist i sin helhet som eksempel på hvordan et tema skrives: merkevareverdier navngitt én gang, én blokk for lyst, én for mørkt, og hver semantisk verdi et token eller en color-mix av merkevareverdier.",
       "download": "Last ned CSS"
     },
     "rulesTitle": "Regler",
@@ -439,16 +436,12 @@
       "Skill flater med et flatetrinn og en hårlinje før du griper til skygge; en skygge betyr at tingen svever",
       "Glass velges for en flate over bilder, er aldri standard, og faller tilbake til en hel flate under prefers-reduced-transparency",
       "Ingen farget stripe langs den ene siden av et kort, et varsel eller en rad",
-      "Mar-tokens endres i komponentbiblioteket, og overstyres aldri i en app"
+      "Et token endres der det er definert, og overstyres aldri i én komponent eller på én side"
     ]
   },
   "components": {
     "title": "Komponenter",
     "subtitle": "Ett sett med høyder, luft, mellomrom og radier, så en knapp, en fane og et felt ser ut til å høre sammen.",
-    "source": {
-      "title": "Hvor dette kommer fra",
-      "text": "Komponentbiblioteket har ingen felles størrelsesregel ennå: hver komponent bærer sine egne tall. Verdiene her er hentet fra komponentene Bookable kjører på, der resultatet ser riktig ut, og samlet til én skala. Tokennavnene på denne siden er nye og foreslås her; de finnes ikke i biblioteket ennå."
-    },
     "specimens": {
       "title": "Prøver",
       "text": "Vanlige kontroller tegnet med tokenene under.",
@@ -521,21 +514,7 @@
       "Faner er ett glasspor med en hårlinjekant. Den valgte fanen fyller hele høyden i velgertonen, uten ring og uten glorie; de andre er dempet tekst",
       "En ledetekst står over feltet, aldri inni, og en plassholder er aldri en ledetekst",
       "Enhetene er em og rem; px bare til hårlinjer"
-    ],
-    "drift": {
-      "title": "Der biblioteket er uenig med seg selv i dag",
-      "text": "Forskjellene vi fant da vi leste komponentene, listet så de kan lukkes i biblioteket.",
-      "items": [
-        "Knapper: MarButton er omtrent 25px høy med 6px hjørner, SamButton er 31,5px med 8px hjørner, og en MarButton med bare ikon er 24px ved siden av en MarIconBtn på 28px",
-        "Faner: MarPillTabs har 10px hjørner og ingen innfelling, MarTabs pill er helt rund, MarTabs slick har 6px med 3px innfelling",
-        "Merkelapper: MarTag har 3px hjørner, SamTag 6px, og skriftstørrelsene er ulike",
-        "Felt: feltet er 30px, SamInput er 31,5px, og søkefeltet løser samme radiustoken til en annen verdi",
-        "Rader: en menyrad er omtrent 28px uten satt høyde, en nedtrekksrad er 32px, en veksleliste har 36px",
-        "Beholdere: MarCard har 20px luft, mens SamCard, glasskortet og dialogen har 24px",
-        "Ingen komponent bruker konsentrisk radius",
-        "Enhetene blander px, rem og em"
-      ]
-    }
+    ]
   },
   "layout": {
     "title": "Oppsett",
@@ -643,7 +622,7 @@
   "pages": {
     "title": "Sider",
     "subtitle": "Hver side er en av fem typer. Si hvilken type det er før du tegner noe.",
-    "intro": "En side som ikke passer i noen av de fem er et spørsmål til komponentbiblioteket, aldri et oppsett en app finner på selv.",
+    "intro": "En side som ikke passer i noen av de fem er et spørsmål til designsystemet, aldri et oppsett en app finner på selv.",
     "shared": [
       "Alle sider har det samme sidehodet, med de samme plassene",
       "Sidehodet eier handlingene; ingen seksjon lagrer for seg selv",
@@ -688,7 +667,7 @@
         "title": "En app",
         "rules": [
           "Et verktøy folk logger inn i og jobber i: nimployer, Bookable",
-          "Ett skall fra komponentbiblioteket, med sidefelt",
+          "Ett skall, med sidefelt",
           "Hver side er en av de fem sidetypene",
           "Tett og kompakt; innholdet er brukerens egne data"
         ]
@@ -711,7 +690,7 @@
         "Ett skall, plassert én gang i roten av appen",
         "Siden ligger flatt mot skallet mens sidefeltet er lukket, og runder hjørnene mot et felt som er åpent",
         "Sidehodet slår seg sammen når innholdet rulles, og beholder tittelen og handlingene",
-        "Et oppsett en app bygger for seg selv er avdrift, og skal flyttes inn i komponentbiblioteket"
+        "Et oppsett en app bygger for seg selv er avdrift, og skal flyttes inn i det felles skallet"
       ]
     },
     "mobile": {

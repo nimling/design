@@ -24,27 +24,27 @@
 
 <style>
   .code-block {
-    --shiki-foreground: var(--mar-code-fg);
-    --shiki-background: var(--mar-code-bg);
-    --shiki-token-keyword: var(--mar-code-keyword);
-    --shiki-token-constant: var(--mar-code-literal);
-    --shiki-token-string: var(--mar-code-string);
-    --shiki-token-string-expression: var(--mar-code-string);
-    --shiki-token-comment: var(--mar-code-comment);
-    --shiki-token-function: var(--mar-code-function);
-    --shiki-token-parameter: var(--mar-code-name);
-    --shiki-token-punctuation: var(--mar-code-default);
-    --shiki-token-link: var(--mar-code-tag);
+    --shiki-foreground: var(--code-fg);
+    --shiki-background: var(--code-bg);
+    --shiki-token-keyword: var(--code-keyword);
+    --shiki-token-constant: var(--code-literal);
+    --shiki-token-string: var(--code-string);
+    --shiki-token-string-expression: var(--code-string);
+    --shiki-token-comment: var(--code-comment);
+    --shiki-token-function: var(--code-function);
+    --shiki-token-parameter: var(--code-name);
+    --shiki-token-punctuation: var(--code-default);
+    --shiki-token-link: var(--code-tag);
     min-inline-size: 0;
   }
 
   .code-block :global(pre) {
     margin: 0;
-    border: 1px solid var(--mar-content-border-color);
+    border: 1px solid var(--content-border-color);
     padding: 1.25rem 1.5rem;
-    border-radius: var(--mar-radius-content);
-    background: var(--mar-code-bg);
-    color: var(--mar-code-fg);
+    border-radius: var(--radius-content);
+    background: var(--code-bg);
+    color: var(--code-fg);
     font-family: var(--nim-font-mono);
     font-size: var(--nim-body-sm);
     line-height: 1.6;

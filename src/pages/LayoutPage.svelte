@@ -23,7 +23,7 @@
   const collapse = `.fold {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows var(--mar-collapse-duration) var(--mar-collapse-ease);
+  transition: grid-template-rows var(--collapse-duration) var(--collapse-ease);
 }
 
 .fold.open {
@@ -282,7 +282,7 @@
   .fold {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows var(--mar-collapse-duration) var(--mar-collapse-ease);
+    transition: grid-template-rows var(--collapse-duration) var(--collapse-ease);
   }
 
   .fold.open {

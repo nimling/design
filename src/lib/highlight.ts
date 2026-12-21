@@ -3,7 +3,7 @@ import { createJavaScriptRegexEngine } from 'shiki/engine/javascript'
 
 export type CodeLang = 'css' | 'html'
 
-const theme = createCssVariablesTheme({ name: 'mar', variablePrefix: '--shiki-' })
+const theme = createCssVariablesTheme({ name: 'tokens', variablePrefix: '--shiki-' })
 
 let highlighter: Promise<HighlighterCore> | undefined
 
@@ -15,4 +15,4 @@ const load = () =>
   }))
 
 export const highlight = async (code: string, lang: CodeLang) =>
-  (await load()).codeToHtml(code, { lang, theme: 'mar' })
+  (await load()).codeToHtml(code, { lang, theme: 'tokens' })

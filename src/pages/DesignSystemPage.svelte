@@ -76,8 +76,8 @@
     justify-content: center;
     gap: 1.25rem;
     padding: 2.5rem;
-    border-radius: var(--mar-radius-stage);
-    background: var(--mar-stage-dark);
+    border-radius: var(--radius-stage);
+    background: var(--stage-dark);
     color: #ffffff;
     font-family: var(--nim-font-title);
     font-weight: 600;
@@ -95,8 +95,8 @@
     align-content: start;
     gap: 0.25rem;
     padding: 2rem;
-    border-radius: var(--mar-radius-content);
-    background: var(--mar-highlight-background);
+    border-radius: var(--radius-content);
+    background: var(--highlight-background);
     text-decoration: none;
     transition: transform 200ms ease, box-shadow 200ms ease;
   }
@@ -129,8 +129,8 @@
     justify-content: space-between;
     gap: 1.5rem 3rem;
     padding: clamp(2rem, 4vw, 3rem);
-    border-radius: var(--mar-radius-stage);
-    background: var(--mar-stage-dark);
+    border-radius: var(--radius-stage);
+    background: var(--stage-dark);
     color: color-mix(in srgb, #ffffff 65%, transparent);
   }
 

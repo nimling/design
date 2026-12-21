@@ -40,72 +40,72 @@
   --nim-body-xs: 0.75rem;
   --nim-body-line: 1.5rem;
 
-  --mar-radius-content: 0.75rem;
-  --mar-radius-block: 0.375rem;
-  --mar-radius-stage: 1rem;
-  --mar-radius-full: 999em;
+  --radius-content: 0.75rem;
+  --radius-block: 0.375rem;
+  --radius-stage: 1rem;
+  --radius-full: 999em;
 
-  --mar-page-max: 80rem;
-  --mar-page-gutter: clamp(1rem, 3vw, 1.5rem);
-  --mar-nav-size: 4rem;
-  --mar-section-gap: clamp(3rem, 6vw, 5rem);
+  --page-max: 80rem;
+  --page-gutter: clamp(1rem, 3vw, 1.5rem);
+  --nav-size: 4rem;
+  --section-gap: clamp(3rem, 6vw, 5rem);
 
-  --mar-collapse-duration: 0.25s;
-  --mar-collapse-ease: cubic-bezier(0.4, 0, 0.2, 1);
-  --mar-reveal-duration: 600ms;
+  --collapse-duration: 0.25s;
+  --collapse-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --reveal-duration: 600ms;
 
-  --mar-code-bg: #131322;
-  --mar-code-fg: #e2e2ee;
-  --mar-code-keyword: #fe947c;
-  --mar-code-literal: #eda595;
-  --mar-code-string: color-mix(in srgb, #6966da 45%, #ffffff);
-  --mar-code-comment: #7e7e94;
-  --mar-code-function: color-mix(in srgb, #6966da 70%, #ffffff);
-  --mar-code-name: color-mix(in srgb, #eda595 60%, #ffffff);
-  --mar-code-tag: color-mix(in srgb, #fe947c 70%, #6966da);
-  --mar-code-default: #cdcdd9;
+  --code-bg: #131322;
+  --code-fg: #e2e2ee;
+  --code-keyword: #fe947c;
+  --code-literal: #eda595;
+  --code-string: color-mix(in srgb, #6966da 45%, #ffffff);
+  --code-comment: #7e7e94;
+  --code-function: color-mix(in srgb, #6966da 70%, #ffffff);
+  --code-name: color-mix(in srgb, #eda595 60%, #ffffff);
+  --code-tag: color-mix(in srgb, #fe947c 70%, #6966da);
+  --code-default: #cdcdd9;
 }
 
 :root,
 :root[data-theme="light"] {
   color-scheme: light;
 
-  --mar-surface-0: #ffffff;
-  --mar-surface-50: var(--nim-bluegray-50);
-  --mar-surface-100: var(--nim-light-bg);
-  --mar-surface-200: var(--nim-bluegray-200);
-  --mar-surface-300: var(--nim-bluegray-300);
-  --mar-surface-400: var(--nim-bluegray-400);
-  --mar-surface-500: var(--nim-bluegray-500);
-  --mar-surface-600: var(--nim-bluegray-600);
-  --mar-surface-700: var(--nim-bluegray-700);
-  --mar-surface-800: var(--nim-bluegray-800);
-  --mar-surface-900: var(--nim-bluegray-900);
-  --mar-surface-950: var(--nim-bluegray-950);
+  --surface-0: #ffffff;
+  --surface-50: var(--nim-bluegray-50);
+  --surface-100: var(--nim-light-bg);
+  --surface-200: var(--nim-bluegray-200);
+  --surface-300: var(--nim-bluegray-300);
+  --surface-400: var(--nim-bluegray-400);
+  --surface-500: var(--nim-bluegray-500);
+  --surface-600: var(--nim-bluegray-600);
+  --surface-700: var(--nim-bluegray-700);
+  --surface-800: var(--nim-bluegray-800);
+  --surface-900: var(--nim-bluegray-900);
+  --surface-950: var(--nim-bluegray-950);
 
-  --mar-page-background: #ffffff;
-  --mar-text-color: var(--nim-navy);
-  --mar-text-muted-color: color-mix(in srgb, var(--nim-navy) 62%, transparent);
-  --mar-text-faint-color: color-mix(in srgb, var(--nim-navy) 45%, transparent);
-  --mar-content-background: #ffffff;
-  --mar-content-border-color: var(--nim-soft-purple);
-  --mar-highlight-background: var(--nim-light-bg);
-  --mar-chip-background: var(--nim-soft-purple);
-  --mar-chip-color: color-mix(in srgb, var(--nim-navy) 70%, transparent);
-  --mar-selector-bg: var(--nim-bluegray-200);
-  --mar-selector-color: var(--nim-navy);
-  --mar-tab-color: var(--nim-bluegray-600);
-  --mar-stage-dark: var(--nim-navy);
-  --mar-stage-light: var(--nim-soft-purple);
-  --mar-accent-color: var(--nim-coral);
-  --mar-info-color: var(--nim-indigo);
-  --mar-info-contrast-color: #ffffff;
-  --mar-success-color: #15803d;
-  --mar-danger-color: #dc2626;
+  --page-background: #ffffff;
+  --text-color: var(--nim-navy);
+  --text-muted-color: color-mix(in srgb, var(--nim-navy) 62%, transparent);
+  --text-faint-color: color-mix(in srgb, var(--nim-navy) 45%, transparent);
+  --content-background: #ffffff;
+  --content-border-color: var(--nim-soft-purple);
+  --highlight-background: var(--nim-light-bg);
+  --chip-background: var(--nim-soft-purple);
+  --chip-color: color-mix(in srgb, var(--nim-navy) 70%, transparent);
+  --selector-bg: var(--nim-bluegray-200);
+  --selector-color: var(--nim-navy);
+  --tab-color: var(--nim-bluegray-600);
+  --stage-dark: var(--nim-navy);
+  --stage-light: var(--nim-soft-purple);
+  --accent-color: var(--nim-coral);
+  --info-color: var(--nim-indigo);
+  --info-contrast-color: #ffffff;
+  --success-color: #15803d;
+  --danger-color: #dc2626;
 
-  --mar-wire-fill: var(--nim-bluegray-200);
-  --mar-wire-strong: var(--nim-bluegray-300);
-  --mar-wire-ink: var(--nim-bluegray-500);
+  --wire-fill: var(--nim-bluegray-200);
+  --wire-strong: var(--nim-bluegray-300);
+  --wire-ink: var(--nim-bluegray-500);
 
   --glass-surface: color-mix(in oklab, #ffffff, transparent 30%);
   --glass-border: color-mix(in oklab, var(--nim-navy), transparent 90%);
@@ -115,30 +115,30 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --mar-page-background: var(--nim-bluegray-950);
-  --mar-text-color: #ffffff;
-  --mar-text-muted-color: color-mix(in srgb, #ffffff 75%, transparent);
-  --mar-text-faint-color: color-mix(in srgb, #ffffff 58%, transparent);
-  --mar-content-background: var(--nim-bluegray-800);
-  --mar-content-border-color: var(--nim-bluegray-700);
-  --mar-highlight-background: var(--nim-bluegray-800);
-  --mar-chip-background: var(--nim-bluegray-700);
-  --mar-chip-color: color-mix(in srgb, #ffffff 85%, transparent);
-  --mar-selector-bg: var(--nim-bluegray-700);
-  --mar-selector-color: #ffffff;
-  --mar-tab-color: var(--nim-bluegray-400);
-  --mar-stage-dark: var(--nim-bluegray-900);
-  --mar-stage-light: var(--nim-bluegray-700);
-  --mar-info-color: color-mix(in srgb, var(--nim-indigo) 70%, #ffffff);
-  --mar-info-contrast-color: var(--nim-navy);
-  --mar-success-color: #4ade80;
-  --mar-danger-color: #f87171;
+  --page-background: var(--nim-bluegray-950);
+  --text-color: #ffffff;
+  --text-muted-color: color-mix(in srgb, #ffffff 75%, transparent);
+  --text-faint-color: color-mix(in srgb, #ffffff 58%, transparent);
+  --content-background: var(--nim-bluegray-800);
+  --content-border-color: var(--nim-bluegray-700);
+  --highlight-background: var(--nim-bluegray-800);
+  --chip-background: var(--nim-bluegray-700);
+  --chip-color: color-mix(in srgb, #ffffff 85%, transparent);
+  --selector-bg: var(--nim-bluegray-700);
+  --selector-color: #ffffff;
+  --tab-color: var(--nim-bluegray-400);
+  --stage-dark: var(--nim-bluegray-900);
+  --stage-light: var(--nim-bluegray-700);
+  --info-color: color-mix(in srgb, var(--nim-indigo) 70%, #ffffff);
+  --info-contrast-color: var(--nim-navy);
+  --success-color: #4ade80;
+  --danger-color: #f87171;
 
-  --mar-code-bg: var(--nim-bluegray-900);
+  --code-bg: var(--nim-bluegray-900);
 
-  --mar-wire-fill: var(--nim-bluegray-700);
-  --mar-wire-strong: var(--nim-bluegray-600);
-  --mar-wire-ink: var(--nim-bluegray-400);
+  --wire-fill: var(--nim-bluegray-700);
+  --wire-strong: var(--nim-bluegray-600);
+  --wire-ink: var(--nim-bluegray-400);
 
   --glass-surface: color-mix(in oklab, var(--nim-bluegray-900), transparent 30%);
   --glass-border: color-mix(in oklab, #ffffff, transparent 90%);
@@ -146,24 +146,24 @@
 }
 
 :root {
-  --mar-control-xs: 1.5rem;
-  --mar-control-sm: 1.75rem;
-  --mar-control-md: 2rem;
-  --mar-control-lg: 2.25rem;
-  --mar-control-touch: 3rem;
+  --control-xs: 1.5rem;
+  --control-sm: 1.75rem;
+  --control-md: 2rem;
+  --control-lg: 2.25rem;
+  --control-touch: 3rem;
 
-  --mar-control-pad-y: 0.25em;
-  --mar-control-pad-x: 0.6667em;
-  --mar-row-pad-x: 0.75em;
-  --mar-container-pad: 1.5em;
+  --control-pad-y: 0.25em;
+  --control-pad-x: 0.6667em;
+  --row-pad-x: 0.75em;
+  --container-pad: 1.5em;
 
-  --mar-gap-icon: 0.5em;
-  --mar-gap-items: 0.5em;
-  --mar-gap-groups: 1em;
+  --gap-icon: 0.5em;
+  --gap-items: 0.5em;
+  --gap-groups: 1em;
 
-  --mar-radius-control: 0.375rem;
-  --mar-radius-field: 0.625rem;
-  --mar-radius-dialog: 1.25rem;
-  --mar-tabs-radius: 0.625em;
+  --radius-control: 0.375rem;
+  --radius-field: 0.625rem;
+  --radius-dialog: 1.25rem;
+  --tabs-radius: 0.625em;
   --glass-blur: 0.75em;
 }

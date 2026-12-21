@@ -66,13 +66,13 @@
 
   .blob-1 {
     inset: -20% 0% -8% 4%;
-    background: var(--mar-wire-fill);
+    background: var(--wire-fill);
     opacity: 0.5;
   }
 
   .blob-2 {
     inset: -30% 1% -2% 52%;
-    background: var(--mar-wire-fill);
+    background: var(--wire-fill);
     opacity: 0.4;
   }
 
@@ -97,7 +97,7 @@
     align-self: center;
     font-size: clamp(1rem, 0.85rem + 0.5vw, 1.3rem);
     line-height: 1.5;
-    color: var(--mar-text-muted-color);
+    color: var(--text-muted-color);
   }
 
   .quote::before {
@@ -107,7 +107,7 @@
     font-size: clamp(2.2em, 1.2em + 2.4vw, 4em);
     line-height: 0.6;
     block-size: 0.5em;
-    color: var(--mar-text-color);
+    color: var(--text-color);
   }
 
   .figure {
@@ -134,7 +134,7 @@
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--mar-text-faint-color);
+    color: var(--text-faint-color);
   }
 
   @media (max-width: 56rem) {

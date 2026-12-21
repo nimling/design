@@ -50,7 +50,7 @@
 
 <style>
   .mark {
-    --mark-base: var(--mark-color, var(--mar-text-color));
+    --mark-base: var(--mark-color, var(--text-color));
     --mark-accent: var(--nim-coral);
     display: grid;
     place-items: center;
@@ -64,7 +64,7 @@
     position: absolute;
     inset: 0;
     z-index: 10;
-    background: color-mix(in srgb, var(--mar-page-background), transparent 30%);
+    background: color-mix(in srgb, var(--page-background), transparent 30%);
     backdrop-filter: blur(0.5rem);
   }
 

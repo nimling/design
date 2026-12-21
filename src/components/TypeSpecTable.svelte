@@ -48,7 +48,7 @@
 
 <style>
   .preview {
-    color: var(--mar-text-color);
+    color: var(--text-color);
     white-space: nowrap;
   }
 </style>

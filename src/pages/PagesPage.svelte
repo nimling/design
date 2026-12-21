@@ -119,7 +119,7 @@
     <p class="text">{$_('pages.dialog.text')}</p>
     <Example title={$_('pages.dialog.title')}>
       <div class="wf-overlay">
-        <div class="wf-box glass" style="padding: 1rem; border-radius: var(--mar-radius-dialog)">
+        <div class="wf-box glass" style="padding: 1rem; border-radius: var(--radius-dialog)">
           <div class="wf-title"></div>
           <div class="wf" style="--wf-gap: 0.25rem">
             <div class="wf-line" style="--w: 5rem"></div>

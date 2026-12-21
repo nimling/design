@@ -3,17 +3,17 @@
   import PageHero from '@components/PageHero.svelte'
   import CodeBlock from '@components/CodeBlock.svelte'
   import Rules from '@components/Rules.svelte'
-  import nimtechTheme from '@/themes/nimtech.css?raw'
+  import themeCss from '@/styles/theme.css?raw'
 
   const semantic = [
-    { token: '--mar-page-background', light: '#ffffff', dark: 'bluegray-950' },
-    { token: '--mar-text-color', light: 'navy', dark: '#ffffff' },
-    { token: '--mar-text-muted-color', light: 'navy 62%', dark: 'white 75%' },
-    { token: '--mar-content-background', light: '#ffffff', dark: 'bluegray-800' },
-    { token: '--mar-content-border-color', light: 'soft-purple', dark: 'bluegray-700' },
-    { token: '--mar-highlight-background', light: 'light-bg', dark: 'bluegray-800' },
-    { token: '--mar-accent-color', light: 'coral', dark: 'coral' },
-    { token: '--mar-info-color', light: 'indigo', dark: 'indigo 70% white' },
+    { token: '--page-background', light: '#ffffff', dark: 'bluegray-950' },
+    { token: '--text-color', light: 'navy', dark: '#ffffff' },
+    { token: '--text-muted-color', light: 'navy 62%', dark: 'white 75%' },
+    { token: '--content-background', light: '#ffffff', dark: 'bluegray-800' },
+    { token: '--content-border-color', light: 'soft-purple', dark: 'bluegray-700' },
+    { token: '--highlight-background', light: 'light-bg', dark: 'bluegray-800' },
+    { token: '--accent-color', light: 'coral', dark: 'coral' },
+    { token: '--info-color', light: 'indigo', dark: 'indigo 70% white' },
     { token: '--glass-surface', light: 'white 70%', dark: 'bluegray-900 70%' },
   ]
 
@@ -35,22 +35,22 @@
 }
 
 :root[data-theme="light"] {
-  --mar-text-color: var(--nim-navy);
-  --mar-content-background: #ffffff;
+  --text-color: var(--nim-navy);
+  --content-background: #ffffff;
 }
 
 :root[data-theme="dark"] {
-  --mar-text-color: #ffffff;
-  --mar-content-background: var(--nim-bluegray-800);
+  --text-color: #ffffff;
+  --content-background: var(--nim-bluegray-800);
 }
 
 .card {
-  color: var(--mar-text-color);
-  background: var(--mar-content-background);
+  color: var(--text-color);
+  background: var(--content-background);
 }`
 
   const download = () => {
-    const url = URL.createObjectURL(new Blob([nimtechTheme], { type: 'text/css' }))
+    const url = URL.createObjectURL(new Blob([themeCss], { type: 'text/css' }))
     const a = document.createElement('a')
     a.href = url
     a.download = 'nimtech-theme.css'
@@ -106,10 +106,10 @@
     <h2 class="title-lg">{$_('theme.palette.title')}</h2>
     <p class="text">{$_('theme.palette.text')}</p>
     <div class="palette-head">
-      <span class="mono small muted">data-mar-theme="nimtech" · @nimling/components-nimtech 0.2.502</span>
+      <span class="mono small muted">theme.css</span>
       <button class="chip" onclick={download}>{$_('theme.palette.download')}</button>
     </div>
-    <CodeBlock code={nimtechTheme} lang="css" tall />
+    <CodeBlock code={themeCss} lang="css" tall />
   </section>
 
   <section>

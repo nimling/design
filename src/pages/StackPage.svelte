@@ -11,9 +11,6 @@
   ]
 
   const packages = [
-    { name: '@nimling/components-nimtech', id: 'mar' },
-    { name: '@nimling/marblocks', id: 'marblocks' },
-    { name: '@nimling/nimquery', id: 'nimquery' },
     { name: 'sly-svelte-location-router', id: 'router' },
     { name: 'svelte-i18n', id: 'svelteI18n' },
     { name: 'vue-router', id: 'vueRouter' },
@@ -115,16 +112,16 @@
 
   .framework.last {
     background: transparent;
-    border: 1px dashed var(--mar-content-border-color);
+    border: 1px dashed var(--content-border-color);
   }
 
   .never {
     display: grid;
     gap: 0.5rem;
     padding: clamp(1.25rem, 3vw, 2rem);
-    border-radius: var(--mar-radius-content);
-    border: 1px solid color-mix(in srgb, var(--mar-danger-color) 40%, transparent);
-    background: color-mix(in srgb, var(--mar-danger-color) 8%, var(--mar-content-background));
+    border-radius: var(--radius-content);
+    border: 1px solid color-mix(in srgb, var(--danger-color) 40%, transparent);
+    background: color-mix(in srgb, var(--danger-color) 8%, var(--content-background));
   }
 
   .never-head {

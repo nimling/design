@@ -89,7 +89,7 @@
     inline-size: 1rem;
     block-size: 1rem;
     border-radius: 0.25rem;
-    border: 1px solid var(--mar-content-border-color);
+    border: 1px solid var(--content-border-color);
   }
 
   .sample {
@@ -106,12 +106,12 @@
   }
 
   .level.aaa {
-    background: color-mix(in srgb, var(--mar-success-color) 16%, transparent);
-    color: var(--mar-success-color);
+    background: color-mix(in srgb, var(--success-color) 16%, transparent);
+    color: var(--success-color);
   }
 
   .level.aa {
-    background: color-mix(in srgb, var(--mar-info-color) 16%, transparent);
-    color: var(--mar-info-color);
+    background: color-mix(in srgb, var(--info-color) 16%, transparent);
+    color: var(--info-color);
   }
 </style>

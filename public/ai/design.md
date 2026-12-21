@@ -53,22 +53,22 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 
 | Token | Value | Used by |
 |---|---|---|
-| `--mar-control-xs` | 1.5rem | Tabs and tags |
-| `--mar-control-sm` | 1.75rem | Buttons, icon buttons, toggle buttons, header buttons |
-| `--mar-control-md` | 2rem | Fields, dropdown triggers, menu and list rows, sidebar items |
-| `--mar-control-lg` | 2.25rem | Roomy list rows, fields on a coarse pointer |
-| `--mar-control-touch` | 3rem | Touch targets |
-| `--mar-control-pad-y` / `-x` | 0.25em / 0.6667em | Buttons, tab segments, toggle buttons |
-| `--mar-row-pad-x` | 0.75em | Fields, menu rows, list rows, sidebar items |
-| `--mar-container-pad` | 1.5em | Cards, dialogs, panels |
-| `--mar-gap-icon` | 0.5em | Between an icon and its label |
-| `--mar-gap-items` | 0.5em | Between controls in one row |
-| `--mar-gap-groups` | 1em | Between groups of controls |
-| `--mar-radius-control` | 0.375rem | Buttons, tags |
-| `--mar-radius-field` | 0.625rem | Fields, tabs, toggle groups, menus |
-| `--mar-radius-content` | 0.75rem | Cards, panels, tables |
-| `--mar-radius-dialog` | 1.25rem | Dialogs, glass cards |
-| `--mar-radius-full` | 999em | Icon buttons, pills, the mobile bar |
+| `--control-xs` | 1.5rem | Tabs and tags |
+| `--control-sm` | 1.75rem | Buttons, icon buttons, toggle buttons, header buttons |
+| `--control-md` | 2rem | Fields, dropdown triggers, menu and list rows, sidebar items |
+| `--control-lg` | 2.25rem | Roomy list rows, fields on a coarse pointer |
+| `--control-touch` | 3rem | Touch targets |
+| `--control-pad-y` / `-x` | 0.25em / 0.6667em | Buttons, tab segments, toggle buttons |
+| `--row-pad-x` | 0.75em | Fields, menu rows, list rows, sidebar items |
+| `--container-pad` | 1.5em | Cards, dialogs, panels |
+| `--gap-icon` | 0.5em | Between an icon and its label |
+| `--gap-items` | 0.5em | Between controls in one row |
+| `--gap-groups` | 1em | Between groups of controls |
+| `--radius-control` | 0.375rem | Buttons, tags |
+| `--radius-field` | 0.625rem | Fields, tabs, toggle groups, menus |
+| `--radius-content` | 0.75rem | Cards, panels, tables |
+| `--radius-dialog` | 1.25rem | Dialogs, glass cards |
+| `--radius-full` | 999em | Icon buttons, pills, the mobile bar |
 
 21. A control takes its height from the ladder and its padding from the tokens, so a button, a tab and a field side by side line up.
 22. No size variants: no `sm` and `md`, no pixel number, no compact mode. A component scales with its font size.
@@ -116,7 +116,7 @@ A section is a part of a page. A card is a thing that stands on its own.
 
 ## Page types
 
-Every app page is one of five types. Name the type before drawing anything; a page that fits none is a question for the component library, never a layout made up for one app.
+Every app page is one of five types. Name the type before drawing anything; a page that fits none is a question for the design system, never a layout made up for one app.
 
 48. List page: a collection. Create and the other actions top right, tabs bottom left, search, filters and the view toggle bottom right. The content is one collection, a grid where every cell has one width and the column count follows the space.
 49. Table page: a list page whose whole content is one table, straight under the header, edge to edge, with a sticky header row and no section, card or title around it. Its add action is Create in the header.
@@ -135,7 +135,7 @@ Every app page is one of five types. Name the type before drawing anything; a pa
 59. The page header collapses as the content scrolls, keeping the title and the actions.
 60. Below 48rem there is no sidebar and no top bar. Top left is a floating menu button that opens the navigation as a dropdown from the top. Top right is a floating button that holds the page header. Bottom is a glass bar with the most important pages and the primary action.
 61. The floating buttons have no bar behind them, and the content is padded so nothing sits under them at the top or under the bar at the bottom.
-62. A layout an app builds for itself is drift, to be moved into the component library.
+62. A layout an app builds for itself is drift, to be moved into the shared shell.
 
 ## Sign in and consent pages
 

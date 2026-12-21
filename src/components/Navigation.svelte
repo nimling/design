@@ -77,10 +77,10 @@
   }
 
   .bar {
-    max-width: var(--mar-page-max);
+    max-width: var(--page-max);
     margin-inline: auto;
-    padding-inline: var(--mar-page-gutter);
-    block-size: var(--mar-nav-size);
+    padding-inline: var(--page-gutter);
+    block-size: var(--nav-size);
     display: grid;
     grid-template-columns: auto 1fr auto;
     align-items: center;
@@ -151,7 +151,7 @@
 
   .sheet {
     display: grid;
-    padding: 0.5rem var(--mar-page-gutter) 1rem;
+    padding: 0.5rem var(--page-gutter) 1rem;
     border-block-start: 1px solid color-mix(in srgb, #ffffff 10%, transparent);
   }
 

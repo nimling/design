@@ -79,7 +79,7 @@
   .alphabet {
     font-size: 1.25rem;
     line-height: 1.75rem;
-    color: var(--mar-text-faint-color);
+    color: var(--text-faint-color);
     overflow-wrap: anywhere;
   }
 
@@ -99,7 +99,7 @@
 
   .samples .rule {
     padding-block-start: 1rem;
-    border-block-start: 1px solid var(--mar-content-border-color);
+    border-block-start: 1px solid var(--content-border-color);
   }
 
   .samples .title-lg,
@@ -109,10 +109,10 @@
 
   .body-lg {
     font-size: var(--nim-body-lg);
-    color: var(--mar-text-muted-color);
+    color: var(--text-muted-color);
   }
 
   .body-base {
-    color: var(--mar-text-muted-color);
+    color: var(--text-muted-color);
   }
 </style>

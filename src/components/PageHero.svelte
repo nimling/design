@@ -20,7 +20,7 @@
 
 <style>
   .hero {
-    padding-block: calc(var(--mar-nav-size) + 2rem) 4rem;
+    padding-block: calc(var(--nav-size) + 2rem) 4rem;
     display: grid;
     gap: 1rem;
   }
@@ -29,6 +29,6 @@
     inline-size: 3rem;
     block-size: 0.25rem;
     margin-block-end: 0.5rem;
-    border-radius: var(--mar-radius-full);
+    border-radius: var(--radius-full);
   }
 </style>

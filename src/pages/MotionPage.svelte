@@ -67,7 +67,7 @@
         <tbody>
           <tr><td>{$_('motion.timing.hover')}</td><td class="mono">150ms</td><td class="mono">ease</td></tr>
           <tr><td>{$_('motion.timing.menu')}</td><td class="mono">200ms</td><td class="mono">ease-out</td></tr>
-          <tr><td>{$_('motion.timing.collapse')}</td><td class="mono">--mar-collapse-duration 0.25s</td><td class="mono">--mar-collapse-ease</td></tr>
+          <tr><td>{$_('motion.timing.collapse')}</td><td class="mono">--collapse-duration 0.25s</td><td class="mono">--collapse-ease</td></tr>
           <tr><td>{$_('motion.timing.reveal')}</td><td class="mono">600ms</td><td class="mono">ease</td></tr>
           <tr><td>{$_('motion.timing.loader')}</td><td class="mono">3s</td><td class="mono">ease-in-out</td></tr>
         </tbody>
