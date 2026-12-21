@@ -23,14 +23,28 @@ Every rule has a number that stays the same, so `design 81` always points to the
 
 ## Use it in an agent
 
-**Claude Code**: install the plugin, which adds a skill and the MCP server.
+The MCP server at `https://design.nim.io/mcp` serves the files above over streamable HTTP, with no sign in. [For AI](https://design.nim.io/for-ai) on the site describes it in full.
+
+**Claude Code plugin**, which adds the server and a skill that picks the rules for the task:
 
 ```
 /plugin marketplace add nimling/design
 /plugin install nimtech-design@nimtech-design
 ```
 
-**Any MCP client**: connect to `https://design.nim.io/mcp` over streamable HTTP. It needs no sign in. The files are its resources, and it has three tools:
+**Claude Code, the server alone**:
+
+```
+claude mcp add --transport http nimtech-design https://design.nim.io/mcp
+```
+
+**Any MCP client**:
+
+```json
+{ "mcpServers": { "nimtech-design": { "type": "http", "url": "https://design.nim.io/mcp" } } }
+```
+
+The files are its resources, and it has three tools:
 
 | Tool | Returns |
 |---|---|

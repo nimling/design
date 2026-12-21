@@ -22,7 +22,8 @@
     "apps": "Apps",
     "language": "Language",
     "menu": "Toggle menu",
-    "toggleTheme": "Toggle theme"
+    "toggleTheme": "Toggle theme",
+    "forAi": "For AI"
   },
   "overview": {
     "title": "Nimtech Design System",
@@ -891,6 +892,129 @@
         "Every visible string as a key, grouped by page and named for what the text is",
         "Translated route paths, so an address reads in the visitor's language",
         "Names of products, fonts and tokens left untranslated"
+      ]
+    }
+  },
+  "forAi": {
+    "title": "For AI",
+    "subtitle": "Every rule on this site, written for agents: one Markdown file per concern, served as files, by an MCP server and through a Claude Code plugin.",
+    "install": {
+      "title": "Install",
+      "text": "The plugin is the quickest way in Claude Code: it connects the MCP server and adds a skill that tells the agent which rules to load for the task. Any other MCP client connects to the address directly.",
+      "items": {
+        "plugin": {
+          "label": "Claude Code plugin",
+          "text": "Run both lines inside Claude Code."
+        },
+        "claude": {
+          "label": "Claude Code, the server alone",
+          "text": "Run in a terminal to add only the MCP server."
+        },
+        "client": {
+          "label": "Any MCP client",
+          "text": "Add the server to the client's MCP configuration."
+        }
+      }
+    },
+    "endpoint": {
+      "title": "The MCP server",
+      "text": "The server answers from the same Markdown files this site serves, so an agent reads exactly what a person reads here.",
+      "items": {
+        "address": {
+          "label": "Address",
+          "value": "https://design.nim.io/mcp"
+        },
+        "transport": {
+          "label": "Transport",
+          "value": "Streamable HTTP, one JSON answer per request"
+        },
+        "signIn": {
+          "label": "Sign in",
+          "value": "None, open to everyone"
+        },
+        "protocol": {
+          "label": "Protocol versions",
+          "value": "2025-11-25, 2025-06-18, 2025-03-26 and 2024-11-05"
+        },
+        "resources": {
+          "label": "Resources",
+          "value": "Every rules file as text/markdown"
+        },
+        "source": {
+          "label": "Source",
+          "value": "The files under /ai/, read as they are, nothing copied"
+        }
+      }
+    },
+    "tools": {
+      "title": "Tools",
+      "text": "Three read only tools. A rule keeps its number, so design 96 always names the same rule.",
+      "tool": "Tool",
+      "input": "Input",
+      "returns": "Returns",
+      "items": {
+        "list": "Every file with its title, what it covers and its sections",
+        "read": "A whole file, or one section of it by its heading",
+        "rule": "One rule by its file and number"
+      },
+      "example": "Read one rule"
+    },
+    "files": {
+      "title": "The rule files",
+      "text": "Open a file to read it, or download it to put it beside your code. Each language file stands on its own: the clean code rules made for that language, with its own points.",
+      "open": "Open",
+      "download": "Download",
+      "kinds": {
+        "general": "Every project",
+        "language": "Language",
+        "framework": "Framework"
+      },
+      "items": {
+        "code": {
+          "title": "Code",
+          "text": "Clean code for every language, then the frontend stack, text and i18n, CSS and tokens."
+        },
+        "design": {
+          "title": "Design",
+          "text": "Colors, type, text overflow, surfaces, sizes and their limits, layout, page types and motion."
+        },
+        "go": {
+          "title": "Go",
+          "text": "Packages, handlers, errors, interfaces and the gate for Go."
+        },
+        "rust": {
+          "title": "Rust",
+          "text": "Errors, shared state, locks, SQL and the gate for Rust."
+        },
+        "swift": {
+          "title": "Swift",
+          "text": "Types, errors, access, layout and the gate for Swift and SwiftUI."
+        },
+        "sql": {
+          "title": "SQL",
+          "text": "Statements, functions, joins, parameters and the gate for PostgreSQL."
+        },
+        "svelte": {
+          "title": "Svelte",
+          "text": "Svelte 5 runes, components, state and the Nimtech frontend."
+        },
+        "vue": {
+          "title": "Vue",
+          "text": "Vue 3 with script setup, composables and the Nimtech frontend."
+        },
+        "react": {
+          "title": "React",
+          "text": "Only where a codebase demands it: hooks, state, effects and the Nimtech frontend."
+        }
+      }
+    },
+    "use": {
+      "title": "How an agent uses them",
+      "rules": [
+        "Load the files the task touches, not all of them: code and the language file before code, design before a page",
+        "Name a rule by its file and number in a review or a reply, such as design 96",
+        "The rules of the repo in hand rank above these, and these rank above a general style guide",
+        "Start at /llms.txt when you have no MCP client"
       ]
     }
   }

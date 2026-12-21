@@ -37,6 +37,7 @@
           {/snippet}
         </Menu>
       {/each}
+      <a href="/for-ai" class={['link', { 'active': isActive('/for-ai') }]}>{$_('nav.forAi')}</a>
     </div>
 
     <div class="tools">
@@ -63,6 +64,7 @@
           <a href={link.path} class={{ 'selected': isActive(link.path) }} onclick={() => (mobileOpen = false)}>{$_(`nav.${link.key}`)}</a>
         {/each}
       {/each}
+      <a href="/for-ai" class={['for-ai', { 'selected': isActive('/for-ai') }]} onclick={() => (mobileOpen = false)}>{$_('nav.forAi')}</a>
     </div>
   {/if}
 </nav>
@@ -167,6 +169,10 @@
   .sheet a.selected {
     color: var(--nim-coral);
     opacity: 1;
+  }
+
+  .sheet .for-ai {
+    margin-block-start: 0.75rem;
   }
 
   .group {

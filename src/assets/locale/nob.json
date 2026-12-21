@@ -22,7 +22,8 @@
     "apps": "Apper",
     "language": "Språk",
     "menu": "Åpne eller lukk menyen",
-    "toggleTheme": "Bytt tema"
+    "toggleTheme": "Bytt tema",
+    "forAi": "For KI"
   },
   "overview": {
     "title": "Nimtech designsystem",
@@ -891,6 +892,129 @@
         "Hver synlige tekst som en nøkkel, gruppert per side og navngitt etter hva teksten er",
         "Oversatte rutestier, så en adresse leses på den besøkendes språk",
         "Navn på produkter, skrifter og tokens oversettes ikke"
+      ]
+    }
+  },
+  "forAi": {
+    "title": "For KI",
+    "subtitle": "Alle reglene på dette nettstedet, skrevet for agenter: én Markdown-fil per tema, servert som filer, av en MCP-server og gjennom en Claude Code-plugin.",
+    "install": {
+      "title": "Installer",
+      "text": "Pluginen er den raskeste veien i Claude Code: den kobler til MCP-serveren og legger til en ferdighet som forteller agenten hvilke regler den skal laste for oppgaven. Alle andre MCP-klienter kobler seg rett til adressen.",
+      "items": {
+        "plugin": {
+          "label": "Claude Code-plugin",
+          "text": "Kjør begge linjene i Claude Code."
+        },
+        "claude": {
+          "label": "Claude Code, bare serveren",
+          "text": "Kjør i en terminal for å legge til bare MCP-serveren."
+        },
+        "client": {
+          "label": "Enhver MCP-klient",
+          "text": "Legg serveren til i klientens MCP-oppsett."
+        }
+      }
+    },
+    "endpoint": {
+      "title": "MCP-serveren",
+      "text": "Serveren svarer fra de samme Markdown-filene som dette nettstedet serverer, så en agent leser nøyaktig det et menneske leser her.",
+      "items": {
+        "address": {
+          "label": "Adresse",
+          "value": "https://design.nim.io/mcp"
+        },
+        "transport": {
+          "label": "Transport",
+          "value": "Streamable HTTP, ett JSON-svar per forespørsel"
+        },
+        "signIn": {
+          "label": "Innlogging",
+          "value": "Ingen, åpen for alle"
+        },
+        "protocol": {
+          "label": "Protokollversjoner",
+          "value": "2025-11-25, 2025-06-18, 2025-03-26 og 2024-11-05"
+        },
+        "resources": {
+          "label": "Ressurser",
+          "value": "Hver regelfil som text/markdown"
+        },
+        "source": {
+          "label": "Kilde",
+          "value": "Filene under /ai/, lest som de er, ingenting kopiert"
+        }
+      }
+    },
+    "tools": {
+      "title": "Verktøy",
+      "text": "Tre verktøy som bare leser. En regel beholder nummeret sitt, så design 96 alltid peker på samme regel.",
+      "tool": "Verktøy",
+      "input": "Inndata",
+      "returns": "Gir",
+      "items": {
+        "list": "Hver fil med tittel, hva den dekker og seksjonene",
+        "read": "En hel fil, eller én seksjon av den etter overskrift",
+        "rule": "Én regel etter fil og nummer"
+      },
+      "example": "Les én regel"
+    },
+    "files": {
+      "title": "Regelfilene",
+      "text": "Åpne en fil for å lese den, eller last den ned og legg den ved koden. Hver språkfil står på egne ben: reglene for ren kode laget for det språket, med egne punkter.",
+      "open": "Åpne",
+      "download": "Last ned",
+      "kinds": {
+        "general": "Alle prosjekter",
+        "language": "Språk",
+        "framework": "Rammeverk"
+      },
+      "items": {
+        "code": {
+          "title": "Kode",
+          "text": "Ren kode for alle språk, deretter frontend-stakken, tekst og i18n, CSS og tokens."
+        },
+        "design": {
+          "title": "Design",
+          "text": "Farger, skrift, tekstoverflyt, flater, størrelser og grensene deres, oppsett, sidetyper og bevegelse."
+        },
+        "go": {
+          "title": "Go",
+          "text": "Pakker, handlere, feil, grensesnitt og porten for Go."
+        },
+        "rust": {
+          "title": "Rust",
+          "text": "Feil, delt tilstand, låser, SQL og porten for Rust."
+        },
+        "swift": {
+          "title": "Swift",
+          "text": "Typer, feil, tilgang, oppsett og porten for Swift og SwiftUI."
+        },
+        "sql": {
+          "title": "SQL",
+          "text": "Spørringer, funksjoner, joins, parametere og porten for PostgreSQL."
+        },
+        "svelte": {
+          "title": "Svelte",
+          "text": "Svelte 5-runes, komponenter, tilstand og Nimtech-frontenden."
+        },
+        "vue": {
+          "title": "Vue",
+          "text": "Vue 3 med script setup, composables og Nimtech-frontenden."
+        },
+        "react": {
+          "title": "React",
+          "text": "Bare der en kodebase krever det: hooks, tilstand, effekter og Nimtech-frontenden."
+        }
+      }
+    },
+    "use": {
+      "title": "Slik bruker en agent dem",
+      "rules": [
+        "Last filene oppgaven berører, ikke alle: code og språkfilen før kode, design før en side",
+        "Navngi en regel etter fil og nummer i en gjennomgang eller et svar, som design 96",
+        "Reglene i repoet man jobber i går foran disse, og disse går foran en generell stilguide",
+        "Start på /llms.txt når du ikke har en MCP-klient"
       ]
     }
   }

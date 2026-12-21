@@ -28,6 +28,10 @@ Hard rules, if you read nothing else: build with Svelte, Vue or plain HTML, and 
 - [Apps](https://design.nim.io/apps): the app shell on desktop and mobile, sign in pages, describing an app
 - [Language](https://design.nim.io/language): the language selector and translations
 
+## For AI
+
+- [For AI](https://design.nim.io/for-ai): the rule files, the MCP server at https://design.nim.io/mcp with its tools, and how to install the Claude Code plugin
+
 ## Files
 
 - [Animated N loader, SVG](https://design.nim.io/graphics/loading-spinner.svg)
