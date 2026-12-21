@@ -1,6 +1,6 @@
 # design.nim.io, the Nimtech design guidelines.
 # Every crawler is welcome, search and AI alike.
-# AI agents: start at /llms.txt, then load /ai/code.md and /ai/design.md.
+# AI agents: start at /llms.txt, load the files under /ai/, or connect an MCP client to /mcp.
 
 User-agent: *
 Allow: /

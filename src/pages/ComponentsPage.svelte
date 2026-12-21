@@ -329,6 +329,12 @@
     background: var(--content-background);
     font: inherit;
     color: inherit;
+    text-overflow: ellipsis;
+  }
+
+  .field:focus-visible {
+    outline: none;
+    border-color: var(--info-color);
   }
 
   .rows {

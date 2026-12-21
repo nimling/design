@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter.woff2") format("woff2");
+}
+
 :root {
   --nim-coral: #fe947c;
   --nim-peach: #eda595;
@@ -23,8 +31,8 @@
   --nim-bluegray-900: #1f1f30;
   --nim-bluegray-950: #141422;
 
-  --nim-font-title: 'Titillium Web', sans-serif;
-  --nim-font-body: 'Work Sans', sans-serif;
+  --nim-font-title: "Inter", system-ui, sans-serif;
+  --nim-font-body: "Inter", system-ui, sans-serif;
   --nim-font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
 
   --nim-title-xl: 2rem;
@@ -106,7 +114,7 @@
   --wire-fill: var(--nim-bluegray-200);
   --wire-strong: var(--nim-bluegray-300);
   --wire-ink: var(--nim-bluegray-500);
-  --control-border-color: var(--nim-bluegray-500);
+  --control-border-color: var(--nim-bluegray-300);
 
   --glass-surface: color-mix(in oklab, #ffffff, transparent 30%);
   --glass-border: color-mix(in oklab, var(--nim-navy), transparent 90%);
@@ -140,7 +148,7 @@
   --wire-fill: var(--nim-bluegray-700);
   --wire-strong: var(--nim-bluegray-600);
   --wire-ink: var(--nim-bluegray-400);
-  --control-border-color: var(--nim-bluegray-400);
+  --control-border-color: var(--nim-bluegray-700);
 
   --glass-surface: color-mix(in oklab, var(--nim-bluegray-900), transparent 30%);
   --glass-border: color-mix(in oklab, #ffffff, transparent 90%);

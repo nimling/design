@@ -93,7 +93,7 @@
     gap: 0.75rem;
     color: #ffffff;
     text-decoration: none;
-    font-family: var(--nim-font-title);
+    font-family: 'Titillium Web', sans-serif;
     font-weight: 600;
     font-size: var(--nim-title-md);
     letter-spacing: 0.03em;

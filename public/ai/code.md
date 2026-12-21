@@ -1,6 +1,20 @@
 # Nimtech code
 
-How code for a Nimtech frontend is written. Load this before writing or changing code. How the result looks and where things go on a page is `https://design.nim.io/ai/design.md`; nothing there is restated here. A point keeps its number, so `code 7` names one rule.
+How code at Nimtech is written. Load this before writing or changing code. Writing code, and changing code, hold in every language; the rest is the frontend. How the result looks and where things go on a page is `https://design.nim.io/ai/design.md`; nothing there is restated here. A point keeps its number, so `code 7` names one rule.
+
+## Languages
+
+Each language has a file of its own that carries the clean code rules below, made for that language, with its own points on top. Load the one for the code in hand.
+
+| Language | File |
+|---|---|
+| Go | `https://design.nim.io/ai/go.md` |
+| Rust | `https://design.nim.io/ai/rust.md` |
+| Swift | `https://design.nim.io/ai/swift.md` |
+| SQL, PostgreSQL | `https://design.nim.io/ai/sql.md` |
+| Svelte | `https://design.nim.io/ai/svelte.md` |
+| Vue | `https://design.nim.io/ai/vue.md` |
+| React | `https://design.nim.io/ai/react.md` |
 
 ## Stack
 
@@ -20,6 +34,21 @@ How code for a Nimtech frontend is written. Load this before writing or changing
 11. Svelte: runes only, typed props through `$props()`, `$derived` for computed values, `$effect` only for a side effect outside the component, snippets over slots, `onclick` attributes, `class={[...]}` over `class:` directives, attachments over actions.
 12. Vue: a component renders and a composable holds state and calls; a request goes through the app's typed api client, never `fetch` in a component.
 13. A function lives with the feature that uses it. No `utils` or `helpers` module.
+36. No backwards compatibility and no fallback. A rename applies to every use in the same change.
+37. No sidelined logic: no `XStrict`, `XNew` or `XHelper` sibling and no new file for a helper that pairs with an existing one. A suffix the codebase does not already use is not added.
+38. A dependency is wired once where the program starts and held by what uses it. A call passes only what varies per call.
+39. A function is named for what it does to the thing, with the verbs the surrounding code already uses. Never `By` in a name: the parameters say how it looks up. A singular name returns one, a plural name returns many, and one name never covers a read, a create and an update of different things.
+40. A failure is handled where a person sees its result. No error is swallowed and no promise or task is left floating.
+
+## Changing code
+
+41. Before a mechanism changes, the code that owns it is read to the end of its calls. The change is designed after that.
+42. A long standing pattern is evidence. When an approach needs the pattern relaxed, the approach is wrong.
+43. Change what was asked. A shared validation or a request contract is never loosened as a step toward something else.
+44. A deployed API is a contract: its routes, parameters, bodies, response shapes, statuses and required fields. Nothing is added to it and nothing in it changes unless the change is the task. A need is met first with what the API already has.
+45. A shared mechanism has one pattern: paging, the response envelope, errors, settings, search and access. A change is made to the pattern, never to one caller.
+46. Replacing a function, an endpoint or a query carries over its whole behaviour: every filter, order, limit and access check. When the replacement cannot express one, it stops before anything is removed.
+47. Code made for a design that was dropped goes with the design. Code is never left halfway through a move.
 
 ## Text
 
@@ -40,6 +69,7 @@ How code for a Nimtech frontend is written. Load this before writing or changing
 25. A collapsible region opens by transitioning `grid-template-rows` from `0fr` to `1fr`, never a width or a transform.
 26. A component owns its box and the consumer owns the container. No wrapper element to size, fill or align a component.
 27. Styles are scoped to their component. Shared classes live in one global stylesheet.
+48. A text item is one line that ends in an ellipsis: `overflow: hidden`, `text-overflow: ellipsis` and `white-space: nowrap` on the text, `min-width: 0` on the flex or grid item that holds it, `text-overflow: ellipsis` on an input so its placeholder truncates too. Multiline is for body copy and descriptions, clamped with `line-clamp` where its place has a fixed size. Design 97 to 99.
 
 ## Tokens
 

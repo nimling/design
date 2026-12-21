@@ -17,7 +17,8 @@
     { id: 'muted', min: '4.5:1', max: '⅔ × body' },
     { id: 'selected', min: '4.5:1', max: '19:1' },
     { id: 'large', min: '3:1', max: '19:1' },
-    { id: 'control', min: '3:1', max: '19:1' },
+    { id: 'control', min: '1.3:1', max: '2:1' },
+    { id: 'focused', min: '3:1', max: '19:1' },
     { id: 'selector', min: '1.15:1', max: '2:1' },
     { id: 'hairline', min: '1.1:1', max: '1.6:1' },
   ]

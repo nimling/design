@@ -11,7 +11,7 @@ on:
 
 env:
   ACR_REGISTRY: ${{ vars.ACR_REGISTRY }}
-  IMAGE_NAME: nimtech-design
+  IMAGE_NAME: ${{ vars.IMAGE_NAME }}
   APP_NAME: ${{ vars.APP_NAME }}
   RESOURCE_GROUP: ${{ vars.RESOURCE_GROUP }}
   AZURE_SUBSCRIPTION: ${{ vars.AZURE_SUBSCRIPTION }}

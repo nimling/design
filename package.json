@@ -7,8 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
-    "bump": "SBUMP_ENV_FILE=.env SBUMP_VERSION_VAR=APP_VERSION SBUMP_PACKAGE_FILES=package.json ../samna/sbump/sbump.sh patch --push-version"
+    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.3",

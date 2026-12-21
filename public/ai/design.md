@@ -22,15 +22,18 @@ Blue Gray: 50 #F8F8FC, 100 #F0F0F8, 200 #E2E2EE, 300 #CDCDD9, 400 #A5A5B8, 500 #
 3. Large background areas are neutrals. One accent color per element.
 4. Every pairing meets WCAG 2.1 AA: Navy on Coral is 5.1:1, white on Indigo 4.6:1, white on Navy 16.8:1.
 5. No color outside the palette.
-81. Every text and icon meets WCAG 2.1 AA against what is behind it in every state, in light and in dark: 4.5:1 for text, muted text included, and 3:1 for large text, icons and borders a person must see. A selected, hovered or focused item is held to the same ratio. Only a disabled control is exempt.
+81. Every text and icon meets WCAG 2.1 AA against what is behind it in every state, in light and in dark: 4.5:1 for text, muted text included, and 3:1 for large text, icons, focus rings and the border of a focused field. A selected, hovered or focused item is held to the same ratio. Only a disabled control is exempt.
 82. A text color and its background are a pair from the same theme. A selected item takes the selected text on the selector tone of the theme in use, never a text color of one theme on a background of the other.
 83. Every semantic token has a light and a dark value, both set in the same theme. No token is left to a default from anywhere else, so nothing light shows in dark mode and nothing dark in light mode. A page is checked in both themes before it ships.
 
 ## Typography
 
-6. Headings are Titillium Web Semi-Bold 600 and nothing else is: Title XL 32/40px, Title L 24/24px, Title M 18/24px.
-7. Body and interface text is Work Sans: 400 by default, 500 for emphasis, 600 for buttons and navigation. Body L 20/24px, Body M 18/24px, Body Base 16/24px.
+6. Headings in applications are Inter Semi-Bold 600, the same family as body text: Title XL 32/40px, Title L 24/24px, Title M 18/24px.
+7. Body and interface text is Inter, `"Inter", system-ui, sans-serif`, one variable font file with weights 100 to 900 loaded with `font-display: swap` from `/fonts/inter.woff2`, as in the Mar components: 400 by default, 500 for emphasis, 600 for buttons and navigation. Body L 20/24px, Body M 18/24px, Body Base 16/24px.
 8. 24px line height is the baseline for readable content.
+97. Every text item is one line: titles, labels, names, values, tags, tabs, buttons, menu and sidebar items, rows, table cells, breadcrumbs and placeholders. It ends in an ellipsis where its box ends, and the full text is in its title or a tooltip.
+98. Multiline is the exception, for body copy, descriptions and messages a person reads. A multiline block in a place of fixed size is clamped to its lines with an ellipsis.
+99. Text never clips without an ellipsis, never pushes its container wider and never wraps a control onto a second line. The box that holds it can shrink: `min-width: 0` on a flex or grid item, `text-overflow: ellipsis` on an input.
 
 ## Logo
 
@@ -80,6 +83,7 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 23. An icon only button is a circle on the height of the text button beside it.
 24. Tabs are one glass track with a hairline border and the field radius. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text at 0.75em, weight 500.
 25. A label sits above its field. A placeholder is never a label.
+96. A field's border at rest is a quiet line, 1.3:1 to 2:1 against its surface, never a dark outline: the label and the border tell it apart. Focus turns the border to the accent at 3:1 or more.
 
 ## Limits
 
@@ -91,7 +95,8 @@ Every value has a floor and a ceiling. A value of an app's own stays inside them
 | Muted and faint text, inactive tabs, placeholders | 4.5:1 | ⅔ of the body text ratio on the same surface |
 | Text on a selected or hovered tone | 4.5:1 | 19:1 |
 | Large text from 1.5rem, icons, focus rings | 3:1 | 19:1 |
-| Boundary of a control with no fill, such as a field | 3:1 | 19:1 |
+| Border of a field at rest | 1.3:1 | 2:1 |
+| Border of a focused field | 3:1 | 19:1 |
 | Selected or hover tone against the surface around it | 1.15:1 | 2:1 |
 | Hairlines, dividers and card borders | 1.1:1 | 1.6:1 |
 
@@ -133,7 +138,7 @@ Every value has a floor and a ceiling. A value of an app's own stays inside them
 28. The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header.
 29. A collapsed side panel draws nothing. The page owns the toggle that reopens it, as the outermost item of its header place.
 30. An open or collapsed state a person sets is remembered and applied on the first paint.
-86. A sidebar item is a row on `--control-md` with `--row-pad-x` inside it and `--gap-icon` between icon and label. Its label is Work Sans 600 at the size of the menu and list rows, never larger than the content text.
+86. A sidebar item is a row on `--control-md` with `--row-pad-x` inside it and `--gap-icon` between icon and label. Its label is Inter 600 at the size of the menu and list rows, never larger than the content text.
 87. Sidebar items are inset from both sidebar edges by `--gap-items`, and group labels line up with the item labels, so a selected item never touches an edge.
 88. The selected item fills its row in the selector tone with `--radius-control`, and hover takes the highlight tone with the same radius. Its text meets design 81 on that tone in both themes.
 

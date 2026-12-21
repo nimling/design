@@ -221,7 +221,8 @@
         "muted": "Muted and faint text, inactive tabs, placeholders",
         "selected": "Text on a selected or hovered tone",
         "large": "Large text from 1.5rem, icons, focus rings",
-        "control": "Boundary of a control with no fill, such as a field",
+        "control": "Border of a field at rest",
+        "focused": "Border of a focused field",
         "selector": "Selected or hover tone against the surface around it",
         "hairline": "Hairlines, dividers and card borders"
       },
@@ -256,9 +257,9 @@
   },
   "typography": {
     "title": "Typography",
-    "subtitle": "Our type system pairs Titillium Web for headings with Work Sans for body text, balancing authority and readability.",
+    "subtitle": "Applications set all text in Inter, a variable font, so headings, body and interface text share one family and differ by weight and size.",
     "families": {
-      "title": "Headings & Display, Semi-Bold 600",
+      "title": "Headings, Semi-Bold 600",
       "body": "Body & UI, Regular 400 / Medium 500 / Semi-Bold 600"
     },
     "table": {
@@ -290,11 +291,13 @@
     },
     "guidelinesTitle": "Usage Guidelines",
     "guidelines": [
-      "Use Titillium Web exclusively for headings and display text, never for body copy",
-      "Work Sans at 400 weight is the default for all body text and UI elements",
+      "Use Inter for headings and for body text; headings are 600 weight",
+      "Inter at 400 weight is the default for all body text and UI elements",
       "Use 500 weight for emphasis within body text and 600 for buttons and navigation",
       "Maintain 24px line height as the baseline for readable content",
-      "Load fonts with display=swap so text shows before the font arrives"
+      "Load fonts with display=swap so text shows before the font arrives",
+      "Every text item is one line and ends in an ellipsis where its box ends: titles, labels, values, tags, tabs, buttons, rows, cells and placeholders",
+      "Multiline is the exception, for body copy, descriptions and messages a person reads"
     ]
   },
   "graphics": {
@@ -675,7 +678,7 @@
         "The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header",
         "A collapsed side panel draws nothing; the page owns the toggle that reopens it, as the outermost item of its header slot",
         "An open or collapsed state a person sets is remembered and already applied on the first paint",
-        "A sidebar item is a row on --control-md with --row-pad-x inside it; its label is Work Sans 600 at the size of the menu and list rows",
+        "A sidebar item is a row on --control-md with --row-pad-x inside it; its label is Inter 600 at the size of the menu and list rows",
         "Sidebar items are inset from both sidebar edges by --gap-items, and group labels line up with the item labels",
         "The selected item fills its row in the selector tone with --radius-control, hover takes the highlight tone, and the text meets AA on both in light and dark",
         "Below 48rem there is no sidebar: see Apps"

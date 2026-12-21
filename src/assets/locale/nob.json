@@ -221,7 +221,8 @@
         "muted": "Dempet og svak tekst, inaktive faner, plassholdere",
         "selected": "Tekst på en valgt tone eller hover-tone",
         "large": "Stor tekst fra 1,5rem, ikoner, fokusringer",
-        "control": "Kanten på en kontroll uten fyll, som et felt",
+        "control": "Kanten på et felt i ro",
+        "focused": "Kanten på et felt i fokus",
         "selector": "Valgt tone eller hover-tone mot flaten rundt",
         "hairline": "Hårlinjer, skillelinjer og kortkanter"
       },
@@ -256,9 +257,9 @@
   },
   "typography": {
     "title": "Typografi",
-    "subtitle": "Vi setter Titillium Web i overskrifter og Work Sans i brødtekst, for tyngde og lesbarhet.",
+    "subtitle": "Applikasjoner setter all tekst i Inter, en variabel skrift, så overskrifter, brødtekst og grensesnitt deler én familie og skilles med vekt og størrelse.",
     "families": {
-      "title": "Overskrifter og display, Semi-Bold 600",
+      "title": "Overskrifter, Semi-Bold 600",
       "body": "Brødtekst og grensesnitt, Regular 400 / Medium 500 / Semi-Bold 600"
     },
     "table": {
@@ -290,11 +291,13 @@
     },
     "guidelinesTitle": "Retningslinjer",
     "guidelines": [
-      "Bruk Titillium Web bare i overskrifter og displaytekst, aldri i brødtekst",
-      "Work Sans i vekt 400 er standard for all brødtekst og alle grensesnittelementer",
+      "Bruk Inter i overskrifter og i brødtekst; overskrifter er i vekt 600",
+      "Inter i vekt 400 er standard for all brødtekst og alle grensesnittelementer",
       "Bruk vekt 500 for utheving i brødtekst og 600 for knapper og navigasjon",
       "Hold 24px linjehøyde som grunnlinje for lesbart innhold",
-      "Last skrifter med display=swap, så teksten vises før skriften er hentet"
+      "Last skrifter med display=swap, så teksten vises før skriften er hentet",
+      "Hvert tekstelement er én linje og slutter med en ellipse der boksen slutter: titler, etiketter, verdier, merkelapper, faner, knapper, rader, celler og plassholdere",
+      "Flere linjer er unntaket, for brødtekst, beskrivelser og meldinger man leser"
     ]
   },
   "graphics": {
@@ -675,7 +678,7 @@
         "Knappen som åpner sidefeltet vises bare mens det er lukket, fast oppe til venstre, og er aldri en del av et sidehode",
         "Et sammenslått sidepanel tegner ingenting; siden eier knappen som åpner det igjen, ytterst på sin plass i sidehodet",
         "En åpen eller sammenslått tilstand brukeren har satt huskes, og er på plass allerede ved første opptegning",
-        "Et element i sidefeltet er en rad på --control-md med --row-pad-x innvendig; etiketten er Work Sans 600 i samme størrelse som meny- og listerader",
+        "Et element i sidefeltet er en rad på --control-md med --row-pad-x innvendig; etiketten er Inter 600 i samme størrelse som meny- og listerader",
         "Elementene i sidefeltet er trukket inn fra begge kanter med --gap-items, og gruppeetikettene står på linje med elementetikettene",
         "Det valgte elementet fyller raden i velgertonen med --radius-control, hover tar fremhevingstonen, og teksten oppfyller AA på begge i lyst og mørkt",
         "Under 48rem finnes det ikke noe sidefelt: se Apper"

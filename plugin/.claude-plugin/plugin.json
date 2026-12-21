@@ -1,0 +1,17 @@
+{
+  "name": "nimtech-design",
+  "description": "The Nimtech design and clean code rules from design.nim.io: how a page or an app looks, and how code is written in Go, Rust, Swift, SQL, Svelte, Vue and React.",
+  "version": "1.0.0",
+  "author": { "name": "nimling" },
+  "homepage": "https://design.nim.io",
+  "repository": "https://github.com/nimling/design",
+  "license": "Apache-2.0",
+  "keywords": ["design-system", "clean-code", "accessibility", "svelte", "vue", "react", "go", "rust", "swift", "sql"],
+  "skills": "./skills/",
+  "mcpServers": {
+    "nimtech-design": {
+      "type": "http",
+      "url": "https://design.nim.io/mcp"
+    }
+  }
+}

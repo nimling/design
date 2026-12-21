@@ -48,17 +48,17 @@ export const blueGrayColors: ColorToken[] = [
 ]
 
 export const titleSpecs: TypeSpec[] = [
-  { id: 'titleXl', name: 'Title XL', family: 'Titillium Web', weight: 'Semi-Bold', weightValue: 600, size: '32px', lineHeight: '40px' },
-  { id: 'titleL', name: 'Title L', family: 'Titillium Web', weight: 'Semi-Bold', weightValue: 600, size: '24px', lineHeight: '24px' },
-  { id: 'titleM', name: 'Title M', family: 'Titillium Web', weight: 'Semi-Bold', weightValue: 600, size: '18px', lineHeight: '24px' },
+  { id: 'titleXl', name: 'Title XL', family: 'Inter', weight: 'Semi-Bold', weightValue: 600, size: '32px', lineHeight: '40px' },
+  { id: 'titleL', name: 'Title L', family: 'Inter', weight: 'Semi-Bold', weightValue: 600, size: '24px', lineHeight: '24px' },
+  { id: 'titleM', name: 'Title M', family: 'Inter', weight: 'Semi-Bold', weightValue: 600, size: '18px', lineHeight: '24px' },
 ]
 
 export const bodySpecs: TypeSpec[] = [
-  { id: 'bodyL', name: 'Body L', family: 'Work Sans', weight: 'Regular', weightValue: 400, size: '20px', lineHeight: '24px' },
-  { id: 'bodyM', name: 'Body M', family: 'Work Sans', weight: 'Regular', weightValue: 400, size: '18px', lineHeight: '24px' },
-  { id: 'bodyBase', name: 'Body Base', family: 'Work Sans', weight: 'Regular', weightValue: 400, size: '16px', lineHeight: '24px' },
-  { id: 'bodyMedium', name: 'Body Medium', family: 'Work Sans', weight: 'Medium', weightValue: 500, size: '16px', lineHeight: '24px' },
-  { id: 'bodySemi', name: 'Body Semi-Bold', family: 'Work Sans', weight: 'Semi-Bold', weightValue: 600, size: '16px', lineHeight: '24px' },
+  { id: 'bodyL', name: 'Body L', family: 'Inter', weight: 'Regular', weightValue: 400, size: '20px', lineHeight: '24px' },
+  { id: 'bodyM', name: 'Body M', family: 'Inter', weight: 'Regular', weightValue: 400, size: '18px', lineHeight: '24px' },
+  { id: 'bodyBase', name: 'Body Base', family: 'Inter', weight: 'Regular', weightValue: 400, size: '16px', lineHeight: '24px' },
+  { id: 'bodyMedium', name: 'Body Medium', family: 'Inter', weight: 'Medium', weightValue: 500, size: '16px', lineHeight: '24px' },
+  { id: 'bodySemi', name: 'Body Semi-Bold', family: 'Inter', weight: 'Semi-Bold', weightValue: 600, size: '16px', lineHeight: '24px' },
 ]
 
 export const contrastGuidelines = [

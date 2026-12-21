@@ -19,13 +19,13 @@
 
   <section class="block families">
     <div class="panel">
-      <h3 class="title-md">Titillium Web</h3>
+      <h3 class="title-md">Inter</h3>
       <p class="small faint">{$_('typography.families.title')}</p>
       <p class="glyphs title">Aa Bb Cc</p>
       <p class="alphabet title">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789</p>
     </div>
     <div class="panel">
-      <h3 class="title-md">Work Sans</h3>
+      <h3 class="title-md">Inter</h3>
       <p class="small faint">{$_('typography.families.body')}</p>
       <p class="glyphs">Aa Bb Cc</p>
       <p class="alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789</p>

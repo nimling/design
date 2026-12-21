@@ -1,0 +1,12 @@
+{
+  "name": "nimtech-design",
+  "owner": { "name": "nimling" },
+  "description": "The Nimtech design and code rules for Claude Code.",
+  "plugins": [
+    {
+      "name": "nimtech-design",
+      "source": "./plugin",
+      "description": "The Nimtech design and clean code rules: a skill and the design.nim.io MCP server."
+    }
+  ]
+}

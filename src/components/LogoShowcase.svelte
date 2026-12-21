@@ -96,7 +96,7 @@
     display: flex;
     align-items: center;
     gap: 1rem;
-    font-family: var(--nim-font-title);
+    font-family: 'Titillium Web', sans-serif;
     font-weight: 600;
     font-size: var(--nim-title-lg);
     letter-spacing: 0.03em;
