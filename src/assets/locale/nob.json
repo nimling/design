@@ -209,7 +209,50 @@
       "Blande flere aksentfarger i samme element",
       "Bruke farger utenfor paletten",
       "Sette en tekstfarge fra ett tema på en bakgrunn fra det andre"
-    ]
+    ],
+    "limits": {
+      "title": "Kontrastgrenser",
+      "text": "Hvert par har et gulv og et tak, målt som WCAG-kontrast i lyst og mørkt. Under gulvet kan noe ikke leses eller finnes; over taket roper det, og dempet tekst eller en hårlinje slutter å virke rolig.",
+      "role": "Par",
+      "min": "Min",
+      "max": "Maks",
+      "items": {
+        "body": "Brødtekst på flaten sin",
+        "muted": "Dempet og svak tekst, inaktive faner, plassholdere",
+        "selected": "Tekst på en valgt tone eller hover-tone",
+        "large": "Stor tekst fra 1,5rem, ikoner, fokusringer",
+        "control": "Kanten på en kontroll uten fyll, som et felt",
+        "selector": "Valgt tone eller hover-tone mot flaten rundt",
+        "hairline": "Hårlinjer, skillelinjer og kortkanter"
+      },
+      "labels": {
+        "overview": "Oversikt",
+        "settings": "Innstillinger",
+        "people": "Personer",
+        "signals": "Signaler",
+        "card": "Korttittel"
+      },
+      "examples": {
+        "selected": {
+          "do": "Valgt tekst på velgertonen i sitt eget tema",
+          "doCaption": "Lyst og mørkt har hvert sitt par av tekst og tone",
+          "dont": "Tekst fra ett tema på tonen fra det andre",
+          "dontCaption": "Hvitt fra mørkt tema på en lys grå tone"
+        },
+        "muted": {
+          "do": "Inaktiv fane på 4,5:1 eller mer",
+          "doCaption": "Dempet, men lesbar",
+          "dont": "Inaktiv fane under gulvet",
+          "dontCaption": "Ser deaktivert ut, og er det ikke"
+        },
+        "max": {
+          "do": "Tekst nær taket, en rolig hårlinje",
+          "doCaption": "Marineblått på hvitt og en myk kant",
+          "dont": "Rent hvitt på rent svart, en kant like sterk som teksten",
+          "dontCaption": "Blending i mørk modus, og rammen konkurrerer med innholdet"
+        }
+      }
+    }
   },
   "typography": {
     "title": "Typografi",
@@ -520,7 +563,89 @@
       "Faner er ett glasspor med en hårlinjekant. Den valgte fanen fyller hele høyden i velgertonen, uten ring og uten glorie; de andre er dempet tekst",
       "En ledetekst står over feltet, aldri inni, og en plassholder er aldri en ledetekst",
       "Enhetene er em og rem; px bare til hårlinjer"
-    ]
+    ],
+    "limits": {
+      "title": "Grenser",
+      "intro": "Hver størrelse har et gulv og et tak. En egen verdi holder seg innenfor; tokenet er verdien man griper etter først.",
+      "what": "Hva",
+      "min": "Min",
+      "max": "Maks",
+      "labels": {
+        "group": "Arbeidsområde",
+        "overview": "Oversikt",
+        "graph": "Graf",
+        "sector": "Sektor",
+        "card": "Korttittel",
+        "cardText": "Én kort linje om kortet.",
+        "page": "Sidetittel"
+      },
+      "examples": {
+        "nav": {
+          "do": "Elementer i sidefeltet innenfor grensene",
+          "doCaption": "Rader på 2rem, etiketter på 0,875rem, trukket inn 0,5em fra kantene, kontrollradius, valgt tekst på sin tone",
+          "dont": "Elementer i sidefeltet utenfor dem",
+          "dontCaption": "Høye, firkantede rader helt ut i kanten, for store etiketter, hvitt på lys grå, en gruppeetikett ute av linje"
+        },
+        "padding": {
+          "do": "Jevn luft og faste mellomrom",
+          "doCaption": "Beholderluft på alle sider, elementer 0,5em fra hverandre",
+          "dont": "Luft under gulvet og ujevn",
+          "dontCaption": "Tekst inntil kanten, bredt på én side, knapper som berører hverandre"
+        },
+        "corner": {
+          "do": "En avrundet side fylt helt ut i kurven",
+          "doCaption": "Skalltonen bak hjørnet, sidehodet klippet til radiusen",
+          "dont": "En avrundet side som etterlater et hull",
+          "dontCaption": "En fremmed grunn synes bak hjørnet, og sidehodet stopper før kurven"
+        }
+      },
+      "text": {
+        "title": "Tekststørrelse",
+        "items": {
+          "content": "Innhold folk leser",
+          "interface": "Grensesnitt: rader, elementer i sidefeltet, menyer, felt, knapper",
+          "small": "Liten tekst: merkelapper, fanetekster, overlinjer, bildetekster; ingenting mindre"
+        }
+      },
+      "heights": {
+        "title": "Høyder",
+        "items": {
+          "control": "Kontroller",
+          "nav": "Elementer i sidefelt og menyer",
+          "touch": "Berøringsmål"
+        }
+      },
+      "padding": {
+        "title": "Luft",
+        "items": {
+          "controlX": "Luft på sidene av en kontroll",
+          "row": "Luft på sidene av en rad",
+          "container": "Kort, dialoger og paneler, på alle sider",
+          "inset": "Elementer i sidefelt og menyer fra kantene av beholderen",
+          "gutter": "Sidemarg"
+        }
+      },
+      "spacing": {
+        "title": "Mellomrom",
+        "items": {
+          "icon": "Mellom et ikon og etiketten",
+          "items": "Mellom elementer på én rad",
+          "groups": "Mellom grupper av kontroller",
+          "appSections": "Mellom seksjoner på en appside",
+          "siteSections": "Mellom seksjoner på et nettsted"
+        }
+      },
+      "rounding": {
+        "title": "Avrunding",
+        "items": {
+          "control": "Knapper, merkelapper, elementer i sidefelt og menyer",
+          "field": "Felt, fanespor, menyer",
+          "content": "Kort, paneler, tabeller, siden",
+          "dialog": "Dialoger og glasskort",
+          "any": "Enhver radius: firkantet der den møter beholderen, høyst halve høyden med mindre det er en pille"
+        }
+      }
+    }
   },
   "layout": {
     "title": "Oppsett",

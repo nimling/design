@@ -209,7 +209,50 @@
       "Mix multiple accent colors in the same element",
       "Use colors outside the defined palette",
       "Put a text color of one theme on a background of the other"
-    ]
+    ],
+    "limits": {
+      "title": "Contrast limits",
+      "text": "Every pair has a floor and a ceiling, measured as WCAG contrast in light and in dark. Below the floor a thing cannot be read or found; above the ceiling it shouts, and a muted text or a hairline stops reading as quiet.",
+      "role": "Pair",
+      "min": "Min",
+      "max": "Max",
+      "items": {
+        "body": "Body text on its surface",
+        "muted": "Muted and faint text, inactive tabs, placeholders",
+        "selected": "Text on a selected or hovered tone",
+        "large": "Large text from 1.5rem, icons, focus rings",
+        "control": "Boundary of a control with no fill, such as a field",
+        "selector": "Selected or hover tone against the surface around it",
+        "hairline": "Hairlines, dividers and card borders"
+      },
+      "labels": {
+        "overview": "Overview",
+        "settings": "Settings",
+        "people": "People",
+        "signals": "Signals",
+        "card": "Card title"
+      },
+      "examples": {
+        "selected": {
+          "do": "Selected text on the selector tone of its own theme",
+          "doCaption": "Light and dark each pair their own text and tone",
+          "dont": "Text of one theme on the tone of the other",
+          "dontCaption": "White from the dark theme on a light grey tone"
+        },
+        "muted": {
+          "do": "Inactive tab at 4.5:1 or more",
+          "doCaption": "Muted, still readable",
+          "dont": "Inactive tab below the floor",
+          "dontCaption": "Reads as disabled, and is not"
+        },
+        "max": {
+          "do": "Text near the ceiling, a quiet hairline",
+          "doCaption": "Navy on white and a soft border",
+          "dont": "Pure white on pure black, a border as loud as text",
+          "dontCaption": "Glare in dark mode, and the frame competes with the content"
+        }
+      }
+    }
   },
   "typography": {
     "title": "Typography",
@@ -520,7 +563,89 @@
       "Tabs are one glass track with a hairline border. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text",
       "A label sits above its field, never inside it, and a placeholder is never a label",
       "Units are em and rem; px only for hairlines"
-    ]
+    ],
+    "limits": {
+      "title": "Limits",
+      "text": {
+        "title": "Text size",
+        "items": {
+          "content": "Content people read",
+          "interface": "Interface text: rows, sidebar items, menus, fields, buttons",
+          "small": "Small text: tags, tab labels, overlines, captions; nothing smaller"
+        }
+      },
+      "what": "What",
+      "min": "Min",
+      "max": "Max",
+      "labels": {
+        "group": "Workspace",
+        "overview": "Overview",
+        "graph": "Graph",
+        "sector": "Sector",
+        "card": "Card title",
+        "cardText": "One short line about the card.",
+        "page": "Page title"
+      },
+      "examples": {
+        "nav": {
+          "do": "Sidebar items on the limits",
+          "doCaption": "2rem rows, 0.875rem labels, inset 0.5em from the edges, control radius, selected text on its tone",
+          "dont": "Sidebar items outside them",
+          "dontCaption": "Tall square rows flush to the edge, oversized labels, white on light grey, a group label out of line"
+        },
+        "padding": {
+          "do": "Even padding and steady gaps",
+          "doCaption": "Container padding on every side, items 0.5em apart",
+          "dont": "Padding below the floor and uneven",
+          "dontCaption": "Text against the edge, wide on one side, buttons touching"
+        },
+        "corner": {
+          "do": "A rounded page filled to the curve",
+          "doCaption": "The shell tone behind the corner, the header clipped to the radius",
+          "dont": "A rounded page that leaves a gap",
+          "dontCaption": "A foreign ground shows behind the corner and the header stops short of the curve"
+        }
+      },
+      "intro": "Every size has a floor and a ceiling. A value of your own stays inside them; the token is the value to reach for first.",
+      "heights": {
+        "title": "Heights",
+        "items": {
+          "control": "Controls",
+          "nav": "Sidebar and menu items",
+          "touch": "Touch targets"
+        }
+      },
+      "padding": {
+        "title": "Padding",
+        "items": {
+          "controlX": "Inline padding of a control",
+          "row": "Inline padding of a row",
+          "container": "Cards, dialogs and panels, on every side",
+          "inset": "Sidebar and menu items from the edges of their container",
+          "gutter": "Page gutter"
+        }
+      },
+      "spacing": {
+        "title": "Spacing",
+        "items": {
+          "icon": "Between an icon and its label",
+          "items": "Between items in one row",
+          "groups": "Between groups of controls",
+          "appSections": "Between sections on an app page",
+          "siteSections": "Between sections on a site"
+        }
+      },
+      "rounding": {
+        "title": "Rounding",
+        "items": {
+          "control": "Buttons, tags, sidebar and menu items",
+          "field": "Fields, tab tracks, menus",
+          "content": "Cards, panels, tables, the page",
+          "dialog": "Dialogs and glass cards",
+          "any": "Any radius: square where it meets its container, at most half the height unless it is a pill"
+        }
+      }
+    }
   },
   "layout": {
     "title": "Layout",

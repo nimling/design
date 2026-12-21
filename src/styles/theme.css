@@ -85,8 +85,8 @@
 
   --page-background: #ffffff;
   --text-color: var(--nim-navy);
-  --text-muted-color: color-mix(in srgb, var(--nim-navy) 62%, transparent);
-  --text-faint-color: color-mix(in srgb, var(--nim-navy) 45%, transparent);
+  --text-muted-color: color-mix(in srgb, var(--nim-navy) 72%, transparent);
+  --text-faint-color: color-mix(in srgb, var(--nim-navy) 62%, transparent);
   --content-background: #ffffff;
   --content-border-color: var(--nim-soft-purple);
   --highlight-background: var(--nim-light-bg);
@@ -106,6 +106,7 @@
   --wire-fill: var(--nim-bluegray-200);
   --wire-strong: var(--nim-bluegray-300);
   --wire-ink: var(--nim-bluegray-500);
+  --control-border-color: var(--nim-bluegray-500);
 
   --glass-surface: color-mix(in oklab, #ffffff, transparent 30%);
   --glass-border: color-mix(in oklab, var(--nim-navy), transparent 90%);
@@ -139,6 +140,7 @@
   --wire-fill: var(--nim-bluegray-700);
   --wire-strong: var(--nim-bluegray-600);
   --wire-ink: var(--nim-bluegray-400);
+  --control-border-color: var(--nim-bluegray-400);
 
   --glass-surface: color-mix(in oklab, var(--nim-bluegray-900), transparent 30%);
   --glass-border: color-mix(in oklab, #ffffff, transparent 90%);

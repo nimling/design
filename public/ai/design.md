@@ -81,6 +81,51 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 24. Tabs are one glass track with a hairline border and the field radius. The selected tab fills its full height in the selector tone, with no ring and no halo; the others are muted text at 0.75em, weight 500.
 25. A label sits above its field. A placeholder is never a label.
 
+## Limits
+
+Every value has a floor and a ceiling. A value of an app's own stays inside them; the token is the value to reach for first. Illustrated at `https://design.nim.io/colors` and `https://design.nim.io/components`.
+
+| Contrast pair, WCAG, light and dark | Min | Max |
+|---|---|---|
+| Body text on its surface | 7:1 | 19:1 |
+| Muted and faint text, inactive tabs, placeholders | 4.5:1 | ⅔ of the body text ratio on the same surface |
+| Text on a selected or hovered tone | 4.5:1 | 19:1 |
+| Large text from 1.5rem, icons, focus rings | 3:1 | 19:1 |
+| Boundary of a control with no fill, such as a field | 3:1 | 19:1 |
+| Selected or hover tone against the surface around it | 1.15:1 | 2:1 |
+| Hairlines, dividers and card borders | 1.1:1 | 1.6:1 |
+
+| Size | Min | Max | Token |
+|---|---|---|---|
+| Content text | 1rem | 1.25rem | `--nim-body-base` |
+| Interface text: rows, sidebar items, menus, fields, buttons | 0.8125rem | 1rem | `--nim-body-sm` |
+| Small text: tags, tab labels, overlines, captions | 0.75rem | 0.8125rem | `--nim-body-xs` |
+| Control height | 1.5rem | 2.25rem | `--control-xs` to `--control-lg` |
+| Sidebar and menu item height | 2rem | 2.25rem | `--control-md` |
+| Touch target | 2.75rem | 3rem | `--control-touch` |
+| Inline padding of a control | 0.5em | 0.75em | `--control-pad-x` |
+| Inline padding of a row | 0.5em | 1em | `--row-pad-x` |
+| Padding of a card, dialog or panel, every side | 1rem | 1.5rem | `--container-pad` |
+| Sidebar and menu items from the edges of their container | 0.5em | 0.75em | `--gap-items` |
+| Page gutter | 1rem | 1.5rem | `--page-gutter` |
+| Between an icon and its label | 0.375em | 0.5em | `--gap-icon` |
+| Between items in one row | 0.5em | 0.75em | `--gap-items` |
+| Between groups of controls | 1em | 1.5em | `--gap-groups` |
+| Between sections on an app page | 1.5rem | 2.5rem | |
+| Between sections on a site | 3rem | 5rem | `--section-gap` |
+| Radius of buttons, tags, sidebar and menu items | 0.25rem | 0.5rem | `--radius-control` |
+| Radius of fields, tab tracks, menus | 0.5rem | 0.75rem | `--radius-field` |
+| Radius of cards, panels, tables, the page | 0.625rem | 1rem | `--radius-content` |
+| Radius of dialogs and glass cards | 1rem | 1.5rem | `--radius-dialog` |
+
+89. No text is smaller than 0.75rem, and interface text is never larger than the content text beside it.
+90. A radius is never more than half the height of its shape, unless the shape is a pill on `--radius-full`. An edge that meets its container is square, and an inner radius is never below 0.
+91. Padding is equal on every side of a card, a dialog and a panel. A row has the same inline padding on both ends.
+92. One row of controls shares one height, one radius and one gap.
+93. Muted text stays below two thirds of the body text ratio on the same surface, so the hierarchy reads, and never drops below 4.5:1.
+94. Pure white on pure black, and any pair above 19:1, is out in both themes.
+95. Every limit holds in light and in dark, and on every surface a thing can sit on: page, section, card, sidebar, selected and hover tones.
+
 ## Sidebars
 
 26. The sidebar on the left is navigation only: the pages of the app, grouped.

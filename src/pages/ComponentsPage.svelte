@@ -2,6 +2,7 @@
   import { _ } from 'svelte-i18n'
   import PageHero from '@components/PageHero.svelte'
   import Rules from '@components/Rules.svelte'
+  import Example from '@components/Example.svelte'
 
   const heights = [
     { token: '--control-xs', value: '1.5rem / 24px', id: 'xs' },
@@ -26,6 +27,55 @@
     { token: '--radius-content', value: '0.75rem / 12px', id: 'content' },
     { token: '--radius-dialog', value: '1.25rem / 20px', id: 'dialog' },
     { token: '--radius-full', value: '999em', id: 'full' },
+  ]
+
+  const limits = [
+    {
+      id: 'text',
+      rows: [
+        { id: 'content', min: '1rem', max: '1.25rem', token: '--nim-body-base' },
+        { id: 'interface', min: '0.8125rem', max: '1rem', token: '--nim-body-sm' },
+        { id: 'small', min: '0.75rem', max: '0.8125rem', token: '--nim-body-xs' },
+      ],
+    },
+    {
+      id: 'heights',
+      rows: [
+        { id: 'control', min: '1.5rem', max: '2.25rem', token: '--control-xs … -lg' },
+        { id: 'nav', min: '2rem', max: '2.25rem', token: '--control-md' },
+        { id: 'touch', min: '2.75rem', max: '3rem', token: '--control-touch' },
+      ],
+    },
+    {
+      id: 'padding',
+      rows: [
+        { id: 'controlX', min: '0.5em', max: '0.75em', token: '--control-pad-x' },
+        { id: 'row', min: '0.5em', max: '1em', token: '--row-pad-x' },
+        { id: 'container', min: '1rem', max: '1.5rem', token: '--container-pad' },
+        { id: 'inset', min: '0.5em', max: '0.75em', token: '--gap-items' },
+        { id: 'gutter', min: '1rem', max: '1.5rem', token: '--page-gutter' },
+      ],
+    },
+    {
+      id: 'spacing',
+      rows: [
+        { id: 'icon', min: '0.375em', max: '0.5em', token: '--gap-icon' },
+        { id: 'items', min: '0.5em', max: '0.75em', token: '--gap-items' },
+        { id: 'groups', min: '1em', max: '1.5em', token: '--gap-groups' },
+        { id: 'appSections', min: '1.5rem', max: '2.5rem', token: '' },
+        { id: 'siteSections', min: '3rem', max: '5rem', token: '--section-gap' },
+      ],
+    },
+    {
+      id: 'rounding',
+      rows: [
+        { id: 'control', min: '0.25rem', max: '0.5rem', token: '--radius-control' },
+        { id: 'field', min: '0.5rem', max: '0.75rem', token: '--radius-field' },
+        { id: 'content', min: '0.625rem', max: '1rem', token: '--radius-content' },
+        { id: 'dialog', min: '1rem', max: '1.5rem', token: '--radius-dialog' },
+        { id: 'any', min: '0', max: '½ × height', token: '' },
+      ],
+    },
   ]
 
   let tab = $state(0)
@@ -129,6 +179,77 @@
     </div>
   </section>
 
+  <section class="block">
+    <h2 class="title-lg">{$_('components.limits.title')}</h2>
+    <p class="text">{$_('components.limits.intro')}</p>
+    {#each limits as group}
+      <h3 class="title-md limit-title">{$_(`components.limits.${group.id}.title`)}</h3>
+      <div class="table-wrap">
+        <table class="spec">
+          <thead><tr><th>{$_('components.limits.what')}</th><th>{$_('components.limits.min')}</th><th>{$_('components.limits.max')}</th><th>{$_('components.table.token')}</th></tr></thead>
+          <tbody>
+            {#each group.rows as row}
+              <tr><td>{$_(`components.limits.${group.id}.items.${row.id}`)}</td><td class="mono">{row.min}</td><td class="mono">{row.max}</td><td class="mono">{row.token}</td></tr>
+            {/each}
+          </tbody>
+        </table>
+      </div>
+    {/each}
+
+    <div class="verdicts limit-examples">
+      <Example verdict="do" title={$_('components.limits.examples.nav.do')} caption={$_('components.limits.examples.nav.doCaption')}>
+        <div class="side">
+          <span class="side-group">{$_('components.limits.labels.group')}</span>
+          <span class="side-item on">{$_('components.limits.labels.overview')}</span>
+          <span class="side-item">{$_('components.limits.labels.graph')}</span>
+          <span class="side-item">{$_('components.limits.labels.sector')}</span>
+        </div>
+      </Example>
+      <Example verdict="dont" title={$_('components.limits.examples.nav.dont')} caption={$_('components.limits.examples.nav.dontCaption')}>
+        <div class="side bad">
+          <span class="side-group">{$_('components.limits.labels.group')}</span>
+          <span class="side-item on">{$_('components.limits.labels.overview')}</span>
+          <span class="side-item">{$_('components.limits.labels.graph')}</span>
+          <span class="side-item">{$_('components.limits.labels.sector')}</span>
+        </div>
+      </Example>
+
+      <Example verdict="do" title={$_('components.limits.examples.padding.do')} caption={$_('components.limits.examples.padding.doCaption')}>
+        <div class="pad-card">
+          <strong>{$_('components.limits.labels.card')}</strong>
+          <span class="muted">{$_('components.limits.labels.cardText')}</span>
+          <div class="pad-actions"><span class="btn">{$_('components.specimens.cancel')}</span><span class="btn primary">{$_('components.specimens.create')}</span></div>
+        </div>
+      </Example>
+      <Example verdict="dont" title={$_('components.limits.examples.padding.dont')} caption={$_('components.limits.examples.padding.dontCaption')}>
+        <div class="pad-card bad">
+          <strong>{$_('components.limits.labels.card')}</strong>
+          <span class="muted">{$_('components.limits.labels.cardText')}</span>
+          <div class="pad-actions"><span class="btn">{$_('components.specimens.cancel')}</span><span class="btn primary">{$_('components.specimens.create')}</span></div>
+        </div>
+      </Example>
+
+      <Example verdict="do" title={$_('components.limits.examples.corner.do')} caption={$_('components.limits.examples.corner.doCaption')}>
+        <div class="shell">
+          <div class="shell-side"></div>
+          <div class="shell-page">
+            <div class="shell-header">{$_('components.limits.labels.page')}</div>
+            <div class="shell-body"></div>
+          </div>
+        </div>
+      </Example>
+      <Example verdict="dont" title={$_('components.limits.examples.corner.dont')} caption={$_('components.limits.examples.corner.dontCaption')}>
+        <div class="shell bad">
+          <div class="shell-side"></div>
+          <div class="shell-page">
+            <div class="shell-header">{$_('components.limits.labels.page')}</div>
+            <div class="shell-body"></div>
+          </div>
+        </div>
+      </Example>
+    </div>
+  </section>
+
   <section>
     <h2 class="title-lg">{$_('components.rulesTitle')}</h2>
     <div class="panel"><Rules key="components.rules" /></div>
@@ -204,7 +325,7 @@
     min-block-size: var(--control-md);
     padding: var(--control-pad-y) var(--row-pad-x);
     border-radius: var(--radius-field);
-    border: 1px solid var(--wire-strong);
+    border: 1px solid var(--control-border-color);
     background: var(--content-background);
     font: inherit;
     color: inherit;
@@ -238,6 +359,139 @@
     block-size: 0.5rem;
     border-radius: 50%;
     background: var(--nim-coral);
+  }
+
+  .limit-title {
+    margin-block: 1.5rem 0.75rem;
+  }
+
+  .limit-examples {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    margin-block-start: 1.5rem;
+  }
+
+  .side {
+    display: grid;
+    gap: 0.125rem;
+    inline-size: min(100%, 13rem);
+    padding: var(--gap-items);
+    border: 1px solid var(--content-border-color);
+    border-radius: var(--radius-content);
+    background: var(--content-background);
+  }
+
+  .side-group {
+    padding: 0.5em var(--row-pad-x) 0.25em;
+    color: var(--text-muted-color);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .side-item {
+    display: flex;
+    align-items: center;
+    min-block-size: var(--control-md);
+    padding-inline: var(--row-pad-x);
+    border-radius: var(--radius-control);
+    color: var(--text-muted-color);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .side-item.on {
+    background: var(--selector-bg);
+    color: var(--selector-color);
+  }
+
+  .side.bad {
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .side.bad .side-group {
+    padding-inline: 0.25rem;
+  }
+
+  .side.bad .side-item {
+    min-block-size: 2.75rem;
+    padding-inline: 1.5rem;
+    border-radius: 0;
+    font-size: 1.0625rem;
+  }
+
+  .side.bad .side-item.on {
+    background: #e4e4e7;
+    color: #ffffff;
+  }
+
+  .pad-card {
+    display: grid;
+    gap: var(--gap-items);
+    inline-size: min(100%, 18rem);
+    padding: var(--container-pad);
+    border: 1px solid var(--content-border-color);
+    border-radius: var(--radius-content);
+    background: var(--content-background);
+    font-size: 0.875rem;
+  }
+
+  .pad-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--gap-items);
+    margin-block-start: var(--gap-items);
+  }
+
+  .pad-card.bad {
+    gap: 0;
+    padding: 0.125rem 1.75rem 0.25rem 0.25rem;
+  }
+
+  .pad-card.bad .pad-actions {
+    gap: 0.125rem;
+    margin-block-start: 0;
+  }
+
+  .shell {
+    display: grid;
+    grid-template-columns: 4rem 1fr;
+    block-size: 9rem;
+    padding-block-start: 0.5rem;
+    border-radius: var(--radius-content);
+    background: var(--wire-fill);
+    overflow: hidden;
+  }
+
+  .shell-page {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    border-start-start-radius: var(--radius-content);
+    background: var(--content-background);
+    overflow: hidden;
+  }
+
+  .shell-header {
+    padding: 0.5rem var(--row-pad-x);
+    border-block-end: 1px solid var(--content-border-color);
+    background: var(--highlight-background);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .shell.bad .shell-page {
+    background: #3a2a28;
+    overflow: visible;
+  }
+
+  .shell.bad .shell-header {
+    margin: 0.375rem 0 0 0.625rem;
+    background: var(--content-background);
+  }
+
+  .shell.bad .shell-body {
+    background: var(--content-background);
   }
 
   .concentric {
