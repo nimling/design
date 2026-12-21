@@ -1,0 +1,781 @@
+{
+  "common": {
+    "loading": "Laster",
+    "copied": "Kopiert!",
+    "do": "Gjør",
+    "dont": "Ikke gjør"
+  },
+  "nav": {
+    "overview": "Oversikt",
+    "brand": "Merkevare",
+    "build": "Bygg",
+    "logo": "Logo",
+    "colors": "Farger",
+    "typography": "Typografi",
+    "graphics": "Grafikk",
+    "motion": "Bevegelse",
+    "stack": "Teknologi",
+    "theme": "Tema",
+    "components": "Komponenter",
+    "layout": "Oppsett",
+    "pages": "Sider",
+    "apps": "Apper",
+    "language": "Språk",
+    "menu": "Åpne eller lukk menyen",
+    "toggleTheme": "Bytt tema"
+  },
+  "overview": {
+    "title": "Nimtech designsystem",
+    "subtitle": "Merkevaren vår, og hvordan vi bygger sider og apper som bærer den.",
+    "brand": {
+      "title": "Om merkevaren",
+      "p1": "Nimtechs visuelle identitet forener teknisk presisjon med et varmt og imøtekommende uttrykk. Paletten setter dyp marineblå sammen med livlig korall, og gir et særpreg som skiller seg ut i teknologibransjen.",
+      "p2": "Hvert element, fra typografi til fargebruk, skal formidle tillit, nyskaping og klarhet overalt der vi møter folk."
+    },
+    "statement": {
+      "title": "Ett skall, én sidestruktur, ett rutenett",
+      "quote": "Appene setter sammen; biblioteket designer. En app velger en sidetype og fyller plassene, og bygger aldri et eget oppsett.",
+      "label": "måte å bygge en side på"
+    },
+    "groups": {
+      "brand": "Hvordan Nimtech ser ut: merket, paletten, skriften og måten ting beveger seg på.",
+      "build": "Hvordan en side eller app fra Nimtech settes sammen: teknologien, temaet, størrelsene og strukturen."
+    },
+    "tiles": {
+      "logo": "Retningslinjer og nedlastinger for skjerm og trykk.",
+      "colors": "Primær, sekundær og nøytral palett med kontrastpar.",
+      "typography": "Skriftskala, skriftfamilier og vekter.",
+      "graphics": "Bilder, video og grafikk til nedlasting.",
+      "motion": "Den animerte N-en, bølgen, organiske former og tidsbruk.",
+      "stack": "Rammeverkene og pakkene vi bruker, og de vi aldri bruker.",
+      "theme": "Tokens i tre lag, mørk modus og hele Nimtech-temaet som CSS.",
+      "components": "Ett sett med høyder, luft, mellomrom og radier for knapper, faner, felt og rader.",
+      "layout": "Sidefelt, sidehodet, faner, kort og seksjoner, nøsting og CSS først.",
+      "pages": "De fem sidetypene og hva som hører hjemme i hver.",
+      "apps": "Appskallet på skjerm og mobil, innloggingssider og hvordan en app beskrives.",
+      "language": "Språkvelgeren og hvordan oversettelsene er koblet opp."
+    },
+    "principles": {
+      "title": "Designprinsipper",
+      "text": "Valgene våre styres av klarhet, konsistens og formål. Hvert element har en funksjon og bidrar til en helhetlig opplevelse.",
+      "clarity": "Klarhet",
+      "consistency": "Konsistens",
+      "purpose": "Formål"
+    }
+  },
+  "logo": {
+    "title": "Logo",
+    "subtitle": "Logoen er hjørnesteinen i Nimtechs merkevare. Bruk den likt overalt.",
+    "digitalUsage": "Bruk på skjerm",
+    "iconOnly": "Bare ikon",
+    "filledMark": "Fylt merke",
+    "textOnly": "Bare tekst",
+    "digitalDownloads": {
+      "title": "Nedlastinger for skjerm",
+      "text": "Tilpasset skjerm: SVG, PNG og PDF for nett, app og presentasjoner."
+    },
+    "printDownloads": {
+      "title": "Nedlastinger for trykk",
+      "text": "Trykkeklare filer med 3 mm utfallende og uten utfallende, i SVG og PDF."
+    },
+    "guidelinesTitle": "Retningslinjer",
+    "guidelines": [
+      "Hold en frisone rundt logoen lik høyden på prikken i ikonet",
+      "Logoen skal aldri strekkes, roteres eller få effekter",
+      "Bruk den mørke varianten på lys bakgrunn og den lyse på mørk bakgrunn",
+      "Minste størrelse: 24px høyde på skjerm, 10mm på trykk",
+      "Ordmerket «nimtech» er satt i Titillium Web Semi-Bold, med små bokstaver"
+    ],
+    "showcase": {
+      "dark": {
+        "label": "Primær, mørk bakgrunn",
+        "description": "Hvit logo på mørk bakgrunn"
+      },
+      "light": {
+        "label": "Primær, lys bakgrunn",
+        "description": "Marineblå logo på lys bakgrunn"
+      }
+    },
+    "marks": {
+      "iconDark": {
+        "label": "Ikon, mørk bakgrunn",
+        "description": "For favikon, appikon og trange flater"
+      },
+      "iconLight": {
+        "label": "Ikon, lys bakgrunn",
+        "description": "For favikon, appikon og trange flater"
+      },
+      "markLight": {
+        "label": "Fylt merke, lys bakgrunn",
+        "description": "Alternativ fylt variant for trykk og hele flater"
+      },
+      "markDark": {
+        "label": "Fylt merke, mørk bakgrunn",
+        "description": "Alternativ fylt variant for trykk og hele flater"
+      }
+    },
+    "files": {
+      "iconTextDark": {
+        "label": "Ikon + tekst, mørk",
+        "description": "Hel logo med ordmerke for mørk bakgrunn"
+      },
+      "iconTextLight": {
+        "label": "Ikon + tekst, lys",
+        "description": "Hel logo med ordmerke for lys bakgrunn"
+      },
+      "iconDark": {
+        "label": "Ikon, mørk",
+        "description": "Ikonet for mørk bakgrunn"
+      },
+      "iconLight": {
+        "label": "Ikon, lys",
+        "description": "Ikonet for lys bakgrunn"
+      },
+      "textDark": {
+        "label": "Tekst, mørk",
+        "description": "Bare ordmerket, for mørk bakgrunn"
+      },
+      "textLight": {
+        "label": "Tekst, lys",
+        "description": "Bare ordmerket, for lys bakgrunn"
+      }
+    }
+  },
+  "colors": {
+    "title": "Farger",
+    "subtitle": "Paletten vår balanserer varme og dybde, og gir en særpreget og tilgjengelig identitet.",
+    "groups": {
+      "primary": {
+        "title": "Primær",
+        "text": "Korall og fersken er signaturfargene våre. Bruk dem sparsomt, der de virker best: knapper, uthevinger og viktige interaktive elementer."
+      },
+      "secondary": {
+        "title": "Sekundær",
+        "text": "Dype marineblå toner og indigo bærer strukturen. De gir dybde, tyngde og et profesjonelt preg på bakgrunner og flater."
+      },
+      "neutrals": {
+        "title": "Nøytrale",
+        "text": "Rent hvitt og myk lilla gir luft. Bruk dem til sidebakgrunner, kortflater og diskrete skiller."
+      },
+      "blueGrays": {
+        "title": "Blågrå",
+        "text": "En hel gråskala med et drag av Nimtechs marineblå. Bruk den til flater i mørk modus, dempet tekst, kanter og alt som trenger en nøytral grå som hører til merkevaren."
+      }
+    },
+    "usage": {
+      "coral": "Primær aksent, handlingsknapper, uthevinger",
+      "peach": "Sekundær aksent, hover",
+      "indigo": "Interaktive elementer, lenker",
+      "navy": "Primær tekst, mørke bakgrunner",
+      "darkNavy": "Kortbakgrunner, seksjoner",
+      "midNavy": "Hevede flater, overlegg",
+      "white": "Sidebakgrunn, tekst på mørkt",
+      "lightBg": "Seksjonsbakgrunner, kort",
+      "softPurple": "Diskrete aksenter, kanter",
+      "navyDark": "Bakgrunn i mørk modus",
+      "bg50": "Lyseste tonede bakgrunn",
+      "bg100": "Lyse seksjonsbakgrunner",
+      "bg200": "Kanter, skillelinjer",
+      "bg300": "Feltkanter, skiller",
+      "bg400": "Plassholdertekst, deaktivert",
+      "bg500": "Dempet tekst, bildetekster",
+      "bg600": "Sekundær tekst",
+      "bg700": "Brødtekst i mørk modus",
+      "bg800": "Kortbakgrunner i mørk modus",
+      "bg900": "Hevede flater i mørk modus",
+      "bg950": "Dypeste bakgrunn i mørk modus"
+    },
+    "contrast": {
+      "title": "Kontrast og tilgjengelighet",
+      "text": "Alle fargekombinasjoner skal minst oppfylle WCAG 2.1 AA. De viktigste parene og kontrastforholdene står under.",
+      "foreground": "Forgrunn",
+      "background": "Bakgrunn",
+      "preview": "Visning",
+      "ratio": "Forhold",
+      "level": "Nivå",
+      "sample": "Eksempel"
+    },
+    "guidelinesTitle": "Retningslinjer",
+    "do": [
+      "Bruk korall til primære handlingsknapper og viktige uthevinger",
+      "Sett hvit eller lys tekst på marineblå bakgrunn",
+      "Bruk nøytrale farger på store bakgrunnsflater",
+      "Sjekk at kontrasten minst oppfyller AA"
+    ],
+    "dont": [
+      "Bruke korall på store bakgrunnsflater",
+      "Sette lys tekst på fersken eller korall",
+      "Blande flere aksentfarger i samme element",
+      "Bruke farger utenfor paletten"
+    ]
+  },
+  "typography": {
+    "title": "Typografi",
+    "subtitle": "Vi setter Titillium Web i overskrifter og Work Sans i brødtekst, for tyngde og lesbarhet.",
+    "families": {
+      "title": "Overskrifter og display, Semi-Bold 600",
+      "body": "Brødtekst og grensesnitt, Regular 400 / Medium 500 / Semi-Bold 600"
+    },
+    "table": {
+      "name": "Navn",
+      "weight": "Vekt",
+      "size": "Størrelse / linje",
+      "preview": "Visning",
+      "usage": "Bruk"
+    },
+    "usage": {
+      "titleXl": "Sidetitler, hovedoverskrifter",
+      "titleL": "Seksjonsoverskrifter",
+      "titleM": "Korttitler, underseksjoner",
+      "bodyL": "Ingresser, innledninger",
+      "bodyM": "Brødtekst, beskrivelser",
+      "bodyBase": "Vanlig brødtekst",
+      "bodyMedium": "Uthevet tekst, ledetekster",
+      "bodySemi": "Knapper, navigasjon"
+    },
+    "titleScale": "Titler",
+    "bodyScale": "Brødtekst",
+    "liveExamples": "Eksempler",
+    "samples": {
+      "titleXl": "Seniorkonsulenter for nordiske virksomheter",
+      "titleL": "Skyautomatisering i stor skala",
+      "titleM": "Kom i gang med plattformen",
+      "bodyL": "Nimtech leverer seniorkonsulenter og konsulentteam innen sky, DevOps, fullstack, sikkerhet og design.",
+      "bodyBase": "Vi jobber i kundens team, på kundens infrastruktur, med verktøyene de allerede stoler på."
+    },
+    "guidelinesTitle": "Retningslinjer",
+    "guidelines": [
+      "Bruk Titillium Web bare i overskrifter og displaytekst, aldri i brødtekst",
+      "Work Sans i vekt 400 er standard for all brødtekst og alle grensesnittelementer",
+      "Bruk vekt 500 for utheving i brødtekst og 600 for knapper og navigasjon",
+      "Hold 24px linjehøyde som grunnlinje for lesbart innhold",
+      "Last skrifter med display=swap, så teksten vises før skriften er hentet"
+    ]
+  },
+  "graphics": {
+    "title": "Grafikk",
+    "subtitle": "Bilder, illustrasjoner og grafikk til presentasjoner, markedsføring og digital bruk.",
+    "items": {
+      "teams": {
+        "label": "Teams-bakgrunn",
+        "description": "Neonlogo på mørk riflet bakgrunn for Microsoft Teams"
+      },
+      "vignette": {
+        "label": "Logovignett",
+        "description": "Animert logovignett til videointroer og presentasjoner"
+      },
+      "spinner": {
+        "label": "Lastespinner",
+        "description": "Animert N-logo med aksentspor, frittstående SMIL SVG"
+      }
+    }
+  },
+  "motion": {
+    "title": "Bevegelse",
+    "subtitle": "Nimtech-merket beveger seg. Dette er de ferdige delene fra nim.io, klare til bruk som de er.",
+    "spinner": {
+      "title": "Den animerte N-en",
+      "text": "Et korallfarget spor tegner N-en, og en prikk følger streken og lander som prikken i merket. Som lasteindikator går den i løkke mens en rute lastes. I navigasjonslinjen spilles den én gang når siden åpnes og igjen ved hover, og blir så stående som det rene merket.",
+      "svelte": "Svelte-komponent, CSS offset-path",
+      "smil": "Frittstående SVG, SMIL, følger systemets fargevalg"
+    },
+    "wave": {
+      "title": "Nimtech-bølgen",
+      "text": "Et skille tegnet som en tilfeldig bølge som bærer N-en. Før pekeren nær N-en, så glir den unna langs linjen. Hver lasting tegner en ny bølge."
+    },
+    "organic": {
+      "title": "Organiske former",
+      "text": "Myke flekker bak et utsagn, hver klippet til et tilfeldig, mykt omriss, så ingen lasting ser lik ut. Innholdet stiger på plass når det rulles inn i synsfeltet.",
+      "sampleTitle": "Folk først, så plattformen",
+      "sampleQuote": "Vi ansetter nysgjerrige folk og gir dem rom til å bruke nysgjerrigheten.",
+      "sampleLabel": "Konsulenter"
+    },
+    "timing": {
+      "title": "Tidsbruk",
+      "what": "Hva",
+      "duration": "Varighet",
+      "easing": "Kurve",
+      "hover": "Hover og fargeskifte",
+      "menu": "Meny og nedtrekk som åpnes",
+      "collapse": "Utvid og slå sammen",
+      "reveal": "Innrulling, forskjøvet med 120ms",
+      "loader": "Den animerte N-en, én runde"
+    },
+    "rulesTitle": "Regler",
+    "rules": [
+      "All animasjon respekterer prefers-reduced-motion: løkken stopper og sluttilstanden vises",
+      "Bevegelse er CSS først: keyframes, overganger og offset-path før noe skript",
+      "Ingenting glir eller toner inn mens en flate laster eller måler; overganger kjører bare på en endring brukeren gjør",
+      "Et sammenleggbart område åpnes ved å animere grid-template-rows, aldri en bredde eller en transform",
+      "Rett en SVG i kilden: viewBox og markup, aldri geometri lappet i JavaScript",
+      "Én lasteindikator per side, sentrert; ingen spinnere inne i innholdet"
+    ]
+  },
+  "stack": {
+    "title": "Teknologi",
+    "subtitle": "Hva en frontend fra Nimtech bygges med, og hva den aldri bygges med.",
+    "frameworks": {
+      "title": "Rammeverk",
+      "text": "Vi bygger med Svelte, Vue eller ren HTML, med hjelp av KI. React er unntaket, og brukes bare der ingenting annet er mulig.",
+      "rank": {
+        "first": "Førstevalg",
+        "last": "Bare når det er helt nødvendig"
+      },
+      "items": {
+        "svelte": {
+          "name": "Svelte 5",
+          "text": "Nettsteder og lettere apper: nim.io og denne siden. Bare runes, avgrensede stiler."
+        },
+        "vue": {
+          "name": "Vue 3",
+          "text": "De større appene på komponentbiblioteket Mar: nimployer og Bookable."
+        },
+        "html": {
+          "name": "Ren HTML og CSS",
+          "text": "Sider en tjeneste serverer selv, som innlogging og samtykke, og alt som er lite nok til å klare seg uten rammeverk."
+        },
+        "react": {
+          "name": "React",
+          "text": "Bare når en kundes kodebase eller en avhengighet uten alternativ krever det. Aldri et førstevalg, og aldri i et nytt Nimtech-produkt."
+        }
+      }
+    },
+    "never": {
+      "title": "Aldri Tailwind",
+      "head": "Tailwind brukes aldri.",
+      "text": "Ingen Tailwind, ingen rammeverk av hjelpeklasser. Stiler er ren CSS: egendefinerte egenskaper for tokens, avgrensede stiler per komponent, grid og flexbox til oppsett. Denne siden er bygd om uten."
+    },
+    "use": {
+      "title": "Pakker vi bruker",
+      "text": "De samme få pakkene i alle apper, så den som bytter repo finner de samme verktøyene.",
+      "package": "Pakke",
+      "for": "Hva den er til",
+      "items": {
+        "mar": "Mar, komponentbiblioteket vårt for Vue 3 og Svelte 5. Skallet, siden, sidehodet, knapper, felt og tabeller i alle apper",
+        "marblocks": "Blokkredigering og lesevisning for dokumenter",
+        "nimquery": "Typet API-klient generert fra en OpenAPI-spesifikasjon",
+        "router": "Ruting i Svelte-apper, med oversatte ruter",
+        "svelteI18n": "Oversettelser i Svelte-apper",
+        "vueRouter": "Ruting i Vue-apper",
+        "vueI18n": "Oversettelser i Vue-apper",
+        "vite": "Bygg og utviklingsserver",
+        "typescript": "Alle skript, alle komponenter",
+        "pnpm": "Den eneste pakkebehandleren"
+      }
+    },
+    "avoid": {
+      "title": "Det vi ikke bruker",
+      "what": "Ikke dette",
+      "instead": "Dette i stedet",
+      "items": {
+        "tailwind": {
+          "what": "Tailwind eller andre rammeverk av hjelpeklasser",
+          "instead": "Ren CSS med tokens som egendefinerte egenskaper"
+        },
+        "react": {
+          "what": "React som førstevalg",
+          "instead": "Svelte, Vue eller ren HTML"
+        },
+        "uiKits": {
+          "what": "Tredjeparts UI-sett og komponentbibliotek",
+          "instead": "Mar, @nimling/components-nimtech"
+        },
+        "cssInJs": {
+          "what": "CSS i JS og stilbibliotek som kjører i nettleseren",
+          "instead": "Avgrensede komponentstiler"
+        },
+        "npm": {
+          "what": "npm eller yarn",
+          "instead": "pnpm"
+        }
+      }
+    },
+    "css": {
+      "title": "CSS først",
+      "rules": [
+        "Oppsett, avkorting, responsive endringer, hover og bevegelse er CSS",
+        "Responsive endringer kommer fra container queries, så en komponent tilpasser seg boksen sin og ikke vinduet",
+        "Ingen ResizeObserver i en app, og ingen absolutt posisjonering for å iscenesette et oppsett",
+        "Oppsett er relative: grid og flexbox, fr, prosent og clamp(), aldri en fast pikselstørrelse",
+        "Størrelser er i em eller rem, så en komponent skalerer med teksten sin",
+        "En komponent eier boksen sin, og den som bruker den eier beholderen: ingen omsluttende div for å gi en komponent størrelse, fyll eller justering"
+      ]
+    }
+  },
+  "theme": {
+    "title": "Tema",
+    "subtitle": "Farger når en komponent gjennom tokens i tre lag. Denne siden er sitt eget eksempel.",
+    "layers": {
+      "title": "Tre lag",
+      "text": "En merkevareverdi navngis én gang, et semantisk token gir den en oppgave per tema, og en komponent leser bare det semantiske tokenet.",
+      "rules": [
+        "Merkevaretokens holder råpaletten: --nim-coral, --nim-navy, --nim-bluegray-700",
+        "Semantiske tokens sier hva en farge er til, og settes én gang per tema: --mar-text-color, --mar-content-background",
+        "Komponenter leser bare semantiske tokens, så mørk modus krever ingen komponentkode",
+        "De semantiske navnene er Mar sine, så en side stilet slik og en Mar-komponent deler ett tema"
+      ]
+    },
+    "semantic": {
+      "title": "Semantiske tokens",
+      "text": "Tokenene denne siden setter, med merkevareverdien hvert får i lyst og mørkt.",
+      "token": "Token",
+      "light": "Lyst",
+      "dark": "Mørkt"
+    },
+    "dark": {
+      "title": "Mørk modus",
+      "text": "Temaet er data-theme på rotelementet. Et lite skript i head setter det før første opptegning, fra det lagrede valget eller systeminnstillingen, så siden aldri blinker i feil tema. Den besøkendes eget valg beholdes."
+    },
+    "palette": {
+      "title": "Hele Nimtech-temaet",
+      "text": "Dette er Nimtech-paletten slik komponentbiblioteket leverer den, den nimployer kjører på. Den vises i sin helhet som eksempel på hvordan et tema skrives: én blokk for lyst, én for mørkt, og hver verdi et token eller en color-mix av merkevareverdier.",
+      "download": "Last ned CSS"
+    },
+    "rulesTitle": "Regler",
+    "rules": [
+      "Ingen farge, avstand eller radius skrives rett inn i en komponent; bruk tokenet",
+      "Lag lysere og mørkere toner med color-mix fra merkevareverdier, aldri en ny hex",
+      "Skill flater med et flatetrinn og en hårlinje før du griper til skygge; en skygge betyr at tingen svever",
+      "Glass velges for en flate over bilder, er aldri standard, og faller tilbake til en hel flate under prefers-reduced-transparency",
+      "Ingen farget stripe langs den ene siden av et kort, et varsel eller en rad",
+      "Mar-tokens endres i komponentbiblioteket, og overstyres aldri i en app"
+    ]
+  },
+  "components": {
+    "title": "Komponenter",
+    "subtitle": "Ett sett med høyder, luft, mellomrom og radier, så en knapp, en fane og et felt ser ut til å høre sammen.",
+    "source": {
+      "title": "Hvor dette kommer fra",
+      "text": "Komponentbiblioteket har ingen felles størrelsesregel ennå: hver komponent bærer sine egne tall. Verdiene her er hentet fra komponentene Bookable kjører på, der resultatet ser riktig ut, og samlet til én skala. Tokennavnene på denne siden er nye og foreslås her; de finnes ikke i biblioteket ennå."
+    },
+    "specimens": {
+      "title": "Prøver",
+      "text": "Vanlige kontroller tegnet med tokenene under.",
+      "create": "Opprett",
+      "cancel": "Avbryt",
+      "more": "Mer",
+      "tag": "Aktiv",
+      "tabs": [
+        "Oversikt",
+        "Bestillinger",
+        "Innstillinger"
+      ],
+      "views": [
+        "Liste",
+        "Rutenett"
+      ],
+      "label": "Navn",
+      "placeholder": "Møterom 4",
+      "rows": [
+        "Oslo-kontoret",
+        "Bergen-kontoret",
+        "Trondheim-kontoret"
+      ]
+    },
+    "table": {
+      "token": "Token",
+      "value": "Verdi",
+      "usedBy": "Brukes av"
+    },
+    "heights": {
+      "title": "Høydestige",
+      "text": "Hver kontroll står på en av fem høyder.",
+      "items": {
+        "xs": "Fanesegmenter og merkelapper i et spor",
+        "sm": "Knapper, ikonknapper, veksleknapper, knapper i sidehodet",
+        "md": "Felt, nedtrekk, meny- og listerader, elementer i sidefeltet",
+        "lg": "Romslige listerader, og felt ved grov peker",
+        "touch": "Berøringsmål: elementer i mobilfeltet, og i sidefeltet på berøringsskjerm"
+      }
+    },
+    "padding": {
+      "title": "Luft og mellomrom",
+      "text": "Luften er i em, så den skalerer med teksten. Luften på sidene er omtrent 2,67 ganger luften over og under på alle kompakte kontroller.",
+      "items": {
+        "control": "Knapper, fanesegmenter, veksleknapper",
+        "row": "Felt, menyrader, listerader, elementer i sidefeltet",
+        "container": "Kort, dialoger og paneler, på alle sider",
+        "gapIcon": "Mellom et ikon og teksten",
+        "gapItems": "Mellom kontroller på én rad: handlinger i sidehodet, bunnen av en dialog, bunnen av et kort",
+        "gapGroups": "Mellom grupper av kontroller"
+      }
+    },
+    "radius": {
+      "title": "Radiusstige",
+      "text": "Fem trinn, valgt etter hva tingen er, ikke etter smak.",
+      "items": {
+        "control": "Knapper, merkelapper, små blokker",
+        "field": "Felt, fanespor, vekslespor, menyer",
+        "content": "Kort, paneler, tabeller",
+        "dialog": "Dialoger og glasskort",
+        "full": "Ikonknapper, piller, mobilfeltet"
+      },
+      "concentric": "Konsentrisk radius: der én avrundet form ligger innfelt i en annen, er den indre radien lik den ytre minus innfellingen."
+    },
+    "rulesTitle": "Regler",
+    "rules": [
+      "En kontroll tar høyden fra stigen og luften fra tokenene; ingen komponent bærer egne tall",
+      "Ingen størrelsesprop: ingen sm og md, ingen pikseltall, ingen kompakt modus. En komponent skalerer med skriftstørrelsen",
+      "En knapp med bare ikon er en sirkel med samme høyde som tekstknappen ved siden av",
+      "Faner er ett spor med segmenter; det valgte segmentet er en fylling, uten ring og uten glorie",
+      "En ledetekst står over feltet, aldri inni, og en plassholder er aldri en ledetekst",
+      "Enhetene er em og rem; px bare til hårlinjer"
+    ],
+    "drift": {
+      "title": "Der biblioteket er uenig med seg selv i dag",
+      "text": "Forskjellene vi fant da vi leste komponentene, listet så de kan lukkes i biblioteket.",
+      "items": [
+        "Knapper: MarButton er omtrent 25px høy med 6px hjørner, SamButton er 31,5px med 8px hjørner, og en MarButton med bare ikon er 24px ved siden av en MarIconBtn på 28px",
+        "Faner: MarPillTabs har 10px hjørner og ingen innfelling, MarTabs pill er helt rund, MarTabs slick har 6px med 3px innfelling",
+        "Merkelapper: MarTag har 3px hjørner, SamTag 6px, og skriftstørrelsene er ulike",
+        "Felt: feltet er 30px, SamInput er 31,5px, og søkefeltet løser samme radiustoken til en annen verdi",
+        "Rader: en menyrad er omtrent 28px uten satt høyde, en nedtrekksrad er 32px, en veksleliste har 36px",
+        "Beholdere: MarCard har 20px luft, mens SamCard, glasskortet og dialogen har 24px",
+        "Ingen komponent bruker konsentrisk radius",
+        "Enhetene blander px, rem og em"
+      ]
+    }
+  },
+  "layout": {
+    "title": "Oppsett",
+    "subtitle": "Hvor ting står på en side: sidefeltene, sidehodet, faner, kort og seksjoner. Tegnet som skisser, i grove trekk.",
+    "resize": "Dra i hjørnet av rammen for å endre størrelsen",
+    "labels": {
+      "navigation": "Navigasjon",
+      "page": "Side",
+      "sidePanel": "Sidepanel",
+      "title": "Tittel",
+      "secondary": "Sekundær",
+      "primary": "Primær",
+      "tab": "Fane",
+      "search": "Søk",
+      "view": "Visning",
+      "section": "Seksjon",
+      "card": "Kort",
+      "row": "Rad"
+    },
+    "sidebars": {
+      "title": "To sidefelt, to oppgaver",
+      "text": "Sidefeltet til venstre flytter deg mellom sider. Det til høyre viser mer om det som står på siden. De blandes aldri.",
+      "example": "Sidefelt, side og sidepanel",
+      "rules": [
+        "Sidefeltet til venstre er bare navigasjon: sidene i appen, gruppert",
+        "Et sidepanel er en følgesvenn til siden: detaljer om det som er valgt, en forhåndsvisning, et filter. Det åpnes i enden av siden, eller i starten når det leder inn i innholdet",
+        "Knappen som åpner sidefeltet vises bare mens det er lukket, fast oppe til venstre, og er aldri en del av et sidehode",
+        "Et sammenslått sidepanel tegner ingenting; siden eier knappen som åpner det igjen, ytterst på sin plass i sidehodet",
+        "En åpen eller sammenslått tilstand brukeren har satt huskes, og er på plass allerede ved første opptegning",
+        "Under 48rem finnes det ikke noe sidefelt: se Apper"
+      ]
+    },
+    "header": {
+      "title": "Sidehodet",
+      "text": "Sidehodet er et oppsett med faste plasser. En side fyller plassene; den legger aldri til en ny.",
+      "example": "Plassene i sidehodet",
+      "rules": [
+        "Oppe til venstre: ikonet og tittelen, med brødsmulestien under, så merkelapper, så en kort beskrivelse",
+        "Oppe til høyre: sidens handlinger, i samme rekkefølge overalt. Fra høyre: mer-knappen, primærhandlingen, Avbryt eller Rediger, høyst to sekundære handlinger, så søk",
+        "Nede til venstre: faner, alltid her, som én vannrett rad",
+        "Nede til høyre: søk, filtre og visningsvelger",
+        "Ingen tilbakeknapp; brødsmulestien er veien tilbake",
+        "Den primære opprett-handlingen heter Opprett, med et enkelt pluss, på alle sider",
+        "Ingenting flyter ut av sidehodet i noen bredde: tekst kortes med ellipse, og grupper krymper før de flyter over",
+        "En tittel, et søk, en fane eller en sidehandling står aldri i innholdet, og innhold står aldri i sidehodet"
+      ]
+    },
+    "tabs": {
+      "title": "Faner",
+      "text": "Faner bytter mellom visninger av én side. De er ikke en ekstra navigasjon.",
+      "do": "Én rad med faner i sidehodet, under tittelen",
+      "dont": "Faner i innholdet, eller faner inni faner",
+      "rules": [
+        "Faner er til to til fem visninger av samme ting",
+        "Én rad, på plassen nede til venstre i sidehodet, på alle sidetyper",
+        "Den valgte fanen ligger, som alle filtre, søk og visningsvalg, i adressens spørreparametre, så en oppfrisking eller en delt adresse viser samme side",
+        "En visningsvelger som liste eller rutenett er ikke en fane; den står nede til høyre"
+      ]
+    },
+    "cards": {
+      "title": "Kort og seksjoner",
+      "text": "En seksjon er en del av én post. Et kort er en ting som står på egne bein.",
+      "section": "Seksjoner: en tittel, en skillelinje, så rader, flatt på siden",
+      "card": "Kort: selvstendige objekter, gjentatt i et rutenett",
+      "dontNest": "Et kort inni et kort",
+      "dontRows": "Et kort per rad i en liste",
+      "rules": [
+        "En detaljside og et skjema er seksjoner i rekkefølge, hver med tittel, beskrivelse, skillelinje og handlinger",
+        "Et kort er et selvstendig objekt: en post i et rutenett, en flis på et dashbord, et varsel",
+        "En liste er én liste med tynne skillelinjer, aldri et kort per rad",
+        "En tabell som er hele siden går kant til kant, uten seksjon, kort eller tittel rundt",
+        "Et kort har ingen skygge og ingen skillelinjer inni; innholdet har luft, eller går kant til kant for en tabell, et diagram eller et kart",
+        "En feil eller et varsel er et eget kort rett under kortet det hører til, så hovedkortet aldri flytter seg når det dukker opp"
+      ]
+    },
+    "nesting": {
+      "title": "Nøsting",
+      "text": "Flater går inni hverandre i én rekkefølge: side, seksjon, kort, rad.",
+      "example": "Rekkefølgen på flater",
+      "rules": [
+        "Aldri et kort inni et kort",
+        "Aldri en side inni en dialog, en seksjon eller et kort",
+        "Glass inni glass mister sin egen uskarphet og skygge",
+        "Hvert trinn innover skilles med en flatetone og en hårlinje, ikke med enda en kant og skygge",
+        "Der avrundede former ligger inni hverandre, er radiene konsentriske"
+      ]
+    },
+    "css": {
+      "title": "CSS først",
+      "text": "Eksemplene på denne siden reagerer på rammen sin, ikke på vinduet. Det er en container query, og slik skal en komponent tilpasse seg.",
+      "toggle": "Åpne og lukk",
+      "folded": "Dette området åpnes ved å animere grid-template-rows fra 0fr til 1fr. Ingen høyde måles, og ingen skript kjører.",
+      "rules": [
+        "Ordne med grid og flexbox; la innholdet bestemme antall kolonner med auto-fill og minmax",
+        "Tilpass med container queries",
+        "Slå sammen med en gridrad fra 1fr til 0fr",
+        "Ett brytpunkt for hele appskallet: 48rem"
+      ]
+    }
+  },
+  "pages": {
+    "title": "Sider",
+    "subtitle": "Hver side er en av fem typer. Si hvilken type det er før du tegner noe.",
+    "intro": "En side som ikke passer i noen av de fem er et spørsmål til komponentbiblioteket, aldri et oppsett en app finner på selv.",
+    "shared": [
+      "Alle sider har det samme sidehodet, med de samme plassene",
+      "Sidehodet eier handlingene; ingen seksjon lagrer for seg selv",
+      "Mens en side laster, står én lasteindikator midt på siden",
+      "Filtre, søk, valgt fane og en åpen dialog ligger i adressens spørreparametre"
+    ],
+    "labels": {
+      "create": "Opprett",
+      "edit": "Rediger",
+      "cancel": "Avbryt",
+      "save": "Lagre",
+      "confirm": "Bekreft"
+    },
+    "list": {
+      "title": "Listeside",
+      "text": "En samling av ting. Opprett og de andre handlingene oppe til høyre, faner nede til venstre, søk, filtre og visningsvelger nede til høyre. Innholdet er én samling: et rutenett der alle celler har samme bredde og antall kolonner følger plassen."
+    },
+    "table": {
+      "title": "Tabellside",
+      "text": "En listeside der hele innholdet er én tabell. Tabellen ligger rett under sidehodet, kant til kant, med fast overskriftsrad og uten seksjon, kort eller tittel rundt. Nye rader legges til med Opprett i sidehodet."
+    },
+    "detail": {
+      "title": "Detaljside",
+      "text": "Én post. Rediger, Lagre og Avbryt og mer-menyen står i sidehodet. Innholdet er seksjoner i rekkefølge, med felt som rader av ledetekst og verdi som blir til inndatafelt på stedet."
+    },
+    "create": {
+      "title": "Opprett- og redigerside",
+      "text": "Et skjema som redigeres under ett. Avbryt og Lagre står i sidehodet, med Lagre deaktivert til skjemaet er komplett og et hjelpetips som sier hva som mangler. Feltene har ledeteksten over boksen."
+    },
+    "dialog": {
+      "title": "Dialog",
+      "text": "En kort oppgave over siden, aldri en egen side. Den bekreftende handlingen står sist i bunnen, med Avbryt foran. En dialog som kan lenkes til, holder åpen-tilstanden i adressens spørreparametre."
+    }
+  },
+  "apps": {
+    "title": "Apper",
+    "subtitle": "Hvordan en hel Nimtech-app settes sammen, og hvordan et nettsted skiller seg fra en app.",
+    "kinds": {
+      "title": "En app eller et nettsted",
+      "text": "Bestem først hvilken av dem du bygger. De deler merkevaren og tokenene, ikke rammen.",
+      "app": {
+        "title": "En app",
+        "rules": [
+          "Et verktøy folk logger inn i og jobber i: nimployer, Bookable",
+          "Ett skall fra komponentbiblioteket, med sidefelt",
+          "Hver side er en av de fem sidetypene",
+          "Tett og kompakt; innholdet er brukerens egne data"
+        ]
+      },
+      "site": {
+        "title": "Et nettsted",
+        "rules": [
+          "Sider folk leser: nim.io, denne siden",
+          "En navigasjonslinje øverst og en hero, ikke noe sidefelt",
+          "Fri sammensetning av seksjoner, med rom for bevegelse og bilder",
+          "De samme tokenene, skriftene og fargene som appene"
+        ]
+      }
+    },
+    "desktop": {
+      "title": "Appskallet",
+      "text": "Over 48rem er skallet sidefeltet og siden ved siden av.",
+      "example": "Sidefelt og side",
+      "rules": [
+        "Ett skall, plassert én gang i roten av appen",
+        "Siden ligger flatt mot skallet mens sidefeltet er lukket, og runder hjørnene mot et felt som er åpent",
+        "Sidehodet slår seg sammen når innholdet rulles, og beholder tittelen og handlingene",
+        "Et oppsett en app bygger for seg selv er avdrift, og skal flyttes inn i komponentbiblioteket"
+      ]
+    },
+    "mobile": {
+      "title": "Skallet på en telefon",
+      "text": "Under 48rem finnes det verken sidefelt eller topplinje.",
+      "example": "To svevende knapper og et felt i bunnen",
+      "rules": [
+        "Oppe til venstre: en svevende menyknapp som åpner navigasjonen som et nedtrekk fra toppen",
+        "Oppe til høyre: en svevende knapp som holder sidehodet: tittel, filtre og sidens handlinger",
+        "Begge svever over innholdet uten noen linje bak; innholdet har luft øverst, så ingenting ligger under dem",
+        "I bunnen: et glassfelt med de viktigste sidene og primærhandlingen",
+        "Innholdet har luft lik høyden på feltet, og respekterer det trygge området"
+      ]
+    },
+    "signin": {
+      "title": "Sider for innlogging og samtykke",
+      "text": "Sidene en tjeneste serverer selv følger de samme reglene som appen.",
+      "example": "Ett kort under ordmerket, varselet som et eget kort under",
+      "rules": [
+        "Ett kort under ordmerket: en tittel, én kort ingress, så innholdet",
+        "Innloggingsmåter er rader i full bredde med ikon, tekst og pil",
+        "Fakta brukeren sjekker før et valg er en liten blokk med nøkkel og verdi",
+        "En feil eller et varsel er et eget kort under, så hovedkortet aldri flytter seg",
+        "Beslutningsknapper har vanlig høyde og står side om side"
+      ]
+    },
+    "describe": {
+      "title": "Å beskrive en app før den bygges",
+      "text": "En designbeskrivelse av en app svarer på dette, i denne rekkefølgen.",
+      "rules": [
+        "Er det en app eller et nettsted",
+        "Sidene i sidefeltet, gruppert, og hvilke få som står i mobilfeltet",
+        "For hver side: typen, tittelen, handlingene oppe til høyre, fanene, og hvilke søk og filtre den har",
+        "For hver detaljside: seksjonene i rekkefølge",
+        "Hva som åpnes som dialog, og hva som åpnes i et sidepanel",
+        "Hvilke språk den snakker, og om den har mørkt tema"
+      ]
+    }
+  },
+  "language": {
+    "title": "Språk",
+    "subtitle": "Denne siden snakker norsk og engelsk. Her er velgeren, og hvordan oversettelsene er koblet opp, på samme måte som på nim.io.",
+    "selector": {
+      "title": "Velgeren",
+      "text": "Velgeren står i navigasjonslinjen, oppe til høyre: kortkoden for gjeldende språk og en pil, som åpner et nedtrekk med hvert språk under sitt eget navn. Dette er den samme kontrollen, rett i siden.",
+      "current": "Gjeldende språk",
+      "rules": [
+        "Hvert språk står under sitt eget navn: Norsk, English",
+        "Knappen viser en kortkode: NO, ENG",
+        "Første besøk følger språket i nettleseren; etter det beholdes den besøkendes valg",
+        "Språkbytte endrer teksten på stedet, uten ny lasting",
+        "Sidens lang-attributt følger valget"
+      ]
+    },
+    "setup": {
+      "title": "Oppsett",
+      "text": "Én JSON-fil per språk under src/assets/locale. Reservespråket følger med i pakken; de andre lastes ved behov."
+    },
+    "usage": {
+      "title": "I en komponent og i ruter",
+      "text": "En komponent leser tekst gjennom $_. Ruter har en oversatt sti per språk, så en adresse leses på den besøkendes språk og åpner siden på det."
+    },
+    "rulesTitle": "Regler",
+    "rules": [
+      "Ingen synlig tekst skrives i en komponent; hver streng er en nøkkel i språkfilene",
+      "Nøkler grupperes per side og navngis etter hva teksten er, ikke hva den sier",
+      "Begge filene har de samme nøklene",
+      "Svelte-apper bruker svelte-i18n, Vue-apper bruker vue-i18n",
+      "Navn på produkter, skrifter og tokens oversettes ikke"
+    ]
+  }
+}

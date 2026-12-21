@@ -3,6 +3,11 @@ set export
 
 APP_NAME := "nimtech-design"
 
+install:
+    pnpm install
+    go install github.com/nimling/sbump/cmd@latest
+    mv "$(go env GOPATH)/bin/cmd" "$(go env GOPATH)/bin/sbump"
+
 dev:
     pnpm dev
 
@@ -10,7 +15,7 @@ build:
     pnpm build
 
 deploy:
-    SBUMP_ENV_FILE=.env SBUMP_VERSION_VAR=APP_VERSION SBUMP_PACKAGE_FILES=package.json ../samna/sbump/sbump.sh patch --push-version
+    sbump patch --env APP_VERSION --json package.json@.version --push-version
 
 dev-docker: build
     docker build -t {{APP_NAME}}:latest .

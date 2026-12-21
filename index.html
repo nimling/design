@@ -2,12 +2,63 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nimtech Design System</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <meta name="description" content="The design guidelines of Nimtech: the brand, and how a Nimtech page or app is built. Logo, colors, typography, motion, stack, theme, components, layout and page types." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#131322" />
+    <link rel="canonical" href="https://design.nim.io/design-system" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="text/markdown" title="Nimtech code, for agents" href="/ai/code.md" />
+    <link rel="alternate" type="text/markdown" title="Nimtech design, for agents" href="/ai/design.md" />
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nimtech Design" />
+    <meta property="og:title" content="Nimtech Design System" />
+    <meta property="og:description" content="The design guidelines of Nimtech: the brand, and how a Nimtech page or app is built." />
+    <meta property="og:url" content="https://design.nim.io/design-system" />
+    <meta property="og:image" content="https://design.nim.io/graphics/teams_bck.png" />
+    <meta property="og:image:width" content="4000" />
+    <meta property="og:image:height" content="2668" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="nb_NO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nimtech Design System" />
+    <meta name="twitter:description" content="The design guidelines of Nimtech: the brand, and how a Nimtech page or app is built." />
+    <meta name="twitter:image" content="https://design.nim.io/graphics/teams_bck.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Nimtech Design",
+        "url": "https://design.nim.io",
+        "inLanguage": ["en", "nb"],
+        "description": "The design guidelines of Nimtech: the brand, and how a Nimtech page or app is built.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nimtech Consult AS",
+          "url": "https://nim.io",
+          "logo": "https://design.nim.io/logos/digital/icon-text-dark.png"
+        }
+      }
+    </script>
+    <script>
+      (() => {
+        const stored = localStorage.getItem('theme')
+        const theme = stored === 'dark' || stored === 'light'
+          ? stored
+          : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = theme
+        document.documentElement.classList.toggle('dark', theme === 'dark')
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="app"></div>

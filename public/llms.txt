@@ -1,0 +1,39 @@
+# Nimtech Design
+
+> The design guidelines of Nimtech, a Norwegian IT consultancy in Oslo: the brand (logo, colors, typography, graphics, motion) and how a Nimtech page or app is built (stack, theme, component sizes, layout, page types, app shell, language).
+
+Agents: the rules are two Markdown files, written as instructions. Load the one the task needs, or both.
+
+- [Nimtech code](https://design.nim.io/ai/code.md): the stack, how code is written, text and i18n, CSS, tokens. Load before writing or changing code.
+- [Nimtech design](https://design.nim.io/ai/design.md): colors, type, logo, surfaces, component sizes, layout, page types, apps, motion. Load before designing or laying out a page.
+
+Hard rules, if you read nothing else: build with Svelte, Vue or plain HTML, and React only when absolutely necessary. Never Tailwind. Plain CSS with tokens as custom properties, container queries before scripts. Components come from Mar, @nimling/components-nimtech. Every app page is one of five types: list, table, detail, create and edit, dialog. Code is written in English and follows the clean code conventions of its language, with no comments. Every visible string goes through i18n. No excessive text, and no Markdown files nobody asked for.
+
+## Brand
+
+- [Logo](https://design.nim.io/logo): usage guidelines and downloads for digital and print
+- [Colors](https://design.nim.io/colors): Coral #FE947C, Peach #EDA595, Indigo #6966DA, Navy #131322, the Blue Gray scale and contrast pairs
+- [Typography](https://design.nim.io/typography): Titillium Web for headings, Work Sans for body
+- [Graphics](https://design.nim.io/graphics): downloadable images, video and brand graphics
+- [Motion](https://design.nim.io/motion): the animated N, the wave, organic shapes and timing
+
+## Build
+
+- [Stack](https://design.nim.io/stack): the frameworks and packages we use, and the ones we never use
+- [Theme](https://design.nim.io/theme): tokens in three layers, dark mode and the full Nimtech theme as CSS
+- [Components](https://design.nim.io/components): one set of heights, padding, gaps and radii
+- [Layout](https://design.nim.io/layout): sidebars, the page header, tabs, cards and sections, nesting
+- [Pages](https://design.nim.io/pages): the five page types
+- [Apps](https://design.nim.io/apps): the app shell on desktop and mobile, sign in pages, describing an app
+- [Language](https://design.nim.io/language): the language selector and translations
+
+## Files
+
+- [Animated N loader, SVG](https://design.nim.io/graphics/loading-spinner.svg)
+- [Logo, icon and text, dark, SVG](https://design.nim.io/logos/digital/icon-text-dark.svg)
+- [Logo, icon and text, light, SVG](https://design.nim.io/logos/digital/icon-text-light.svg)
+
+## Optional
+
+- [Nimtech](https://nim.io): the company website
+- [Sitemap](https://design.nim.io/sitemap.xml)

@@ -1,0 +1,19 @@
+{
+  "name": "Nimtech Design",
+  "short_name": "Nimtech Design",
+  "description": "The design guidelines of Nimtech: the brand, and how a Nimtech page or app is built.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en",
+  "background_color": "#131322",
+  "theme_color": "#131322",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

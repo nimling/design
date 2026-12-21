@@ -1,0 +1,8 @@
+# design.nim.io, the Nimtech design guidelines.
+# Every crawler is welcome, search and AI alike.
+# AI agents: start at /llms.txt, then load /ai/code.md and /ai/design.md.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://design.nim.io/sitemap.xml

@@ -8,14 +8,27 @@
   let { title, subtitle = '', accent = '' }: Props = $props()
 </script>
 
-<section class="pt-24 pb-16 px-6">
-  <div class="max-w-7xl mx-auto">
-    {#if accent}
-      <div class="w-12 h-1 mb-6 rounded-full" style:background={accent}></div>
-    {/if}
-    <h1 class="font-title font-semibold text-title-xl text-navy dark:text-white mb-4">{title}</h1>
-    {#if subtitle}
-      <p class="font-body text-body-lg text-navy/60 dark:text-white/75 max-w-2xl">{subtitle}</p>
-    {/if}
-  </div>
-</section>
+<header class="hero">
+  {#if accent}
+    <span class="bar" style:background={accent}></span>
+  {/if}
+  <h1 class="title-xl">{title}</h1>
+  {#if subtitle}
+    <p class="lead">{subtitle}</p>
+  {/if}
+</header>
+
+<style>
+  .hero {
+    padding-block: calc(var(--mar-nav-size) + 2rem) 4rem;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .bar {
+    inline-size: 3rem;
+    block-size: 0.25rem;
+    margin-block-end: 0.5rem;
+    border-radius: var(--mar-radius-full);
+  }
+</style>

@@ -1,0 +1,19 @@
+/* TEAM */
+
+Company: Nimtech Consult AS
+Site: https://nim.io
+Location: Oslo, Norway
+Address: Lilletorget 1, 0184 Oslo
+
+/* CONTACT */
+
+Web: https://nim.io/contact
+LinkedIn: https://www.linkedin.com/company/nimtechas
+GitHub: https://github.com/nimling
+
+/* SITE */
+
+Languages: English, Norwegian
+Standards: HTML5, CSS custom properties, JSON LD, OpenGraph, Sitemap, llms.txt
+Components: Svelte, Vite, TypeScript, plain CSS, nginx
+Hosting: Azure Container Apps

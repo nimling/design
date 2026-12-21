@@ -1,0 +1,14 @@
+<script lang="ts">
+  interface Props {
+    class?: string
+  }
+
+  let { class: className = '' }: Props = $props()
+</script>
+
+<svg class={className} xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 4226 3336" aria-hidden="true">
+  <path stroke="currentColor" stroke-linecap="round" stroke-width="901" d="M466.086 455.621 2844.62 2868.91"/>
+  <path fill="currentColor" d="M2390.94 2845.69c.15 248.8 201.96 450.38 450.77 450.23 248.8-.14 450.38-201.96 450.23-450.76l-901 .53Zm899.59-2394.956L3290.26.233943l-901 .531368.27 450.499689 901-.531Zm1.41 2394.426-1.41-2394.426-901 .531 1.41 2394.425 901-.53Z"/>
+  <path stroke="currentColor" stroke-linecap="square" stroke-width="901" d="M3775 451h-935"/>
+  <circle cx="479.5" cy="2856.5" r="479.5" fill="currentColor"/>
+</svg>

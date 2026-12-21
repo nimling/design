@@ -1,106 +1,51 @@
 <script lang="ts">
-  import { navigate, currentRoute } from 'sly-svelte-location-router'
-
-  const navLinks = [
-    { path: '/design-system', label: 'Design System' },
-    { path: '/logo', label: 'Logo' },
-    { path: '/colors', label: 'Colors' },
-    { path: '/typography', label: 'Typography' },
-    { path: '/graphics', label: 'Graphics' },
-  ]
+  import { currentRoute, matchPath } from 'sly-svelte-location-router'
+  import { _ } from 'svelte-i18n'
+  import Menu from '@components/Menu.svelte'
+  import AnimatedMark from '@components/AnimatedMark.svelte'
+  import LanguageSelect from '@components/LanguageSelect.svelte'
+  import ThemeToggle from '@components/ThemeToggle.svelte'
+  import { navGroups } from '@lib/nav'
 
   let mobileOpen = $state(false)
-  let dark = $state(
-    typeof window !== 'undefined' && localStorage.getItem('theme') === 'dark'
+  let plays = $state(0)
+
+  const isActive = (path: string) => matchPath($currentRoute.path, path)
+  const groupActive = (paths: string[]) => paths.some(isActive)
+  const overviewActive = $derived(
+    $currentRoute.path === '/' || isActive('/design-system'),
   )
-
-  $effect(() => {
-    document.documentElement.classList.toggle('dark', dark)
-    localStorage.setItem('theme', dark ? 'dark' : 'light')
-  })
-
-  const isActive = (path: string) => {
-    const current = $currentRoute.path
-    if (path === '/design-system') {
-      return current === '/' || current === '/design-system'
-    }
-    return current === path
-  }
-
-  const handleNav = (path: string) => {
-    navigate(path)
-    mobileOpen = false
-  }
 </script>
 
-<nav class="fixed top-0 left-0 right-0 z-50 bg-navy">
-  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-    <button class="flex items-center gap-3 cursor-pointer" onclick={() => handleNav('/design-system')}>
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 4226 3336" class="h-6 w-auto">
-        <path stroke="#ffffff" stroke-linecap="round" stroke-width="901" d="M466.086 455.621 2844.62 2868.91"/>
-        <path fill="#ffffff" d="M2390.94 2845.69c.15 248.8 201.96 450.38 450.77 450.23 248.8-.14 450.38-201.96 450.23-450.76l-901 .53Zm899.59-2394.956L3290.26.233943l-901 .531368.27 450.499689 901-.531Zm1.41 2394.426-1.41-2394.426-901 .531 1.41 2394.425 901-.53Z"/>
-        <path stroke="#ffffff" stroke-linecap="square" stroke-width="901" d="M3775 451h-935"/>
-        <circle cx="479.5" cy="2856.5" r="479.5" fill="#ffffff"/>
-      </svg>
-      <span class="font-title font-semibold text-white text-lg tracking-wide">nimtech</span>
-    </button>
+<nav class="nav">
+  <div class="bar">
+    <a class="brand" href="/design-system" aria-label="Nimtech" onmouseenter={() => plays++}>
+      {#key plays}
+        <AnimatedMark once class="brand-mark" />
+      {/key}
+      <span>nimtech</span>
+    </a>
 
-    <div class="hidden md:flex items-center gap-8">
-      {#each navLinks as link}
-        <button
-          class="font-body font-semibold text-sm tracking-wide transition-colors cursor-pointer"
-          class:text-coral={isActive(link.path)}
-          class:text-white={!isActive(link.path)}
-          class:opacity-70={!isActive(link.path)}
-          class:hover:opacity-100={!isActive(link.path)}
-          onclick={() => handleNav(link.path)}
-        >
-          {link.label}
-        </button>
+    <div class="links">
+      <a href="/design-system" class={['link', { 'active': overviewActive }]}>{$_('nav.overview')}</a>
+      {#each navGroups as group}
+        <Menu label={$_(`nav.${group.key}`)} active={groupActive(group.links.map((l) => l.path))}>
+          {#snippet children(close)}
+            {#each group.links as link}
+              <a href={link.path} class={{ 'selected': isActive(link.path) }} onclick={close}>{$_(`nav.${link.key}`)}</a>
+            {/each}
+          {/snippet}
+        </Menu>
       {/each}
-
-      <button
-        class="text-white/70 hover:text-white transition-colors cursor-pointer p-1"
-        onclick={() => dark = !dark}
-        aria-label="Toggle theme"
-      >
-        {#if dark}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-          </svg>
-        {:else}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-          </svg>
-        {/if}
-      </button>
     </div>
 
-    <div class="md:hidden flex items-center gap-4">
-      <button
-        class="text-white/70 hover:text-white transition-colors cursor-pointer p-1"
-        onclick={() => dark = !dark}
-        aria-label="Toggle theme"
-      >
-        {#if dark}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-          </svg>
-        {:else}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-          </svg>
-        {/if}
-      </button>
-
-      <button
-        class="text-white cursor-pointer"
-        onclick={() => mobileOpen = !mobileOpen}
-        aria-label="Toggle menu"
-      >
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <div class="tools">
+      <LanguageSelect />
+      <ThemeToggle />
+      <button class="burger" onclick={() => (mobileOpen = !mobileOpen)} aria-label={$_('nav.menu')} aria-expanded={mobileOpen}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           {#if mobileOpen}
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
           {:else}
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           {/if}
@@ -110,18 +55,143 @@
   </div>
 
   {#if mobileOpen}
-    <div class="md:hidden bg-navy border-t border-white/10 px-6 pb-4">
-      {#each navLinks as link}
-        <button
-          class="block w-full text-left py-3 font-body font-semibold text-sm tracking-wide transition-colors cursor-pointer"
-          class:text-coral={isActive(link.path)}
-          class:text-white={!isActive(link.path)}
-          class:opacity-70={!isActive(link.path)}
-          onclick={() => handleNav(link.path)}
-        >
-          {link.label}
-        </button>
+    <div class="sheet">
+      <a href="/design-system" class={{ 'selected': overviewActive }} onclick={() => (mobileOpen = false)}>{$_('nav.overview')}</a>
+      {#each navGroups as group}
+        <p class="group">{$_(`nav.${group.key}`)}</p>
+        {#each group.links as link}
+          <a href={link.path} class={{ 'selected': isActive(link.path) }} onclick={() => (mobileOpen = false)}>{$_(`nav.${link.key}`)}</a>
+        {/each}
       {/each}
     </div>
   {/if}
 </nav>
+
+<style>
+  .nav {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline: 0;
+    z-index: 50;
+    background: var(--nim-navy);
+  }
+
+  .bar {
+    max-width: var(--mar-page-max);
+    margin-inline: auto;
+    padding-inline: var(--mar-page-gutter);
+    block-size: var(--mar-nav-size);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: var(--nim-font-title);
+    font-weight: 600;
+    font-size: var(--nim-title-md);
+    letter-spacing: 0.03em;
+  }
+
+  .brand {
+    --mark-color: #ffffff;
+  }
+
+  .brand :global(.brand-mark) {
+    block-size: 1.5rem;
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 2rem;
+  }
+
+  .link {
+    font-weight: 600;
+    font-size: var(--nim-body-sm);
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    opacity: 0.7;
+    text-decoration: none;
+    transition: opacity 150ms ease;
+  }
+
+  .link:hover {
+    opacity: 1;
+  }
+
+  .link.active {
+    color: var(--nim-coral);
+    opacity: 1;
+  }
+
+  .tools {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .burger {
+    display: none;
+    color: #ffffff;
+  }
+
+  .burger svg {
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+  }
+
+  .sheet {
+    display: grid;
+    padding: 0.5rem var(--mar-page-gutter) 1rem;
+    border-block-start: 1px solid color-mix(in srgb, #ffffff 10%, transparent);
+  }
+
+  .sheet a {
+    padding-block: 0.625rem;
+    font-weight: 600;
+    font-size: var(--nim-body-sm);
+    color: #ffffff;
+    opacity: 0.75;
+    text-decoration: none;
+  }
+
+  .sheet a.selected {
+    color: var(--nim-coral);
+    opacity: 1;
+  }
+
+  .group {
+    margin-block-start: 0.75rem;
+    font-size: var(--nim-body-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: color-mix(in srgb, #ffffff 50%, transparent);
+  }
+
+  @media (max-width: 48rem) {
+    .links {
+      display: none;
+    }
+
+    .bar {
+      grid-template-columns: auto 1fr;
+    }
+
+    .tools {
+      justify-content: end;
+    }
+
+    .burger {
+      display: block;
+    }
+  }
+</style>

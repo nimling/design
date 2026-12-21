@@ -1,0 +1,168 @@
+# Nimtech design
+
+How a Nimtech page or app looks and where things go on it. Load this before designing or laying out anything for Nimtech. How the code is written is `https://design.nim.io/ai/code.md`; nothing there is restated here. A point keeps its number, so `design 12` names one rule.
+
+## Colors
+
+| Name | Hex | Use |
+|---|---|---|
+| Coral | #FE947C | Primary accent, calls to action, highlights |
+| Peach | #EDA595 | Secondary accent, hover |
+| Indigo | #6966DA | Interactive elements, links, info |
+| Navy | #131322 | Primary text, dark backgrounds |
+| Dark Navy | #252446 | Card backgrounds, sections |
+| Mid Navy | #1D1D33 | Elevated surfaces, overlays |
+| Light BG | #F3F3FA | Section backgrounds |
+| Soft Purple | #EFEFFF | Subtle accents, borders |
+
+Blue Gray: 50 #F8F8FC, 100 #F0F0F8, 200 #E2E2EE, 300 #CDCDD9, 400 #A5A5B8, 500 #7E7E94, 600 #5E5E72, 700 #454558, 800 #303042, 900 #1F1F30, 950 #141422.
+
+1. Coral is for primary actions and key highlights, never a large background, because it loses its pull when it is everywhere.
+2. Navy backgrounds carry white or light text. Coral and Peach carry Navy text, never light text.
+3. Large background areas are neutrals. One accent color per element.
+4. Every pairing meets WCAG 2.1 AA: Navy on Coral is 5.1:1, white on Indigo 4.6:1, white on Navy 16.8:1.
+5. No color outside the palette.
+
+## Typography
+
+6. Headings are Titillium Web Semi-Bold 600 and nothing else is: Title XL 32/40px, Title L 24/24px, Title M 18/24px.
+7. Body and interface text is Work Sans: 400 by default, 500 for emphasis, 600 for buttons and navigation. Body L 20/24px, Body M 18/24px, Body Base 16/24px.
+8. 24px line height is the baseline for readable content.
+
+## Logo
+
+9. Clear space around the logo equals the height of the dot in the icon.
+10. The logo is never distorted, rotated or given effects.
+11. The dark version goes on light backgrounds and the light version on dark.
+12. Minimum size is 24px height on screen and 10mm in print.
+13. The wordmark "nimtech" is Titillium Web Semi-Bold, lowercase.
+
+Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.io/logos/print/`: `icon-text-dark`, `icon-text-light`, `icon-dark`, `icon-light`, `text-dark`, `text-light`, as SVG, PNG and PDF on screen and as `-bleed` and `-nobleed` SVG and PDF for print.
+
+## Surfaces
+
+14. Surfaces are told apart by a surface tone and a hairline before a shadow. A shadow means the thing floats.
+15. Glass is chosen for a surface over imagery, never a default, and falls back to a solid surface under `prefers-reduced-transparency`.
+16. No colored stripe down one side of a card, alert or row.
+17. Surfaces nest in one order: page, section, card, row.
+18. Never a card inside a card, and never a page inside a dialog, a section or a card.
+19. Glass inside glass drops its own blur and shadow.
+20. Where one rounded shape sits inset in another, the inner radius is the outer radius minus the inset.
+
+## Component sizes
+
+| Token | Value | Used by |
+|---|---|---|
+| `--mar-control-xs` | 1.5rem | Tab segments and tags in a track |
+| `--mar-control-sm` | 1.75rem | Buttons, icon buttons, toggle buttons, header buttons |
+| `--mar-control-md` | 2rem | Fields, dropdown triggers, menu and list rows, sidebar items |
+| `--mar-control-lg` | 2.25rem | Roomy list rows, fields on a coarse pointer |
+| `--mar-control-touch` | 3rem | Touch targets |
+| `--mar-control-pad-y` / `-x` | 0.25em / 0.6667em | Buttons, tab segments, toggle buttons |
+| `--mar-row-pad-x` | 0.75em | Fields, menu rows, list rows, sidebar items |
+| `--mar-container-pad` | 1.5em | Cards, dialogs, panels |
+| `--mar-gap-icon` | 0.5em | Between an icon and its label |
+| `--mar-gap-items` | 0.5em | Between controls in one row |
+| `--mar-gap-groups` | 1em | Between groups of controls |
+| `--mar-radius-control` | 0.375rem | Buttons, tags |
+| `--mar-radius-field` | 0.625rem | Fields, tab and toggle tracks, menus |
+| `--mar-radius-content` | 0.75rem | Cards, panels, tables |
+| `--mar-radius-dialog` | 1.25rem | Dialogs, glass cards |
+| `--mar-radius-full` | 999em | Icon buttons, pills, the mobile bar |
+
+21. A control takes its height from the ladder and its padding from the tokens, so a button, a tab and a field side by side line up.
+22. No size variants: no `sm` and `md`, no pixel number, no compact mode. A component scales with its font size.
+23. An icon only button is a circle on the height of the text button beside it.
+24. Tabs are one track with segments. The selected segment is a fill, with no ring and no halo.
+25. A label sits above its field. A placeholder is never a label.
+
+## Sidebars
+
+26. The sidebar on the left is navigation only: the pages of the app, grouped.
+27. A side panel is a companion to the page: details of the selected thing, a preview, a filter. It opens at the end of the page, or at the start when it leads the content.
+28. The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header.
+29. A collapsed side panel draws nothing. The page owns the toggle that reopens it, as the outermost item of its header place.
+30. An open or collapsed state a person sets is remembered and applied on the first paint.
+
+## The page header
+
+The header has four places and a page fills them; it never adds one.
+
+31. Top left: the icon and the title, the breadcrumb under it, then tags, then a short description.
+32. Top right: the page's actions in one order everywhere. From the right: the more button, the primary action, Cancel or Edit, at most two secondary actions, then search.
+33. Bottom left: tabs, always here, as one horizontal row.
+34. Bottom right: search, filters and the view toggle.
+35. No back button. The breadcrumb is the way back.
+36. The primary create action reads Create with a plain plus on every page.
+37. Nothing overflows the header at any width: text shrinks with an ellipsis and groups shrink before they overflow.
+38. A title, a search, a tab or a page action never sits in the content, and content never sits in the header.
+
+## Tabs
+
+39. Tabs switch between two to five views of the same thing. They are not a second navigation.
+40. Never tabs in the content and never tabs inside tabs.
+41. The selected tab, like every filter, search and view option, lives in the query parameters, so a reload or a shared address shows the same page.
+42. A view toggle such as list or grid is not a tab; it sits bottom right.
+
+## Cards and sections
+
+43. A section is a part of one record: a title, its description, a divider and its rows, flat on the page. A detail page and a form are sections in order.
+44. A card is a thing that stands on its own: a record in a grid, a dashboard tile, a notice.
+45. A list is one list with thin dividers, never a card per row.
+46. A card has no shadow and no dividers inside. Its body is padded, or edge to edge for a table, a chart or a map.
+47. An error or notice is its own card directly below the card it belongs to, so the main card never moves when it appears.
+
+## Page types
+
+Every app page is one of five types. Name the type before drawing anything; a page that fits none is a question for the component library, never a layout made up for one app.
+
+48. List page: a collection. Create and the other actions top right, tabs bottom left, search, filters and the view toggle bottom right. The content is one collection, a grid where every cell has one width and the column count follows the space.
+49. Table page: a list page whose whole content is one table, straight under the header, edge to edge, with a sticky header row and no section, card or title around it. Its add action is Create in the header.
+50. Detail page: one record. Edit, Save, Cancel and the more menu are in the header. The content is sections in order, with fields as label and value rows that turn into inputs in place.
+51. Create and edit page: a form edited at once. Cancel and Save are in the header, Save disabled until the form is complete with a tooltip naming what is missing. Labels sit above the inputs.
+52. Dialog: a short task over the page, never a page of its own. The confirming action is last in the footer with Cancel before it.
+53. The header owns the actions on every type; no section saves on its own.
+54. While a page loads, one loader sits centered on the page and none sits in the content.
+
+## Apps and sites
+
+55. An app is a tool people sign in to and work in: one shell with a sidebar, every page one of the five types, dense and compact.
+56. A site is pages people read: a top navigation bar and a hero, no sidebar, free composition of sections with room for motion and imagery.
+57. Both use the same tokens, type and colors.
+58. Above 48rem the app shell is the sidebar with the page beside it. The page is flat against the shell while the sidebar is closed and rounds its corners toward a pane that is open.
+59. The page header collapses as the content scrolls, keeping the title and the actions.
+60. Below 48rem there is no sidebar and no top bar. Top left is a floating menu button that opens the navigation as a dropdown from the top. Top right is a floating button that holds the page header. Bottom is a glass bar with the most important pages and the primary action.
+61. The floating buttons have no bar behind them, and the content is padded so nothing sits under them at the top or under the bar at the bottom.
+62. A layout an app builds for itself is drift, to be moved into the component library.
+
+## Sign in and consent pages
+
+63. One card under the wordmark: a title, one short lead, then the content.
+64. Sign in methods are full width rows with icon, label and chevron.
+65. Facts a person checks before deciding are a small key and value block.
+66. Decision buttons are normal height, side by side.
+
+## Describing an app
+
+A design description of an app answers these in order.
+
+67. Whether it is an app or a site.
+68. The pages in the sidebar, grouped, and which few are on the mobile bar.
+69. For each page: its type, its title, its actions top right, its tabs, and its search and filters.
+70. For each detail page: its sections in order.
+71. What opens as a dialog and what opens in a side panel.
+72. The languages it speaks and whether it has a dark theme.
+
+## Language selector
+
+73. The selector sits in the navigation, top right: the short code of the current language and a chevron, opening a dropdown.
+74. Each language is listed under its own name: Norsk, English.
+75. The first visit follows the browser's language; after that the visitor's choice is kept.
+76. Changing language changes the text in place with no reload.
+
+## Motion
+
+77. The mark is animated: a coral trace draws the N and a dot rides the stroke and lands as the dot of the mark. As the loader of every page it loops. In the navigation bar it plays once when the page opens and again on hover, then rests as the plain mark. `https://design.nim.io/graphics/loading-spinner.svg`
+78. Nothing slides or fades in while a surface loads or measures. Transitions run on a change the person makes.
+79. Timing: hover and color change 150ms; menus 200ms ease-out; expand and collapse 0.25s `cubic-bezier(0.4, 0, 0.2, 1)`; scroll reveal 600ms, staggered by 120ms; the loader 3s per loop.
+80. Motion stops under reduced motion and the final state shows.

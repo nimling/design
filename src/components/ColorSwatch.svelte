@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { _ } from 'svelte-i18n'
   import type { ColorToken } from '@lib/brandData'
 
   interface Props {
@@ -13,7 +14,7 @@
   const copyHex = async () => {
     await navigator.clipboard.writeText(color.hex)
     copied = true
-    setTimeout(() => copied = false, 1500)
+    setTimeout(() => (copied = false), 1500)
   }
 
   const isLight = (hex: string) => {
@@ -24,26 +25,53 @@
   }
 </script>
 
-<button
-  class="rounded-xl overflow-hidden transition-transform hover:scale-[1.02] cursor-pointer text-left w-full border border-soft-purple dark:border-bluegray-700"
-  onclick={copyHex}
->
-  <div
-    class="flex items-end p-4 rounded-t-xl"
-    class:h-32={size === 'lg'}
-    class:h-20={size === 'sm'}
-    style:background={color.hex}
-  >
-    <span
-      class="font-mono text-xs font-medium"
-      class:text-navy={isLight(color.hex)}
-      class:text-white={!isLight(color.hex)}
-    >
-      {copied ? 'Copied!' : color.hex}
+<button class="swatch card" onclick={copyHex}>
+  <span class={["chip-area", size, { "ink-dark": isLight(color.hex) }]} style:background={color.hex}>
+    <span class="mono hex">{copied ? $_('common.copied') : color.hex}</span>
+  </span>
+  <span class="card-foot">
+    <span>
+      <span class="card-label">{color.name}</span>
+      <span class="card-desc">{$_(`colors.usage.${color.id}`)}</span>
     </span>
-  </div>
-  <div class="bg-white dark:bg-bluegray-800 border-t border-soft-purple dark:border-bluegray-700 px-4 py-3">
-    <p class="font-body font-medium text-sm text-navy dark:text-white">{color.name}</p>
-    <p class="font-body text-xs text-navy/50 dark:text-white/60 mt-1">{color.usage}</p>
-  </div>
+  </span>
 </button>
+
+<style>
+  .swatch {
+    display: block;
+    inline-size: 100%;
+    text-align: start;
+    transition: transform 150ms ease;
+  }
+
+  .swatch:hover {
+    transform: scale(1.02);
+  }
+
+  .chip-area {
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+    block-size: 8rem;
+    color: #ffffff;
+  }
+
+  .chip-area.sm {
+    block-size: 5rem;
+  }
+
+  .chip-area.ink-dark {
+    color: var(--nim-navy);
+  }
+
+  .hex {
+    font-size: var(--nim-body-xs);
+    font-weight: 500;
+  }
+
+  .card-label,
+  .card-desc {
+    display: block;
+  }
+</style>

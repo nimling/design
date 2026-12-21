@@ -1,0 +1,781 @@
+{
+  "common": {
+    "loading": "Loading",
+    "copied": "Copied!",
+    "do": "Do",
+    "dont": "Don't"
+  },
+  "nav": {
+    "overview": "Overview",
+    "brand": "Brand",
+    "build": "Build",
+    "logo": "Logo",
+    "colors": "Colors",
+    "typography": "Typography",
+    "graphics": "Graphics",
+    "motion": "Motion",
+    "stack": "Stack",
+    "theme": "Theme",
+    "components": "Components",
+    "layout": "Layout",
+    "pages": "Pages",
+    "apps": "Apps",
+    "language": "Language",
+    "menu": "Toggle menu",
+    "toggleTheme": "Toggle theme"
+  },
+  "overview": {
+    "title": "Nimtech Design System",
+    "subtitle": "Our brand identity, and how we build pages and apps that carry it.",
+    "brand": {
+      "title": "Brand Overview",
+      "p1": "Nimtech's visual identity blends technical precision with warm, approachable aesthetics. Our palette pairs deep navy foundations with vibrant coral accents, creating a distinctive look that stands out in the technology space.",
+      "p2": "Every element, from typography to color usage, is designed to communicate trust, innovation, and clarity across all touchpoints."
+    },
+    "statement": {
+      "title": "One shell, one page structure, one grid",
+      "quote": "Consumers compose; the library designs. An app picks a page type and fills its slots, and never builds a layout of its own.",
+      "label": "way to build a page"
+    },
+    "groups": {
+      "brand": "What Nimtech looks like: the mark, the palette, the type and the way things move.",
+      "build": "How a Nimtech page or app is put together: the stack, the theme, the sizes and the structure."
+    },
+    "tiles": {
+      "logo": "Usage guidelines and downloads for digital and print.",
+      "colors": "Primary, secondary and neutral palettes with contrast pairs.",
+      "typography": "Type scale, font families and weights.",
+      "graphics": "Downloadable images, video and brand graphics.",
+      "motion": "The animated N, the wave, organic shapes and timing.",
+      "stack": "The frameworks and packages we use, and the ones we never use.",
+      "theme": "Tokens in three layers, dark mode and the full Nimtech theme as CSS.",
+      "components": "One set of heights, padding, gaps and radii for buttons, tabs, fields and rows.",
+      "layout": "Sidebars, the header, tabs, cards and sections, nesting and CSS first.",
+      "pages": "The five page types and what goes in each.",
+      "apps": "The app shell on desktop and mobile, sign in pages and how to describe an app.",
+      "language": "The language selector and how translations are wired."
+    },
+    "principles": {
+      "title": "Design Principles",
+      "text": "Our design decisions are guided by clarity, consistency, and purpose. Every element serves a function and contributes to a cohesive experience.",
+      "clarity": "Clarity",
+      "consistency": "Consistency",
+      "purpose": "Purpose"
+    }
+  },
+  "logo": {
+    "title": "Logo",
+    "subtitle": "Our logo is the cornerstone of the Nimtech brand. Use it consistently across all applications.",
+    "digitalUsage": "Digital Usage",
+    "iconOnly": "Icon Only",
+    "filledMark": "Filled Mark",
+    "textOnly": "Text Only",
+    "digitalDownloads": {
+      "title": "Digital Downloads",
+      "text": "Optimized for screens: SVG, PNG and PDF for web, app and presentation use."
+    },
+    "printDownloads": {
+      "title": "Print Downloads",
+      "text": "Print ready files with 3 mm bleed and no bleed variants in SVG and PDF."
+    },
+    "guidelinesTitle": "Usage Guidelines",
+    "guidelines": [
+      "Maintain minimum clear space equal to the height of the icon dot",
+      "Never distort, rotate, or apply effects to the logo",
+      "Use the dark version on light backgrounds, light version on dark backgrounds",
+      "Minimum size: 24px height for digital, 10mm for print",
+      "The wordmark \"nimtech\" is set in Titillium Web Semi-Bold, lowercase"
+    ],
+    "showcase": {
+      "dark": {
+        "label": "Primary, Dark Background",
+        "description": "White logo on dark backgrounds"
+      },
+      "light": {
+        "label": "Primary, Light Background",
+        "description": "Navy logo on light backgrounds"
+      }
+    },
+    "marks": {
+      "iconDark": {
+        "label": "Icon, Dark Background",
+        "description": "For favicons, app icons, and compact spaces"
+      },
+      "iconLight": {
+        "label": "Icon, Light Background",
+        "description": "For favicons, app icons, and compact spaces"
+      },
+      "markLight": {
+        "label": "Filled Mark, Light Background",
+        "description": "Alternate filled version for print and solid applications"
+      },
+      "markDark": {
+        "label": "Filled Mark, Dark Background",
+        "description": "Alternate filled version for print and solid applications"
+      }
+    },
+    "files": {
+      "iconTextDark": {
+        "label": "Icon + Text, Dark",
+        "description": "Full logo with wordmark for dark backgrounds"
+      },
+      "iconTextLight": {
+        "label": "Icon + Text, Light",
+        "description": "Full logo with wordmark for light backgrounds"
+      },
+      "iconDark": {
+        "label": "Icon, Dark",
+        "description": "Icon mark for dark backgrounds"
+      },
+      "iconLight": {
+        "label": "Icon, Light",
+        "description": "Icon mark for light backgrounds"
+      },
+      "textDark": {
+        "label": "Text, Dark",
+        "description": "Wordmark only for dark backgrounds"
+      },
+      "textLight": {
+        "label": "Text, Light",
+        "description": "Wordmark only for light backgrounds"
+      }
+    }
+  },
+  "colors": {
+    "title": "Colors",
+    "subtitle": "Our color palette balances warmth and depth, creating a distinctive and accessible visual identity.",
+    "groups": {
+      "primary": {
+        "title": "Primary",
+        "text": "Coral and peach are our signature accent colors. Use them sparingly for maximum impact: buttons, highlights, and key interactive elements."
+      },
+      "secondary": {
+        "title": "Secondary",
+        "text": "Deep navies and indigo form our structural palette. These colors provide depth, grounding, and a sense of professionalism across backgrounds and surfaces."
+      },
+      "neutrals": {
+        "title": "Neutrals",
+        "text": "Clean whites and soft purples create breathing room. Use these for page backgrounds, card surfaces, and subtle UI separators."
+      },
+      "blueGrays": {
+        "title": "Blue Grays",
+        "text": "A full gray scale infused with the Nimtech navy blue hue. Use these for dark mode surfaces, muted text, borders, and any context that calls for neutral gray with brand cohesion."
+      }
+    },
+    "usage": {
+      "coral": "Primary accent, CTAs, highlights",
+      "peach": "Secondary accent, hover states",
+      "indigo": "Interactive elements, links",
+      "navy": "Primary text, dark backgrounds",
+      "darkNavy": "Card backgrounds, sections",
+      "midNavy": "Elevated surfaces, overlays",
+      "white": "Page background, text on dark",
+      "lightBg": "Section backgrounds, cards",
+      "softPurple": "Subtle accents, borders",
+      "navyDark": "Dark mode background",
+      "bg50": "Lightest tinted background",
+      "bg100": "Light section backgrounds",
+      "bg200": "Borders, dividers",
+      "bg300": "Input borders, separators",
+      "bg400": "Placeholder text, disabled",
+      "bg500": "Muted text, captions",
+      "bg600": "Secondary text",
+      "bg700": "Dark mode body text",
+      "bg800": "Dark mode card backgrounds",
+      "bg900": "Dark mode elevated surfaces",
+      "bg950": "Dark mode deepest background"
+    },
+    "contrast": {
+      "title": "Contrast & Accessibility",
+      "text": "All color combinations must meet WCAG 2.1 AA standards at minimum. Key pairings and their contrast ratios are listed below.",
+      "foreground": "Foreground",
+      "background": "Background",
+      "preview": "Preview",
+      "ratio": "Ratio",
+      "level": "Level",
+      "sample": "Sample"
+    },
+    "guidelinesTitle": "Usage Guidelines",
+    "do": [
+      "Use coral for primary CTAs and key highlights",
+      "Pair navy backgrounds with white or light text",
+      "Use neutrals for large background areas",
+      "Verify contrast ratios meet AA minimum"
+    ],
+    "dont": [
+      "Use coral for large background areas",
+      "Place light text on peach or coral backgrounds",
+      "Mix multiple accent colors in the same element",
+      "Use colors outside the defined palette"
+    ]
+  },
+  "typography": {
+    "title": "Typography",
+    "subtitle": "Our type system pairs Titillium Web for headings with Work Sans for body text, balancing authority and readability.",
+    "families": {
+      "title": "Headings & Display, Semi-Bold 600",
+      "body": "Body & UI, Regular 400 / Medium 500 / Semi-Bold 600"
+    },
+    "table": {
+      "name": "Name",
+      "weight": "Weight",
+      "size": "Size / Line",
+      "preview": "Preview",
+      "usage": "Usage"
+    },
+    "usage": {
+      "titleXl": "Page titles, hero headings",
+      "titleL": "Section headings",
+      "titleM": "Card titles, sub-sections",
+      "bodyL": "Lead paragraphs, intros",
+      "bodyM": "Body text, descriptions",
+      "bodyBase": "Default body copy",
+      "bodyMedium": "Emphasized text, labels",
+      "bodySemi": "Buttons, navigation"
+    },
+    "titleScale": "Title Scale",
+    "bodyScale": "Body Scale",
+    "liveExamples": "Live Examples",
+    "samples": {
+      "titleXl": "Senior consultants for Nordic enterprises",
+      "titleL": "Cloud automation at scale",
+      "titleM": "Getting started with the platform",
+      "bodyL": "Nimtech delivers senior consultants and consulting teams across cloud, DevOps, fullstack, security and design.",
+      "bodyBase": "We work inside our customers' teams, on their infrastructure, with the tools they already trust."
+    },
+    "guidelinesTitle": "Usage Guidelines",
+    "guidelines": [
+      "Use Titillium Web exclusively for headings and display text, never for body copy",
+      "Work Sans at 400 weight is the default for all body text and UI elements",
+      "Use 500 weight for emphasis within body text and 600 for buttons and navigation",
+      "Maintain 24px line height as the baseline for readable content",
+      "Load fonts with display=swap so text shows before the font arrives"
+    ]
+  },
+  "graphics": {
+    "title": "Graphics",
+    "subtitle": "Downloadable images, illustrations, and brand graphics for presentations, marketing, and digital use.",
+    "items": {
+      "teams": {
+        "label": "Teams Background",
+        "description": "Neon logo on dark ribbed background for Microsoft Teams"
+      },
+      "vignette": {
+        "label": "Logo Vignette",
+        "description": "Animated logo vignette for video intros and presentations"
+      },
+      "spinner": {
+        "label": "Loading Spinner",
+        "description": "Animated N logo spinner with accent trace, standalone SMIL SVG"
+      }
+    }
+  },
+  "motion": {
+    "title": "Motion",
+    "subtitle": "The Nimtech mark moves. These are the settled pieces from nim.io, ready to use as they are.",
+    "spinner": {
+      "title": "The animated N",
+      "text": "A coral trace draws the N, and a dot rides the stroke and lands as the dot of the mark. As the loader it loops while a route loads. In the navigation bar it plays once when the page opens and again on hover, then rests as the plain mark.",
+      "svelte": "Svelte component, CSS offset-path",
+      "smil": "Standalone SVG, SMIL, follows the system color scheme"
+    },
+    "wave": {
+      "title": "The Nimtech wave",
+      "text": "A divider drawn as a random wave that carries the N. Move the pointer near the N and it slides away along the line. Each load draws a new wave."
+    },
+    "organic": {
+      "title": "Organic shapes",
+      "text": "Soft blobs behind a statement, each clipped to a random smooth outline so no two loads look alike. The content rises into place as it scrolls into view.",
+      "sampleTitle": "People first, then the platform",
+      "sampleQuote": "We hire for curiosity and give people the room to use it.",
+      "sampleLabel": "Consultants"
+    },
+    "timing": {
+      "title": "Timing",
+      "what": "What",
+      "duration": "Duration",
+      "easing": "Easing",
+      "hover": "Hover and color change",
+      "menu": "Menu and dropdown opening",
+      "collapse": "Expand and collapse",
+      "reveal": "Scroll reveal, staggered by 120ms",
+      "loader": "The animated N, one loop"
+    },
+    "rulesTitle": "Rules",
+    "rules": [
+      "Every animation respects prefers-reduced-motion: the loop stops and the final state shows",
+      "Motion is CSS first: keyframes, transitions and offset-path before any script",
+      "Nothing slides or fades in while a surface loads or measures; transitions run on a change the person makes",
+      "A collapsible region opens by transitioning grid-template-rows, never a width or a transform",
+      "Fix an SVG at its source: the viewBox and markup, never geometry patched in JavaScript",
+      "One loader per page, centered; no spinners inside the content"
+    ]
+  },
+  "stack": {
+    "title": "Stack",
+    "subtitle": "What a Nimtech frontend is built with, and what it is never built with.",
+    "frameworks": {
+      "title": "Frameworks",
+      "text": "We build with Svelte, Vue or plain HTML, with AI assistance. React is the exception, used only where nothing else is possible.",
+      "rank": {
+        "first": "First choice",
+        "last": "Only when absolutely necessary"
+      },
+      "items": {
+        "svelte": {
+          "name": "Svelte 5",
+          "text": "Sites and lighter apps: nim.io and this site. Runes only, scoped styles."
+        },
+        "vue": {
+          "name": "Vue 3",
+          "text": "The larger apps on the Mar component library: nimployer and Bookable."
+        },
+        "html": {
+          "name": "Plain HTML and CSS",
+          "text": "Pages a service serves itself, such as sign in and consent, and anything small enough to need no framework."
+        },
+        "react": {
+          "name": "React",
+          "text": "Only when a customer's codebase or a dependency with no alternative demands it. Never a default and never for a new Nimtech product."
+        }
+      }
+    },
+    "never": {
+      "title": "Never Tailwind",
+      "head": "Tailwind is never used.",
+      "text": "No Tailwind, no utility class framework. Styles are plain CSS: custom properties for tokens, scoped styles per component, grid and flexbox for layout. This site was rebuilt without it."
+    },
+    "use": {
+      "title": "Packages we use",
+      "text": "The same few packages in every app, so a person moving between repos finds the same tools.",
+      "package": "Package",
+      "for": "What it is for",
+      "items": {
+        "mar": "Mar, our component library for Vue 3 and Svelte 5. The shell, the page, the header, buttons, inputs and tables of every app",
+        "marblocks": "The block document editor and reader",
+        "nimquery": "Typed API client generated from an OpenAPI spec",
+        "router": "Routing in Svelte apps, with translated routes",
+        "svelteI18n": "Translations in Svelte apps",
+        "vueRouter": "Routing in Vue apps",
+        "vueI18n": "Translations in Vue apps",
+        "vite": "Build and dev server",
+        "typescript": "Every script, every component",
+        "pnpm": "The only package manager"
+      }
+    },
+    "avoid": {
+      "title": "What we do not use",
+      "what": "Not this",
+      "instead": "This instead",
+      "items": {
+        "tailwind": {
+          "what": "Tailwind or any utility class framework",
+          "instead": "Plain CSS with tokens as custom properties"
+        },
+        "react": {
+          "what": "React as a default",
+          "instead": "Svelte, Vue or plain HTML"
+        },
+        "uiKits": {
+          "what": "Third party UI kits and component libraries",
+          "instead": "Mar, @nimling/components-nimtech"
+        },
+        "cssInJs": {
+          "what": "CSS in JS and runtime style libraries",
+          "instead": "Scoped component styles"
+        },
+        "npm": {
+          "what": "npm or yarn",
+          "instead": "pnpm"
+        }
+      }
+    },
+    "css": {
+      "title": "CSS first",
+      "rules": [
+        "Layout, truncation, responsive change, hover and motion are CSS",
+        "Responsive change comes from container queries, so a component adapts to its box and not to the window",
+        "No ResizeObserver in an app and no absolute positioning to stage a layout",
+        "Layouts are relative: grid and flexbox, fr, percentages and clamp(), never a fixed pixel size",
+        "Sizes are in em or rem, so a component scales with its text",
+        "A component owns its box and the consumer owns the container: no wrapper div to size, fill or align a component"
+      ]
+    }
+  },
+  "theme": {
+    "title": "Theme",
+    "subtitle": "Colors reach a component through tokens in three layers. This site is its own example.",
+    "layers": {
+      "title": "Three layers",
+      "text": "A brand value is named once, a semantic token gives it a job per theme, and a component reads only the semantic token.",
+      "rules": [
+        "Brand tokens hold the raw palette: --nim-coral, --nim-navy, --nim-bluegray-700",
+        "Semantic tokens say what a color is for and are set once per theme: --mar-text-color, --mar-content-background",
+        "Components read semantic tokens only, so dark mode needs no component code",
+        "The semantic names are the Mar names, so a page styled this way and a Mar component share one theme"
+      ]
+    },
+    "semantic": {
+      "title": "Semantic tokens",
+      "text": "The tokens this site sets, with the brand value each takes in light and dark.",
+      "token": "Token",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "dark": {
+      "title": "Dark mode",
+      "text": "The theme is data-theme on the root element. A small script in the head sets it before the first paint, from the stored choice or the system setting, so the page never flashes the wrong theme. The visitor's own choice is kept."
+    },
+    "palette": {
+      "title": "The whole Nimtech theme",
+      "text": "This is the Nimtech palette as the component library ships it, the one nimployer runs on. It is shown whole as the example of how a theme is written: one block for light, one for dark, every value a token or a color-mix of brand values.",
+      "download": "Download CSS"
+    },
+    "rulesTitle": "Rules",
+    "rules": [
+      "No color, spacing or radius literal in a component; take the token",
+      "Derive tints and shades with color-mix from brand values, never a new hex",
+      "Separate surfaces with a surface step and a hairline before reaching for a shadow; a shadow means the thing floats",
+      "Glass is chosen for a surface over imagery, never a default, and it falls back to a solid surface under prefers-reduced-transparency",
+      "No colored stripe down one side of a card, alert or row",
+      "Mar tokens are changed in the component library, never overridden in an app"
+    ]
+  },
+  "components": {
+    "title": "Components",
+    "subtitle": "One set of heights, padding, gaps and radii, so a button, a tab and a field look like they belong together.",
+    "source": {
+      "title": "Where these come from",
+      "text": "The component library has no shared sizing rule yet: each component carries its own numbers. These values are taken from the components Bookable runs on, where the result looks right, and brought down to one scale. The token names on this page are new and proposed here; they are not in the library yet."
+    },
+    "specimens": {
+      "title": "Specimens",
+      "text": "Typical controls drawn with the tokens below.",
+      "create": "Create",
+      "cancel": "Cancel",
+      "more": "More",
+      "tag": "Active",
+      "tabs": [
+        "Overview",
+        "Bookings",
+        "Settings"
+      ],
+      "views": [
+        "List",
+        "Grid"
+      ],
+      "label": "Name",
+      "placeholder": "Meeting room 4",
+      "rows": [
+        "Oslo office",
+        "Bergen office",
+        "Trondheim office"
+      ]
+    },
+    "table": {
+      "token": "Token",
+      "value": "Value",
+      "usedBy": "Used by"
+    },
+    "heights": {
+      "title": "Height ladder",
+      "text": "Every control sits on one of five heights.",
+      "items": {
+        "xs": "Tab segments and tags in a track",
+        "sm": "Buttons, icon buttons, toggle buttons, header buttons",
+        "md": "Fields, dropdown triggers, menu and list rows, sidebar items",
+        "lg": "Roomy list rows and fields on a coarse pointer",
+        "touch": "Touch targets: mobile bar items and sidebar items on touch"
+      }
+    },
+    "padding": {
+      "title": "Padding and gaps",
+      "text": "Padding is in em so it scales with the text. Inline padding is about 2.67 times block padding on every compact control.",
+      "items": {
+        "control": "Buttons, tab segments, toggle buttons",
+        "row": "Fields, menu rows, list rows, sidebar items",
+        "container": "Cards, dialogs and panels, on every side",
+        "gapIcon": "Between an icon and its label",
+        "gapItems": "Between controls in one row: header actions, a dialog footer, a card footer",
+        "gapGroups": "Between groups of controls"
+      }
+    },
+    "radius": {
+      "title": "Radius ladder",
+      "text": "Five steps, picked by what the thing is, not by taste.",
+      "items": {
+        "control": "Buttons, tags, small blocks",
+        "field": "Fields, tab tracks, toggle tracks, menus",
+        "content": "Cards, panels, tables",
+        "dialog": "Dialogs and glass cards",
+        "full": "Icon buttons, pills, the mobile bar"
+      },
+      "concentric": "Concentric radius: where one rounded shape sits inset in another, the inner radius is the outer radius minus the inset."
+    },
+    "rulesTitle": "Rules",
+    "rules": [
+      "A control takes its height from the ladder and its padding from the tokens; no component carries its own numbers",
+      "No size prop: no sm and md variants, no pixel number, no compact mode. A component scales with its font size",
+      "An icon only button is a circle on the same height as a text button beside it",
+      "Tabs are one track with segments; the selected segment is a fill, with no ring and no halo",
+      "A label sits above its field, never inside it, and a placeholder is never a label",
+      "Units are em and rem; px only for hairlines"
+    ],
+    "drift": {
+      "title": "Where the library disagrees with itself today",
+      "text": "The differences found while reading the components, listed so they can be closed in the library.",
+      "items": [
+        "Buttons: MarButton is about 25px tall with 6px corners, SamButton is 31.5px with 8px corners, and an icon only MarButton is 24px beside a 28px MarIconBtn",
+        "Tabs: MarPillTabs has 10px corners and no inset, MarTabs pill is fully round, MarTabs slick is 6px with a 3px inset",
+        "Chips: MarTag has 3px corners, SamTag 6px, and the font sizes differ",
+        "Fields: the field is 30px, SamInput is 31.5px, and the search input resolves the same radius token to a different value",
+        "Rows: a menu row is about 28px with no set height, a dropdown row is 32px, a toggle list row is 36px",
+        "Containers: MarCard pads 20px, while SamCard, the glass card and the dialog pad 24px",
+        "No component uses a concentric radius",
+        "Units mix px, rem and em"
+      ]
+    }
+  },
+  "layout": {
+    "title": "Layout",
+    "subtitle": "Where things go on a page: the sidebars, the header, tabs, cards and sections. Drawn as wireframes, in general terms.",
+    "resize": "Drag the corner of the frame to resize it",
+    "labels": {
+      "navigation": "Navigation",
+      "page": "Page",
+      "sidePanel": "Side panel",
+      "title": "Title",
+      "secondary": "Secondary",
+      "primary": "Primary",
+      "tab": "Tab",
+      "search": "Search",
+      "view": "View",
+      "section": "Section",
+      "card": "Card",
+      "row": "Row"
+    },
+    "sidebars": {
+      "title": "Two sidebars, two jobs",
+      "text": "The left sidebar moves between pages. The right one shows more about what is on the page. They are never mixed.",
+      "example": "Sidebar, page and side panel",
+      "rules": [
+        "The sidebar on the left is navigation only: the pages of the app, grouped",
+        "A side panel is a companion to the page: details of the selected thing, a preview, a filter. It opens at the end of the page, or at the start when it leads the content",
+        "The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header",
+        "A collapsed side panel draws nothing; the page owns the toggle that reopens it, as the outermost item of its header slot",
+        "An open or collapsed state a person sets is remembered and already applied on the first paint",
+        "Below 48rem there is no sidebar: see Apps"
+      ]
+    },
+    "header": {
+      "title": "The page header",
+      "text": "The header is a layout with fixed places. A page fills the places; it never adds one.",
+      "example": "The header's places",
+      "rules": [
+        "Top left: the icon and the title, with the breadcrumb under it, then tags, then a short description",
+        "Top right: the page's actions, in one order everywhere. From the right: the more button, the primary action, Cancel or Edit, at most two secondary actions, then search",
+        "Bottom left: tabs, always here, as one horizontal row",
+        "Bottom right: search, filters and the view toggle",
+        "No back button; the breadcrumb is the way back",
+        "The primary create action reads Create with a plain plus, on every page",
+        "Nothing overflows the header at any width: text shrinks with an ellipsis and groups shrink before they overflow",
+        "A title, a search, a tab or a page action never sits in the content, and content never sits in the header"
+      ]
+    },
+    "tabs": {
+      "title": "Tabs",
+      "text": "Tabs switch between views of one page. They are not a second navigation.",
+      "do": "One row of tabs in the header, under the title",
+      "dont": "Tabs in the content, or tabs inside tabs",
+      "rules": [
+        "Tabs are for two to five views of the same thing",
+        "One row, in the header's bottom left place, on every page type",
+        "The selected tab, like every filter, search and view option, lives in the query parameters, so a reload or a shared address shows the same page",
+        "A view toggle such as list or grid is not a tab; it sits bottom right"
+      ]
+    },
+    "cards": {
+      "title": "Cards and sections",
+      "text": "A section is a part of one record. A card is a thing that stands on its own.",
+      "section": "Sections: a title, a divider, then rows, flat on the page",
+      "card": "Cards: self contained objects, repeated in a grid",
+      "dontNest": "A card inside a card",
+      "dontRows": "A card per row of a list",
+      "rules": [
+        "A detail page and a form are sections in order, each a title, its description, a divider and its actions",
+        "A card is a self contained object: a record in a grid, a dashboard tile, a notice",
+        "A list is one list with thin dividers, never a card per row",
+        "A table that is the whole page sits edge to edge, with no section, card or title around it",
+        "A card has no shadow and no dividers inside; its body is padded, or edge to edge for a table, chart or map",
+        "An error or notice is its own card directly below the card it belongs to, so the main card never moves when it appears"
+      ]
+    },
+    "nesting": {
+      "title": "Nesting",
+      "text": "Surfaces go inside each other in one order: page, section, card, row.",
+      "example": "The order of surfaces",
+      "rules": [
+        "Never a card inside a card",
+        "Never a page inside a dialog, a section or a card",
+        "Glass inside glass drops its own blur and shadow",
+        "Each step in is told apart by a surface tone and a hairline, not by another border and shadow",
+        "Where rounded shapes nest, the radii are concentric"
+      ]
+    },
+    "css": {
+      "title": "CSS first",
+      "text": "The examples on this page respond to their frame, not to the window. That is a container query, and it is how a component should adapt.",
+      "toggle": "Toggle",
+      "folded": "This region opens by transitioning grid-template-rows from 0fr to 1fr. No height is measured and no script runs.",
+      "rules": [
+        "Arrange with grid and flexbox; let the content decide the column count with auto-fill and minmax",
+        "Adapt with container queries",
+        "Collapse with a grid row from 1fr to 0fr",
+        "One breakpoint for the whole app shell: 48rem"
+      ]
+    }
+  },
+  "pages": {
+    "title": "Pages",
+    "subtitle": "Every page is one of five types. Name the type before drawing anything.",
+    "intro": "A page that fits none of the five is a question for the component library, never a layout an app makes up on its own.",
+    "shared": [
+      "Every page has the same header, with the same places",
+      "The header owns the actions; no section saves on its own",
+      "While a page loads, one loader sits centered on the page",
+      "Filters, search, the selected tab and an open dialog live in the query parameters"
+    ],
+    "labels": {
+      "create": "Create",
+      "edit": "Edit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "confirm": "Confirm"
+    },
+    "list": {
+      "title": "List page",
+      "text": "A collection of things. Create and the other actions top right, tabs bottom left, search, filters and the view toggle bottom right. The content is one collection: a grid where every cell has one width and the column count follows the space."
+    },
+    "table": {
+      "title": "Table page",
+      "text": "A list page whose whole content is one table. The table sits straight under the header, edge to edge, with a sticky header row and no section, card or title around it. Its add action is Create in the header."
+    },
+    "detail": {
+      "title": "Detail page",
+      "text": "One record. Edit, Save and Cancel and the more menu are in the header. The content is sections in order, with fields as label and value rows that turn into inputs in place."
+    },
+    "create": {
+      "title": "Create and edit page",
+      "text": "A form edited at once. Cancel and Save are in the header, with Save disabled until the form is complete and a tooltip naming what is missing. Inputs have their labels above the box."
+    },
+    "dialog": {
+      "title": "Dialog",
+      "text": "A short task over the page, never a page of its own. The confirming action is last in the footer with Cancel before it. A dialog that can be linked to keeps its open state in the query parameters."
+    }
+  },
+  "apps": {
+    "title": "Apps",
+    "subtitle": "How a whole Nimtech app is put together, and how a site differs from an app.",
+    "kinds": {
+      "title": "An app or a site",
+      "text": "Decide which one you are building first. They share the brand and the tokens, not the frame.",
+      "app": {
+        "title": "An app",
+        "rules": [
+          "A tool people sign in to and work in: nimployer, Bookable",
+          "One shell from the component library, with a sidebar",
+          "Every page is one of the five page types",
+          "Dense and compact; the content is the person's own data"
+        ]
+      },
+      "site": {
+        "title": "A site",
+        "rules": [
+          "Pages people read: nim.io, this site",
+          "A top navigation bar and a hero, no sidebar",
+          "Free composition of sections, with room for motion and imagery",
+          "The same tokens, type and colors as the apps"
+        ]
+      }
+    },
+    "desktop": {
+      "title": "The app shell",
+      "text": "Above 48rem the shell is the sidebar and the page beside it.",
+      "example": "Sidebar and page",
+      "rules": [
+        "One shell, placed once at the root of the app",
+        "The page is flat against the shell while the sidebar is closed, and rounds its corners toward a pane that is open",
+        "The page header collapses as the content scrolls, keeping the title and the actions",
+        "A layout an app builds for itself is drift, to be moved into the component library"
+      ]
+    },
+    "mobile": {
+      "title": "The shell on a phone",
+      "text": "Below 48rem there is no sidebar and no top bar.",
+      "example": "Two floating buttons and a bottom bar",
+      "rules": [
+        "Top left: a floating menu button that opens the navigation as a dropdown from the top",
+        "Top right: a floating button that holds the page header: title, filters and the page actions",
+        "Both float over the content with no bar behind them; the content is padded so nothing sits under them at the top",
+        "Bottom: a glass bar with the most important pages and the primary action",
+        "The content is padded by the bar's height and respects the safe area"
+      ]
+    },
+    "signin": {
+      "title": "Sign in and consent pages",
+      "text": "The pages a service serves itself follow the same rules as the app.",
+      "example": "One card under the wordmark, the notice as its own card below",
+      "rules": [
+        "One card under the wordmark: a title, one short lead, then the content",
+        "Sign in methods are full width rows with icon, label and chevron",
+        "Facts a person checks before deciding are a small key and value block",
+        "An error or notice is its own card below, so the main card never moves",
+        "Decision buttons are normal height, side by side"
+      ]
+    },
+    "describe": {
+      "title": "Describing an app before it is built",
+      "text": "A design description of an app answers these, in this order.",
+      "rules": [
+        "Is it an app or a site",
+        "The pages in the sidebar, grouped, and which few are on the mobile bar",
+        "For each page: its type, its title, its actions top right, its tabs, and what search and filters it has",
+        "For each detail page: its sections in order",
+        "What opens as a dialog and what opens in a side panel",
+        "The languages it speaks and whether it has a dark theme"
+      ]
+    }
+  },
+  "language": {
+    "title": "Language",
+    "subtitle": "This site speaks Norwegian and English. Here is the selector and how the translations are wired, the same way as on nim.io.",
+    "selector": {
+      "title": "The selector",
+      "text": "The selector sits in the navigation bar, top right: the short code of the current language and a chevron, opening a dropdown with each language under its own name. This is the same control, inline.",
+      "current": "Current locale",
+      "rules": [
+        "Each language is listed under its own name: Norsk, English",
+        "The trigger shows a short code: NO, ENG",
+        "The first visit follows the browser's language; after that the visitor's choice is kept",
+        "Changing language changes the text in place, with no reload",
+        "The lang attribute of the page follows the choice"
+      ]
+    },
+    "setup": {
+      "title": "Setup",
+      "text": "One JSON file per language under src/assets/locale. The fallback language is bundled; the others load on demand."
+    },
+    "usage": {
+      "title": "In a component and in routes",
+      "text": "A component reads text through the $_ store. Routes carry a translated path per language, so an address reads in the visitor's language and opens the page in it."
+    },
+    "rulesTitle": "Rules",
+    "rules": [
+      "No visible text is written in a component; every string is a key in the locale files",
+      "Keys are grouped by page and named for what the text is, not for what it says",
+      "Both files hold the same keys",
+      "Svelte apps use svelte-i18n, Vue apps use vue-i18n",
+      "Names of products, fonts and tokens are not translated"
+    ]
+  }
+}

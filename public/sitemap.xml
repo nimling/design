@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://design.nim.io/design-system</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/design-system"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/designsystem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/design-system"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/logo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/logo"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/logo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/logo"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/colors</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/colors"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/farger"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/colors"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/typography</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/typography"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/typografi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/typography"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/graphics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/graphics"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/grafikk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/graphics"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/motion</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/motion"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/bevegelse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/motion"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/stack</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/stack"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/teknologi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/stack"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/theme</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/theme"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/tema"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/theme"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/components</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/components"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/komponenter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/components"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/layout</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/layout"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/oppsett"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/layout"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/pages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/pages"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/sider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/pages"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/apps</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/apps"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/apper"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/apps"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://design.nim.io/language</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://design.nim.io/language"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://design.nim.io/sprak"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://design.nim.io/language"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

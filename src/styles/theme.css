@@ -1,0 +1,156 @@
+:root {
+  --nim-coral: #fe947c;
+  --nim-peach: #eda595;
+  --nim-indigo: #6966da;
+  --nim-navy: #131322;
+  --nim-dark-navy: #252446;
+  --nim-mid-navy: #1d1d33;
+  --nim-white: #ffffff;
+  --nim-light-bg: #f3f3fa;
+  --nim-soft-purple: #efefff;
+  --nim-dark-surface: #1e1d3a;
+  --nim-dark-border: #35346a;
+
+  --nim-bluegray-50: #f8f8fc;
+  --nim-bluegray-100: #f0f0f8;
+  --nim-bluegray-200: #e2e2ee;
+  --nim-bluegray-300: #cdcdd9;
+  --nim-bluegray-400: #a5a5b8;
+  --nim-bluegray-500: #7e7e94;
+  --nim-bluegray-600: #5e5e72;
+  --nim-bluegray-700: #454558;
+  --nim-bluegray-800: #303042;
+  --nim-bluegray-900: #1f1f30;
+  --nim-bluegray-950: #141422;
+
+  --nim-font-title: 'Titillium Web', sans-serif;
+  --nim-font-body: 'Work Sans', sans-serif;
+  --nim-font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --nim-title-xl: 2rem;
+  --nim-title-xl-line: 2.5rem;
+  --nim-title-lg: 1.5rem;
+  --nim-title-lg-line: 1.5rem;
+  --nim-title-md: 1.125rem;
+  --nim-title-md-line: 1.5rem;
+  --nim-body-lg: 1.25rem;
+  --nim-body-md: 1.125rem;
+  --nim-body-base: 1rem;
+  --nim-body-sm: 0.875rem;
+  --nim-body-xs: 0.75rem;
+  --nim-body-line: 1.5rem;
+
+  --mar-radius-content: 0.75rem;
+  --mar-radius-block: 0.375rem;
+  --mar-radius-stage: 1rem;
+  --mar-radius-full: 999em;
+
+  --mar-page-max: 80rem;
+  --mar-page-gutter: clamp(1rem, 3vw, 1.5rem);
+  --mar-nav-size: 4rem;
+  --mar-section-gap: clamp(3rem, 6vw, 5rem);
+
+  --mar-collapse-duration: 0.25s;
+  --mar-collapse-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --mar-reveal-duration: 600ms;
+
+  --mar-code-bg: #131322;
+  --mar-code-fg: #e2e2ee;
+  --mar-code-keyword: #fe947c;
+  --mar-code-literal: #eda595;
+  --mar-code-string: color-mix(in srgb, #6966da 45%, #ffffff);
+  --mar-code-comment: #7e7e94;
+}
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --mar-surface-0: #ffffff;
+  --mar-surface-50: var(--nim-bluegray-50);
+  --mar-surface-100: var(--nim-light-bg);
+  --mar-surface-200: var(--nim-bluegray-200);
+  --mar-surface-300: var(--nim-bluegray-300);
+  --mar-surface-400: var(--nim-bluegray-400);
+  --mar-surface-500: var(--nim-bluegray-500);
+  --mar-surface-600: var(--nim-bluegray-600);
+  --mar-surface-700: var(--nim-bluegray-700);
+  --mar-surface-800: var(--nim-bluegray-800);
+  --mar-surface-900: var(--nim-bluegray-900);
+  --mar-surface-950: var(--nim-bluegray-950);
+
+  --mar-page-background: #ffffff;
+  --mar-text-color: var(--nim-navy);
+  --mar-text-muted-color: color-mix(in srgb, var(--nim-navy) 62%, transparent);
+  --mar-text-faint-color: color-mix(in srgb, var(--nim-navy) 45%, transparent);
+  --mar-content-background: #ffffff;
+  --mar-content-border-color: var(--nim-soft-purple);
+  --mar-highlight-background: var(--nim-light-bg);
+  --mar-chip-background: var(--nim-soft-purple);
+  --mar-chip-color: color-mix(in srgb, var(--nim-navy) 70%, transparent);
+  --mar-stage-dark: var(--nim-navy);
+  --mar-stage-light: var(--nim-soft-purple);
+  --mar-accent-color: var(--nim-coral);
+  --mar-info-color: var(--nim-indigo);
+  --mar-info-contrast-color: #ffffff;
+  --mar-success-color: #15803d;
+  --mar-danger-color: #dc2626;
+
+  --mar-wire-fill: var(--nim-bluegray-200);
+  --mar-wire-strong: var(--nim-bluegray-300);
+  --mar-wire-ink: var(--nim-bluegray-500);
+
+  --glass-surface: color-mix(in oklab, #ffffff, transparent 30%);
+  --glass-border: color-mix(in oklab, var(--nim-navy), transparent 90%);
+  --glass-shadow: 0 0.75em 2em -1em color-mix(in oklab, var(--nim-navy), transparent 82%);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --mar-page-background: var(--nim-bluegray-950);
+  --mar-text-color: #ffffff;
+  --mar-text-muted-color: color-mix(in srgb, #ffffff 75%, transparent);
+  --mar-text-faint-color: color-mix(in srgb, #ffffff 58%, transparent);
+  --mar-content-background: var(--nim-bluegray-800);
+  --mar-content-border-color: var(--nim-bluegray-700);
+  --mar-highlight-background: var(--nim-bluegray-800);
+  --mar-chip-background: var(--nim-bluegray-700);
+  --mar-chip-color: color-mix(in srgb, #ffffff 85%, transparent);
+  --mar-stage-dark: var(--nim-bluegray-900);
+  --mar-stage-light: var(--nim-bluegray-700);
+  --mar-info-color: color-mix(in srgb, var(--nim-indigo) 70%, #ffffff);
+  --mar-info-contrast-color: var(--nim-navy);
+  --mar-success-color: #4ade80;
+  --mar-danger-color: #f87171;
+
+  --mar-wire-fill: var(--nim-bluegray-700);
+  --mar-wire-strong: var(--nim-bluegray-600);
+  --mar-wire-ink: var(--nim-bluegray-400);
+
+  --glass-surface: color-mix(in oklab, var(--nim-bluegray-900), transparent 30%);
+  --glass-border: color-mix(in oklab, #ffffff, transparent 90%);
+  --glass-shadow: 0 1em 2.5em -1.25em color-mix(in oklab, #000000, transparent 40%);
+}
+
+:root {
+  --mar-control-xs: 1.5rem;
+  --mar-control-sm: 1.75rem;
+  --mar-control-md: 2rem;
+  --mar-control-lg: 2.25rem;
+  --mar-control-touch: 3rem;
+
+  --mar-control-pad-y: 0.25em;
+  --mar-control-pad-x: 0.6667em;
+  --mar-row-pad-x: 0.75em;
+  --mar-container-pad: 1.5em;
+
+  --mar-gap-icon: 0.5em;
+  --mar-gap-items: 0.5em;
+  --mar-gap-groups: 1em;
+
+  --mar-radius-control: 0.375rem;
+  --mar-radius-field: 0.625rem;
+  --mar-radius-dialog: 1.25rem;
+  --mar-track-inset: 0.1875rem;
+}

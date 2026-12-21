@@ -1,100 +1,118 @@
 <script lang="ts">
+  import { _, json } from 'svelte-i18n'
   import PageHero from '@components/PageHero.svelte'
   import TypeSpecTable from '@components/TypeSpecTable.svelte'
   import { titleSpecs, bodySpecs } from '@lib/brandData'
+
+  const guidelines = $derived(($json('typography.guidelines') as string[]) ?? [])
+  const samples = $derived([
+    { label: 'Title XL', cls: 'title-xl', text: $_('typography.samples.titleXl') },
+    { label: 'Title L', cls: 'title-lg', text: $_('typography.samples.titleL') },
+    { label: 'Title M', cls: 'title-md', text: $_('typography.samples.titleM') },
+    { label: 'Body L', cls: 'body-lg', text: $_('typography.samples.bodyL') },
+    { label: 'Body Base', cls: 'body-base', text: $_('typography.samples.bodyBase') },
+  ])
 </script>
 
-<PageHero
-  title="Typography"
-  subtitle="Our type system pairs Titillium Web for headings with Work Sans for body text, balancing authority and readability."
-  accent="#6966DA"
-/>
+<div class="page">
+  <PageHero title={$_('typography.title')} subtitle={$_('typography.subtitle')} accent="var(--nim-indigo)" />
 
-<section class="px-6 pb-20">
-  <div class="max-w-7xl mx-auto">
-    <div class="grid md:grid-cols-2 gap-12 mb-20">
-      <div class="bg-light-bg dark:bg-bluegray-800 rounded-xl p-8">
-        <h3 class="font-title font-semibold text-title-md text-navy dark:text-white mb-2">Titillium Web</h3>
-        <p class="font-body text-sm text-navy/50 dark:text-white/60 mb-6">Headings & Display — Semi-Bold 600</p>
-        <p class="font-title font-semibold text-5xl text-navy dark:text-white leading-tight mb-4">Aa Bb Cc</p>
-        <p class="font-title font-semibold text-xl text-navy/40 dark:text-white/50">
-          ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
-          abcdefghijklmnopqrstuvwxyz<br>
-          0123456789
-        </p>
-      </div>
-
-      <div class="bg-light-bg dark:bg-bluegray-800 rounded-xl p-8">
-        <h3 class="font-title font-semibold text-title-md text-navy dark:text-white mb-2">Work Sans</h3>
-        <p class="font-body text-sm text-navy/50 dark:text-white/60 mb-6">Body & UI — Regular 400 / Medium 500 / Semi-Bold 600</p>
-        <p class="font-body text-5xl text-navy dark:text-white leading-tight mb-4">Aa Bb Cc</p>
-        <p class="font-body text-xl text-navy/40 dark:text-white/50">
-          ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
-          abcdefghijklmnopqrstuvwxyz<br>
-          0123456789
-        </p>
-      </div>
+  <section class="block families">
+    <div class="panel">
+      <h3 class="title-md">Titillium Web</h3>
+      <p class="small faint">{$_('typography.families.title')}</p>
+      <p class="glyphs title">Aa Bb Cc</p>
+      <p class="alphabet title">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789</p>
     </div>
-
-    <TypeSpecTable title="Title Scale" specs={titleSpecs} />
-    <TypeSpecTable title="Body Scale" specs={bodySpecs} />
-
-    <h2 class="font-title font-semibold text-title-lg text-navy dark:text-white mb-6">Live Examples</h2>
-    <div class="bg-light-bg dark:bg-bluegray-800 rounded-xl p-8 mb-12">
-      <div class="max-w-2xl space-y-6">
-        <div>
-          <span class="font-body text-xs text-navy/30 dark:text-white/40 uppercase tracking-wider">Title XL</span>
-          <p class="font-title font-semibold text-title-xl text-navy dark:text-white">Building the future of connected devices</p>
-        </div>
-        <div>
-          <span class="font-body text-xs text-navy/30 dark:text-white/40 uppercase tracking-wider">Title L</span>
-          <p class="font-title font-semibold text-title-lg text-navy dark:text-white">Device management at scale</p>
-        </div>
-        <div>
-          <span class="font-body text-xs text-navy/30 dark:text-white/40 uppercase tracking-wider">Title M</span>
-          <p class="font-title font-semibold text-title-md text-navy dark:text-white">Getting started with the SDK</p>
-        </div>
-        <div class="pt-4 border-t border-soft-purple dark:border-bluegray-700">
-          <span class="font-body text-xs text-navy/30 dark:text-white/40 uppercase tracking-wider">Body L</span>
-          <p class="font-body text-body-lg text-navy/70 dark:text-white/85">
-            Nimtech provides enterprise-grade tools for IoT device management,
-            enabling teams to deploy, monitor, and update devices at any scale.
-          </p>
-        </div>
-        <div>
-          <span class="font-body text-xs text-navy/30 dark:text-white/40 uppercase tracking-wider">Body Base</span>
-          <p class="font-body text-body-base text-navy/70 dark:text-white/85">
-            Our platform integrates seamlessly with existing infrastructure, supporting
-            standard protocols and providing real-time visibility into your fleet.
-          </p>
-        </div>
-      </div>
+    <div class="panel">
+      <h3 class="title-md">Work Sans</h3>
+      <p class="small faint">{$_('typography.families.body')}</p>
+      <p class="glyphs">Aa Bb Cc</p>
+      <p class="alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789</p>
     </div>
+  </section>
 
-    <h2 class="font-title font-semibold text-title-lg text-navy dark:text-white mb-6">Usage Guidelines</h2>
-    <div class="bg-light-bg dark:bg-bluegray-800 rounded-xl p-8">
-      <ul class="space-y-4">
-        <li class="flex items-start gap-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo mt-2 shrink-0"></span>
-          <span class="font-body text-body-base text-navy/70 dark:text-white/85">Use Titillium Web exclusively for headings and display text — never for body copy</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo mt-2 shrink-0"></span>
-          <span class="font-body text-body-base text-navy/70 dark:text-white/85">Work Sans at 400 weight is the default for all body text and UI elements</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo mt-2 shrink-0"></span>
-          <span class="font-body text-body-base text-navy/70 dark:text-white/85">Use 500 weight for emphasis within body text and 600 for buttons and navigation</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo mt-2 shrink-0"></span>
-          <span class="font-body text-body-base text-navy/70 dark:text-white/85">Maintain 24px line height as the baseline for readable content</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo mt-2 shrink-0"></span>
-          <span class="font-body text-body-base text-navy/70 dark:text-white/85">Load fonts from Google Fonts with display=swap for optimal performance</span>
-        </li>
+  <section class="block">
+    <TypeSpecTable title={$_('typography.titleScale')} specs={titleSpecs} />
+    <TypeSpecTable title={$_('typography.bodyScale')} specs={bodySpecs} />
+  </section>
+
+  <section class="block">
+    <h2 class="title-lg">{$_('typography.liveExamples')}</h2>
+    <div class="panel samples">
+      {#each samples as sample, i}
+        <div class={{ 'rule': i === 3 }}>
+          <span class="overline">{sample.label}</span>
+          <p class={sample.cls}>{sample.text}</p>
+        </div>
+      {/each}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="title-lg">{$_('typography.guidelinesTitle')}</h2>
+    <div class="panel">
+      <ul class="dots" style="--dot: var(--nim-indigo)">
+        {#each guidelines as line}<li>{line}</li>{/each}
       </ul>
     </div>
-  </div>
-</section>
+  </section>
+</div>
+
+<style>
+  .families {
+    display: grid;
+    gap: 3rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  }
+
+  .families .title-md {
+    margin-block-end: 0.5rem;
+  }
+
+  .glyphs {
+    margin-block: 1.5rem 1rem;
+    font-size: 3rem;
+    line-height: 1.25;
+  }
+
+  .alphabet {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    color: var(--mar-text-faint-color);
+    overflow-wrap: anywhere;
+  }
+
+  .title {
+    font-family: var(--nim-font-title);
+    font-weight: 600;
+  }
+
+  .samples {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .samples > div {
+    max-width: 42rem;
+  }
+
+  .samples .rule {
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--mar-content-border-color);
+  }
+
+  .samples .title-lg,
+  .samples .title-md {
+    margin: 0;
+  }
+
+  .body-lg {
+    font-size: var(--nim-body-lg);
+    color: var(--mar-text-muted-color);
+  }
+
+  .body-base {
+    color: var(--mar-text-muted-color);
+  }
+</style>
