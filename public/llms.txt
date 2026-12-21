@@ -7,7 +7,7 @@ Agents: the rules are two Markdown files, written as instructions. Load the one 
 - [Nimtech code](https://design.nim.io/ai/code.md): the stack, how code is written, text and i18n, CSS, tokens. Load before writing or changing code.
 - [Nimtech design](https://design.nim.io/ai/design.md): colors, type, logo, surfaces, component sizes, layout, page types, apps, motion. Load before designing or laying out a page.
 
-Hard rules, if you read nothing else: build with Svelte, Vue or plain HTML, and React only when absolutely necessary. Never Tailwind. Plain CSS with tokens as custom properties, container queries before scripts. Components are our own, built on the theme tokens. Every app page is one of five types: list, table, detail, create and edit, dialog. Code is written in English and follows the clean code conventions of its language, with no comments. Every visible string goes through i18n. No excessive text, and no Markdown files nobody asked for.
+Hard rules, if you read nothing else: build with Svelte, Vue or plain HTML, and React only when absolutely necessary. Never Tailwind. Plain CSS with tokens as custom properties, container queries before scripts. Components are our own, built on the theme tokens. Every app page is one of five types: list, table, detail, create and edit, dialog. Every text and state meets WCAG AA in light and in dark, and every token has a value in both themes. Code is written in English and follows the clean code conventions of its language, with no comments. Every visible string goes through i18n. No excessive text, and no Markdown files nobody asked for.
 
 ## Brand
 

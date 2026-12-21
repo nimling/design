@@ -22,6 +22,9 @@ Blue Gray: 50 #F8F8FC, 100 #F0F0F8, 200 #E2E2EE, 300 #CDCDD9, 400 #A5A5B8, 500 #
 3. Large background areas are neutrals. One accent color per element.
 4. Every pairing meets WCAG 2.1 AA: Navy on Coral is 5.1:1, white on Indigo 4.6:1, white on Navy 16.8:1.
 5. No color outside the palette.
+81. Every text and icon meets WCAG 2.1 AA against what is behind it in every state, in light and in dark: 4.5:1 for text, muted text included, and 3:1 for large text, icons and borders a person must see. A selected, hovered or focused item is held to the same ratio. Only a disabled control is exempt.
+82. A text color and its background are a pair from the same theme. A selected item takes the selected text on the selector tone of the theme in use, never a text color of one theme on a background of the other.
+83. Every semantic token has a light and a dark value, both set in the same theme. No token is left to a default from anywhere else, so nothing light shows in dark mode and nothing dark in light mode. A page is checked in both themes before it ships.
 
 ## Typography
 
@@ -48,6 +51,8 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 18. Never a card inside a card, and never a page inside a dialog, a section or a card.
 19. Glass inside glass drops its own blur and shadow.
 20. Where one rounded shape sits inset in another, the inner radius is the outer radius minus the inset.
+84. The ground behind a rounded corner is the surface around it, in the same tone, so the corner reads as a curve and never as a notch of another color.
+85. What fills a rounded surface fills it to the curve: a header, a table or an image at its edge takes the surface's radius on those corners, so no empty space shows between them. An edge that meets its container is square.
 
 ## Component sizes
 
@@ -83,6 +88,9 @@ Files are under `https://design.nim.io/logos/digital/` and `https://design.nim.i
 28. The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header.
 29. A collapsed side panel draws nothing. The page owns the toggle that reopens it, as the outermost item of its header place.
 30. An open or collapsed state a person sets is remembered and applied on the first paint.
+86. A sidebar item is a row on `--control-md` with `--row-pad-x` inside it and `--gap-icon` between icon and label. Its label is Work Sans 600 at the size of the menu and list rows, never larger than the content text.
+87. Sidebar items are inset from both sidebar edges by `--gap-items`, and group labels line up with the item labels, so a selected item never touches an edge.
+88. The selected item fills its row in the selector tone with `--radius-control`, and hover takes the highlight tone with the same radius. Its text meets design 81 on that tone in both themes.
 
 ## The page header
 

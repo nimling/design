@@ -187,7 +187,7 @@
     },
     "contrast": {
       "title": "Kontrast og tilgjengelighet",
-      "text": "Alle fargekombinasjoner skal minst oppfylle WCAG 2.1 AA. De viktigste parene og kontrastforholdene står under.",
+      "text": "All tekst og alle ikoner oppfyller WCAG 2.1 AA i alle tilstander, i lyst og mørkt: 4,5:1 for tekst, også dempet og valgt tekst, 3:1 for stor tekst, ikoner og kanter man må se. De viktigste parene og forholdstallene står under.",
       "foreground": "Forgrunn",
       "background": "Bakgrunn",
       "preview": "Visning",
@@ -200,13 +200,15 @@
       "Bruk korall til primære handlingsknapper og viktige uthevinger",
       "Sett hvit eller lys tekst på marineblå bakgrunn",
       "Bruk nøytrale farger på store bakgrunnsflater",
-      "Sjekk at kontrasten minst oppfyller AA"
+      "Sjekk at kontrasten minst oppfyller AA",
+      "Sjekk valgt, hover og dempet tekst mot bakgrunnen i begge temaer"
     ],
     "dont": [
       "Bruke korall på store bakgrunnsflater",
       "Sette lys tekst på fersken eller korall",
       "Blande flere aksentfarger i samme element",
-      "Bruke farger utenfor paletten"
+      "Bruke farger utenfor paletten",
+      "Sette en tekstfarge fra ett tema på en bakgrunn fra det andre"
     ]
   },
   "typography": {
@@ -436,7 +438,11 @@
       "Skill flater med et flatetrinn og en hårlinje før du griper til skygge; en skygge betyr at tingen svever",
       "Glass velges for en flate over bilder, er aldri standard, og faller tilbake til en hel flate under prefers-reduced-transparency",
       "Ingen farget stripe langs den ene siden av et kort, et varsel eller en rad",
-      "Et token endres der det er definert, og overstyres aldri i én komponent eller på én side"
+      "Et token endres der det er definert, og overstyres aldri i én komponent eller på én side",
+      "En tekstfarge og bakgrunnen er et par fra samme tema; et valgt element tar valgt tekst på velgertonen i temaet som er i bruk",
+      "Hvert semantisk token har en lys og en mørk verdi i samme tema, aldri en standardverdi fra et annet sted, og en side sjekkes i begge temaer før den slippes",
+      "Grunnen bak et avrundet hjørne er flaten rundt, i samme tone, aldri et hakk i en annen farge",
+      "Det som fyller en avrundet flate fyller den helt ut i kurven: et sidehode, en tabell eller et bilde i kanten tar flatens radius i de hjørnene"
     ]
   },
   "components": {
@@ -544,6 +550,9 @@
         "Knappen som åpner sidefeltet vises bare mens det er lukket, fast oppe til venstre, og er aldri en del av et sidehode",
         "Et sammenslått sidepanel tegner ingenting; siden eier knappen som åpner det igjen, ytterst på sin plass i sidehodet",
         "En åpen eller sammenslått tilstand brukeren har satt huskes, og er på plass allerede ved første opptegning",
+        "Et element i sidefeltet er en rad på --control-md med --row-pad-x innvendig; etiketten er Work Sans 600 i samme størrelse som meny- og listerader",
+        "Elementene i sidefeltet er trukket inn fra begge kanter med --gap-items, og gruppeetikettene står på linje med elementetikettene",
+        "Det valgte elementet fyller raden i velgertonen med --radius-control, hover tar fremhevingstonen, og teksten oppfyller AA på begge i lyst og mørkt",
         "Under 48rem finnes det ikke noe sidefelt: se Apper"
       ]
     },

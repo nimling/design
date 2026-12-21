@@ -187,7 +187,7 @@
     },
     "contrast": {
       "title": "Contrast & Accessibility",
-      "text": "All color combinations must meet WCAG 2.1 AA standards at minimum. Key pairings and their contrast ratios are listed below.",
+      "text": "Every text and icon meets WCAG 2.1 AA in every state, in light and in dark: 4.5:1 for text, muted and selected text included, 3:1 for large text, icons and borders a person must see. Key pairings and their ratios are listed below.",
       "foreground": "Foreground",
       "background": "Background",
       "preview": "Preview",
@@ -200,13 +200,15 @@
       "Use coral for primary CTAs and key highlights",
       "Pair navy backgrounds with white or light text",
       "Use neutrals for large background areas",
-      "Verify contrast ratios meet AA minimum"
+      "Verify contrast ratios meet AA minimum",
+      "Check selected, hover and muted text against their background in both themes"
     ],
     "dont": [
       "Use coral for large background areas",
       "Place light text on peach or coral backgrounds",
       "Mix multiple accent colors in the same element",
-      "Use colors outside the defined palette"
+      "Use colors outside the defined palette",
+      "Put a text color of one theme on a background of the other"
     ]
   },
   "typography": {
@@ -436,7 +438,11 @@
       "Separate surfaces with a surface step and a hairline before reaching for a shadow; a shadow means the thing floats",
       "Glass is chosen for a surface over imagery, never a default, and it falls back to a solid surface under prefers-reduced-transparency",
       "No colored stripe down one side of a card, alert or row",
-      "A token is changed where it is defined, never overridden in one component or one page"
+      "A token is changed where it is defined, never overridden in one component or one page",
+      "A text color and its background are a pair from the same theme; a selected item takes the selected text on the selector tone of the theme in use",
+      "Every semantic token has a light and a dark value in the same theme, never a default from elsewhere, and a page is checked in both themes before it ships",
+      "The ground behind a rounded corner is the surface around it, in the same tone, never a notch of another color",
+      "What fills a rounded surface fills it to the curve: a header, a table or an image at its edge takes the surface radius on those corners"
     ]
   },
   "components": {
@@ -544,6 +550,9 @@
         "The sidebar toggle shows only while the sidebar is closed, fixed top left, and is never part of a page header",
         "A collapsed side panel draws nothing; the page owns the toggle that reopens it, as the outermost item of its header slot",
         "An open or collapsed state a person sets is remembered and already applied on the first paint",
+        "A sidebar item is a row on --control-md with --row-pad-x inside it; its label is Work Sans 600 at the size of the menu and list rows",
+        "Sidebar items are inset from both sidebar edges by --gap-items, and group labels line up with the item labels",
+        "The selected item fills its row in the selector tone with --radius-control, hover takes the highlight tone, and the text meets AA on both in light and dark",
         "Below 48rem there is no sidebar: see Apps"
       ]
     },
